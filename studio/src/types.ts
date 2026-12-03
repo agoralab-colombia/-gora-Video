@@ -53,7 +53,7 @@ export type Caption = {
 
 export type ShortSpec = {
   title?: string;
-  theme?: "agora" | "vitrina" | "noticias" | "corporativo" | "beautyech"; // sistema de diseño (studio/src/theme.ts)
+  theme?: "agora" | "vitrina" | "noticias" | "corporativo" | "beautyech" | "beautyech-pop"; // sistema de diseño (studio/src/theme.ts)
   format?: "vertical" | "square" | "portrait" | "horizontal"; // 9:16, 1:1, 4:5, 16:9
   fps?: number;
   duration: number; // segundos totales

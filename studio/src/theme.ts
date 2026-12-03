@@ -214,7 +214,49 @@ const beautyech: Theme = {
   safe: { top: 220, bottom: 420, left: 70, right: 160 },
 };
 
-export const themes: Record<string, Theme> = { agora, vitrina, noticias, corporativo, beautyech };
+/**
+ * "beautyech-pop": mismo universo pastel de Beautyech pero con letras gruesas, anchas y alegres
+ * (Inter Tight / Poppins 800) como en las referencias de reels de marca. Texto claro sobre video con velo rosa;
+ * caja de selección Dusty Rose con tiradores rosa Glow. Ver skill `marca-beautyech`.
+ */
+const beautyechPop: Theme = {
+  name: "beautyech-pop",
+  colors: {
+    bg: "#FAF6F1",
+    bgAlt: "#ECD9D8",
+    ink: "#FFFFFF",
+    inkSoft: "rgba(255,255,255,0.85)",
+    dark: "#382A30",
+    primary: "#C99CA4", // caja de selección (Dusty Rose)
+    accent: "#F7E3D0",
+    pop: "#E6007E", // rosa Glow
+    cool: "#E6007E", // tiradores
+    cream: "#FFF3E6", // letras/estrellas
+    bubble: "#FFFFFF",
+    bubbleInk: "#382A30",
+  },
+  fonts: {
+    display: "'Inter Tight', sans-serif",
+    heading: "'Inter Tight', sans-serif",
+    light: "'Poppins', sans-serif",
+    body: "'Manrope', sans-serif",
+    serif: "'Playfair Display', serif",
+    hand: "'Permanent Marker', cursive",
+    tech: "'Inter Tight', sans-serif",
+    mono: "'JetBrains Mono', monospace",
+    rounded: "'Poppins', sans-serif",
+    label: "'Manrope', sans-serif",
+  },
+  weights: { display: 800, heading: 800, light: 400, body: 500, rounded: 800, serifItalic: 700 },
+  tracking: { display: "-0.045em", heading: "-0.03em" },
+  displayUppercase: false,
+  radius: { sm: 10, md: 22, lg: 36, pill: 999, box: 4 },
+  shadow: "0 14px 36px rgba(56,42,48,0.22)",
+  textShadow: "0 4px 18px rgba(56,42,48,0.45), 0 1px 3px rgba(56,42,48,0.35)",
+  safe: { top: 220, bottom: 420, left: 70, right: 160 },
+};
+
+export const themes: Record<string, Theme> = { agora, vitrina, noticias, corporativo, beautyech, "beautyech-pop": beautyechPop };
 
 export const theme: Theme = structuredClone(agora);
 

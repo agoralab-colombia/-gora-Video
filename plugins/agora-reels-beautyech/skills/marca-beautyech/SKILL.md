@@ -5,7 +5,7 @@ description: Producir reels de la marca Beautyech y el reto Glow Skin (Glow Up C
 
 # Marca Beautyech × Glow Skin
 
-Paquete **aditivo**: usa `"theme": "beautyech"` en el spec. No toca los temas `agora`, `vitrina`, `noticias`, `corporativo`.
+Paquete **aditivo**: usa `"theme": "beautyech"` (letras serif elegantes) o `"theme": "beautyech-pop"` (letras gruesas Inter Tight/Poppins, alegres, con estrellas; es el que pidió la usuaria para reels). No toca los temas `agora`, `vitrina`, `noticias`, `corporativo`.
 Flujo general: skill `editar-video`. Esta skill solo decide **cómo se ve y se siente** una pieza de la marca.
 Ejemplo vivo: `videos/beautyech-demo/spec.json`.
 
@@ -52,3 +52,9 @@ Mismas que el resto del estudio (arriba 220, abajo 420, derecha 160). Subtítulo
 
 ## Checklist de entrega (además de `qa-video`)
 Logo completo y sin halo · área libre respetada · texto sobre soporte Porcelain si hay imagen · ortografía de marcas · sin claims inventados · crédito «Glow Skin · un reto de Glow Up Club» · Nu Skin solo donde aparece el producto.
+
+## Actualización (Día 1, v4) — decisiones de la usuaria
+- **«Glow Up», sin «Club»**: el equipo se llama *Glow Up*. Crédito: «Glow Skin · un reto de» + sello GLOW Up (`_marca/beautyech/glow-palabra.png` + «Up» en Playfair itálica rosa `#E6007E` vía `{"type":"text","text":"_Up_","font":"heading"}`). Ver `videos/beautyech-dia1-v4/spec.json`.
+- **Camila nunca a pantalla completa ni en fotogramas fijos**: va en retratos (`clip` frame `card`, 50–62 % de ancho) como **micro-clips mudos en movimiento** recortados 576×680 (sin la etiqueta del nombre), con boomerang (adelante+atrás) si el tramo es corto. Camila solo en apertura y cierre; en el medio, acciones del unboxing (caja, producto, presentación).
+- **Letras**: referencias de reels (`hero` grotesca + línea fina, `select` con caja Dusty Rose y tiradores rosa, `hero` redondeada con estrellas). Texto plum `#382A30` o rosa Glow sobre fondos pastel difuminados (`gradient` + `veil` de color por escena).
+- Capas nuevas: `text` (posición en px, fuente, `_cursiva_`) y `veil` (degradado localizado). Micro-clips con `ffmpeg crop=576:680:x0:0,scale=720:850`.
