@@ -53,7 +53,7 @@ export const List: React.FC<{ title?: string; items: string[]; color?: string; d
   const c = palette(color ?? "accent");
   return (
     <div style={{ ...posStyle(p, { x: 50, y: 50, w: 82 }), transform: "translate(-50%,-50%)", opacity: inOut(frame, fps, duration) }}>
-      {title ? <div style={{ fontFamily: theme.fonts.display, fontWeight: theme.weights.display, letterSpacing: theme.tracking.display, fontSize: 120, color: "#fff", marginBottom: 24 }}>{title}</div> : null}
+      {title ? <div style={{ fontFamily: theme.fonts.display, fontWeight: theme.weights.display, letterSpacing: theme.tracking.display, fontSize: 120, color: theme.name === "beautyech" ? theme.colors.ink : "#fff", marginBottom: 24 }}>{title}</div> : null}
       {items.map((it, i) => {
         const s = pop(frame, fps, 6 + i * step);
         return (
