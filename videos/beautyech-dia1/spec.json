@@ -1,0 +1,17 @@
+{
+  "title": "Día 1 · Glow Skin × Beautyech (borrador sin video)",
+  "theme": "beautyech",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 18,
+  "background": { "type": "solid", "colors": ["#ECD9D8"] },
+  "layers": [
+    { "type": "title", "from": 0, "duration": 4, "text": "Este diciembre|_me elijo a mí._", "x": 46, "y": 30, "w": 74, "size": 80, "color": "#382A30" },
+    { "type": "title", "from": 4, "duration": 5, "text": "Durante 21 días compartiré|mi ritual de autocuidado.", "x": 46, "y": 30, "w": 74, "size": 80 },
+    { "type": "title", "from": 9, "duration": 3, "text": "Sin filtros,|con _constancia._", "x": 46, "y": 30, "w": 74, "size": 80 },
+    { "type": "title", "from": 12, "duration": 6, "text": "¿Te sumas?", "x": 46, "y": 28, "w": 74, "size": 80 },
+    { "type": "image", "from": 12.3, "duration": 5.7, "src": "_marca/beautyech/beautyech-cami.png", "frame": "none", "x": 46, "y": 44, "w": 30 },
+    { "type": "title", "from": 12.6, "duration": 5.4, "text": "21 días para florecer con propósito", "x": 46, "y": 52, "w": 74, "size": 42 },
+    { "type": "title", "from": 13, "duration": 5, "text": "Glow Skin · Un reto de Glow Up Club", "x": 46, "y": 58, "w": 74, "size": 36 }
+  ]
+}
