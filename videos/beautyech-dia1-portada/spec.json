@@ -1,0 +1,100 @@
+{
+ "theme": "beautyech",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 3,
+ "title": "Día 1 · portada",
+ "background": {
+  "type": "video",
+  "src": "beautyech-dia1/base-a.mp4",
+  "volume": 0,
+  "trimStart": 1.4
+ },
+ "layers": [
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 3,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.5,
+   "fadeFrames": 0
+  },
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 3,
+   "top": 0,
+   "height": 1100,
+   "solid": 55,
+   "color": "#FAF6F1",
+   "opacity": 0.62,
+   "fadeFrames": 0
+  },
+  {
+   "type": "text",
+   "from": 0,
+   "duration": 3,
+   "text": "Este diciembre",
+   "left": 96,
+   "top": 330,
+   "width": 804,
+   "size": 112,
+   "lineHeight": 116,
+   "fadeFrames": 0
+  },
+  {
+   "type": "text",
+   "from": 0,
+   "duration": 3,
+   "text": "_me elijo a mí._",
+   "left": 96,
+   "top": 446,
+   "width": 804,
+   "size": 112,
+   "lineHeight": 116,
+   "fadeFrames": 0
+  },
+  {
+   "type": "image",
+   "src": "_marca/beautyech/beautyech-cami.png",
+   "frame": "none",
+   "from": 0,
+   "duration": 3,
+   "x": 46,
+   "y": 34.5,
+   "w": 29.6
+  },
+  {
+   "type": "text",
+   "from": 0,
+   "duration": 3,
+   "text": "21 días para florecer con propósito",
+   "left": 96,
+   "top": 725,
+   "width": 804,
+   "size": 42,
+   "lineHeight": 58,
+   "font": "body",
+   "align": "center",
+   "fadeFrames": 0
+  },
+  {
+   "type": "text",
+   "from": 0,
+   "duration": 3,
+   "text": "Glow Skin · Un reto de Glow Up Club",
+   "left": 96,
+   "top": 800,
+   "width": 804,
+   "size": 36,
+   "lineHeight": 46,
+   "font": "label",
+   "color": "#76535D",
+   "align": "center",
+   "fadeFrames": 0
+  }
+ ]
+}

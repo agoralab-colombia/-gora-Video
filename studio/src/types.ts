@@ -21,6 +21,9 @@ export type Layer = Timed &
     | ({ type: "list"; title?: string; items: string[]; color?: string } & Pos)
     | ({ type: "emoji"; emoji: string; size?: number } & Pos)
     | { type: "flash"; color?: string }
+    // ── Paquete Beautyech ──
+    | { type: "text"; text: string; left?: number; top?: number; width?: number; size?: number; font?: "heading" | "body" | "label"; weight?: number; color?: string; align?: "left" | "center" | "right"; lineHeight?: number; lineDelay?: number; fadeFrames?: number }
+    | { type: "veil"; top?: number; height?: number; color?: string; opacity?: number; solid?: number; fadeFrames?: number }
     | ({ type: "hero"; big: string; small?: string; sub?: string; size?: number; color?: string; smallColor?: string; font?: "grotesk" | "rounded"; align?: "left" | "center" | "right"; stars?: boolean } & Pos)
     | ({ type: "select"; lines: string[]; size?: number; color?: string; highlight?: string; highlightInk?: string; cursor?: boolean; delay?: number } & Pos)
     // ── Paquete institucional (noticias / corporativo) ──
