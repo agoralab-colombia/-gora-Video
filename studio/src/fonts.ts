@@ -14,6 +14,16 @@ import "@fontsource/permanent-marker/400.css";
 import "@fontsource/space-grotesk/500.css";
 import "@fontsource/space-grotesk/700.css";
 import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/inter-tight/300.css";
+import "@fontsource/inter-tight/400.css";
+import "@fontsource/inter-tight/500.css";
+import "@fontsource/inter-tight/700.css";
+import "@fontsource/inter-tight/800.css";
+import "@fontsource/inter-tight/900.css";
+import "@fontsource/poppins/400.css";
+import "@fontsource/poppins/500.css";
+import "@fontsource/poppins/800.css";
+import "@fontsource/poppins/900.css";
 import { continueRender, delayRender } from "remotion";
 
 const toLoad = [
@@ -32,6 +42,8 @@ const toLoad = [
   "500 64px 'Space Grotesk'",
   "700 64px 'Space Grotesk'",
   "500 64px 'JetBrains Mono'",
+  ...[300, 400, 500, 700, 800, 900].map((w) => `${w} 64px 'Inter Tight'`),
+  ...[400, 500, 800, 900].map((w) => `${w} 64px 'Poppins'`),
 ];
 
 let started = false;

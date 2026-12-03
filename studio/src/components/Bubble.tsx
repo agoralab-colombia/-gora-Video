@@ -3,13 +3,15 @@ import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { inOut, pop, posStyle } from "./anim";
 import { theme } from "../theme";
 
-const variants = {
+const getVariants = () => ({
   light: { bg: theme.colors.bubble, ink: theme.colors.bubbleInk },
   dark: { bg: "rgba(14,15,26,0.88)", ink: theme.colors.ink },
   accent: { bg: theme.colors.accent, ink: theme.colors.dark },
   pop: { bg: theme.colors.pop, ink: theme.colors.ink },
   primary: { bg: theme.colors.primary, ink: theme.colors.ink },
-};
+  cream: { bg: theme.colors.cream, ink: theme.colors.dark },
+});
+type Variant = keyof ReturnType<typeof getVariants>;
 
 /** Burbuja de diálogo / dato con entrada elástica y leve flotación. */
 export const Bubble: React.FC<{
@@ -17,7 +19,7 @@ export const Bubble: React.FC<{
   title?: string;
   emoji?: string;
   tail?: "left" | "right" | "bottom" | "none";
-  variant?: keyof typeof variants;
+  variant?: Variant;
   size?: number;
   duration: number;
   x?: number;
@@ -30,7 +32,7 @@ export const Bubble: React.FC<{
   const s = pop(frame, fps);
   const v = inOut(frame, fps, duration);
   const float = Math.sin(frame / 18) * 6;
-  const c = variants[variant];
+  const c = getVariants()[variant];
   const origin = tail === "left" ? "0% 100%" : tail === "right" ? "100% 100%" : "50% 100%";
   const tailStyle: React.CSSProperties =
     tail === "none"
@@ -70,7 +72,7 @@ export const Bubble: React.FC<{
               {title}
             </div>
           ) : null}
-          <div style={{ fontFamily: theme.fonts.body, fontWeight: 600, fontSize: size, lineHeight: 1.2 }}>{text}</div>
+          <div style={{ fontFamily: theme.fonts.body, fontWeight: theme.weights.body, fontSize: size, lineHeight: 1.2 }}>{text}</div>
         </div>
         <div style={tailStyle} />
       </div>

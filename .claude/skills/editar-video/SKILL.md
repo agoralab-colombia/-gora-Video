@@ -54,7 +54,8 @@ y la skill `diseno-motion` para elegir capas, tipografías, colores y posiciones
   ]
 }
 ```
-Capas: `title`, `bubble`, `image`, `clip`, `stat`, `list`, `lowerThird`, `emoji`, `flash`.
+Capas: `title`, `bubble`, `image`, `clip`, `stat`, `list`, `lowerThird`, `emoji`, `flash`, y las editoriales `hero`, `select`, `stack` (ver skill `diseno-motion`).
+Tema: `"theme": "agora"` (por defecto) o `"vitrina"` (estilo reels de marca de Instagram). Ejemplo completo: `videos/vitrina-demo/spec.json`.
 Posición: `x`,`y` = centro en % del lienzo; `w` = ancho en %; `rotate` en grados.
 Formatos: `vertical` 1080×1920 · `portrait` 1080×1350 · `square` 1080×1080 · `horizontal` 1920×1080.
 Fondo: `gradient` (con `colors`), `solid`, `image`, `video` (a-roll).

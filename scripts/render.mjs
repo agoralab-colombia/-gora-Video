@@ -25,6 +25,10 @@ if (spec.captions?.src && !spec.captions.data) {
   spec.captions.data = JSON.parse(fs.readFileSync(path.join(root, "videos", spec.captions.src), "utf8"));
 }
 if (flag("safe")) spec.safeZones = true;
+// Remotion mezcla las props con las del demo por defecto: anulamos explícitamente lo que el spec no define
+for (const k of ["theme", "title", "background", "music", "sfx", "captions", "progressBar", "safeZones"]) {
+  if (!(k in spec)) spec[k] = null;
+}
 
 const outDir = path.join(root, "out");
 fs.mkdirSync(outDir, { recursive: true });

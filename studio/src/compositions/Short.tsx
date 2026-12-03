@@ -8,6 +8,8 @@ import { Bubble } from "../components/Bubble";
 import { RefImage } from "../components/RefImage";
 import { RefClip } from "../components/RefClip";
 import { Captions } from "../components/Captions";
+import { Hero, Select, Stack } from "../components/Editorial";
+import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
 
 ensureFonts();
@@ -40,10 +42,17 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Emoji {...l} duration={d} />;
     case "flash":
       return <Flash {...l} duration={d} />;
+    case "hero":
+      return <Hero {...l} duration={d} />;
+    case "select":
+      return <Select {...l} duration={d} />;
+    case "stack":
+      return <Stack {...l} duration={d} />;
   }
 };
 
 export const Short: React.FC<ShortSpec> = (spec) => {
+  applyTheme(spec.theme);
   const { fps, durationInFrames } = useVideoConfig();
   const sec = (s: number) => Math.round(s * fps);
   return (

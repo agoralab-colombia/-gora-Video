@@ -13,7 +13,7 @@ type Timed = { from: number; duration: number };
 export type Layer = Timed &
   (
     | ({ type: "title"; text: string; size?: number; color?: string; align?: "left" | "center" | "right"; stagger?: number; box?: boolean } & Pos)
-    | ({ type: "bubble"; text: string; emoji?: string; tail?: "left" | "right" | "bottom" | "none"; variant?: "light" | "dark" | "accent" | "pop" | "primary"; size?: number; title?: string } & Pos)
+    | ({ type: "bubble"; text: string; emoji?: string; tail?: "left" | "right" | "bottom" | "none"; variant?: "light" | "dark" | "accent" | "pop" | "primary" | "cream"; size?: number; title?: string } & Pos)
     | ({ type: "image"; src: string; caption?: string; credit?: string; frame?: "card" | "polaroid" | "circle" | "none"; zoom?: number } & Pos)
     | ({ type: "clip"; src: string; label?: string; trimStart?: number; volume?: number; frame?: "card" | "phone" | "none"; speed?: number } & Pos)
     | { type: "lowerThird"; name: string; role?: string; color?: string }
@@ -21,6 +21,9 @@ export type Layer = Timed &
     | ({ type: "list"; title?: string; items: string[]; color?: string } & Pos)
     | ({ type: "emoji"; emoji: string; size?: number } & Pos)
     | { type: "flash"; color?: string }
+    | ({ type: "hero"; big: string; small?: string; sub?: string; size?: number; color?: string; smallColor?: string; font?: "grotesk" | "rounded"; align?: "left" | "center" | "right"; stars?: boolean } & Pos)
+    | ({ type: "select"; lines: string[]; size?: number; color?: string; highlight?: string; highlightInk?: string; cursor?: boolean; delay?: number } & Pos)
+    | ({ type: "stack"; bars: { text: string; bg?: string; color?: string; size?: number }[]; size?: number; handle?: boolean; align?: "left" | "center" | "right" } & Pos)
   );
 
 export type Caption = {
@@ -33,13 +36,14 @@ export type Caption = {
 
 export type ShortSpec = {
   title?: string;
+  theme?: "agora" | "vitrina"; // sistema de diseño (studio/src/theme.ts)
   format?: "vertical" | "square" | "portrait" | "horizontal"; // 9:16, 1:1, 4:5, 16:9
   fps?: number;
   duration: number; // segundos totales
   background?: { type: "gradient" | "solid" | "video" | "image"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
   music?: { src: string; volume?: number; fadeOut?: number };
   sfx?: { src: string; at: number; volume?: number }[];
-  captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal"; y?: number; color?: string };
+  captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal" | "clean"; y?: number; color?: string };
   progressBar?: boolean | string;
   safeZones?: boolean; // muestra guías (solo para previsualizar)
   layers: Layer[];

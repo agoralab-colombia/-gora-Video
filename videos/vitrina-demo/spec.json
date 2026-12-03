@@ -1,0 +1,121 @@
+{
+  "title": "Demo tema vitrina",
+  "theme": "vitrina",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 13,
+  "background": {
+    "type": "video",
+    "src": "vitrina-demo/fondo.mp4",
+    "volume": 0
+  },
+  "layers": [
+    {
+      "type": "hero",
+      "from": 0,
+      "duration": 2.9,
+      "big": "Nueva",
+      "small": "colección",
+      "size": 250,
+      "y": 56
+    },
+    {
+      "type": "select",
+      "from": 3,
+      "duration": 2.6,
+      "lines": [
+        "Precios",
+        "[increíbles]"
+      ],
+      "size": 150,
+      "y": 62,
+      "delay": 0.5
+    },
+    {
+      "type": "stack",
+      "from": 5.6,
+      "duration": 2.6,
+      "bars": [
+        {
+          "text": "Diciembre"
+        },
+        {
+          "text": "Regalos para todos"
+        }
+      ],
+      "size": 110,
+      "y": 54
+    },
+    {
+      "type": "hero",
+      "from": 8.2,
+      "duration": 2.3,
+      "big": "Ven a|vernos",
+      "sub": "(este fin de semana)",
+      "font": "rounded",
+      "stars": true,
+      "size": 200,
+      "y": 50
+    },
+    {
+      "type": "bubble",
+      "from": 1.2,
+      "duration": 1.7,
+      "text": "¡Recién llegada!",
+      "variant": "cream",
+      "tail": "bottom",
+      "x": 34,
+      "y": 34,
+      "w": 46,
+      "size": 40
+    }
+  ],
+  "captions": {
+    "data": [
+      {
+        "text": "aprende",
+        "startMs": 10700,
+        "endMs": 11000,
+        "timestampMs": 10850,
+        "confidence": 1
+      },
+      {
+        "text": " a",
+        "startMs": 11030,
+        "endMs": 11330,
+        "timestampMs": 11180,
+        "confidence": 1
+      },
+      {
+        "text": " editar",
+        "startMs": 11360,
+        "endMs": 11660,
+        "timestampMs": 11510,
+        "confidence": 1
+      },
+      {
+        "text": " como",
+        "startMs": 11690,
+        "endMs": 11990,
+        "timestampMs": 11840,
+        "confidence": 1
+      },
+      {
+        "text": " un",
+        "startMs": 12020,
+        "endMs": 12320,
+        "timestampMs": 12170,
+        "confidence": 1
+      },
+      {
+        "text": " profesional",
+        "startMs": 12350,
+        "endMs": 12650,
+        "timestampMs": 12500,
+        "confidence": 1
+      }
+    ],
+    "style": "clean",
+    "y": 60
+  }
+}

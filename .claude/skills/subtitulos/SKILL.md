@@ -21,6 +21,7 @@ Whisper se equivoca en nombres propios, marcas y siglas. Lee captions.json, corr
 - `karaoke` (por defecto): MAYÚSCULAS, contorno negro, palabra activa en acento y ampliada. Ideal para retención.
 - `box`: caja oscura detrás; para fondos muy cargados.
 - `minimal`: minúsculas, sin contorno; para tono elegante/educativo calmado.
+- `clean`: blanco sin contorno, la palabra activa en negrita (look editorial del tema `vitrina`).
 `y` controla la altura (64–70 en vertical). `color` cambia el resaltado (`accent`, `pop`, `cool` o hex).
 
 ## Sincronizar capas con la voz

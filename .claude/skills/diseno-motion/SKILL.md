@@ -44,3 +44,30 @@ Reglas: máximo 2 estilos especiales por titular; la base (Montserrat 800) carga
 - Educativo calmado: `["#2EC4B6", "#6C5CE7", "#1B1D33"]`
 - Energía: `["#FF5D8F", "#FFD23F", "#6C5CE7"]`
 - Serio/corporativo: `["#1B1D33", "#3A4A7A", "#2EC4B6"]`
+
+## Temas disponibles (`"theme"` en spec.json)
+- `agora` (por defecto): violeta/amarillo/rosa, Bebas + Montserrat, burbujas redondeadas, energía alta.
+- `vitrina`: estilo de reels de marca/tienda en Instagram (referencias del usuario). Colores muestreados:
+  periwinkle `#7B93D0` (caja de selección), azul tirador `#476CE0`, óxido `#923D07`, mantequilla `#F7F698`,
+  crema `#FCFDCB`, blanco roto `#F2F1EC`, azul noche `#04164B`. Tipografías: **Inter Tight** 800 con tracking
+  muy apretado (−0.045em) para titulares, **Poppins** 400 para la segunda línea ligera y Poppins 800 para títulos
+  redondeados. Esquinas casi rectas, sombra de texto suave, entradas con escala+desenfoque (estilo Instagram Edits).
+
+### Capas editoriales (pensadas para `vitrina`, funcionan con cualquier tema)
+- `hero` — palabra gigante + segunda línea ligera alineada a la derecha:
+  `{"type":"hero","big":"Nueva","small":"colección","size":250,"y":56}`.
+  Variante redondeada con destellos: `{"font":"rounded","stars":true,"big":"Ven a|vernos","sub":"(este fin de semana)"}` (`|` = salto de línea).
+- `select` — efecto "texto seleccionado": lo que va entre `[corchetes]` se resalta con caja periwinkle, tiradores y cursor:
+  `{"type":"select","lines":["Precios","[increíbles]"],"size":150,"delay":0.5}`.
+- `stack` — barras apiladas de color que entran con barrido (1.ª periwinkle+crema, 2.ª óxido+mantequilla por defecto):
+  `{"type":"stack","bars":[{"text":"Diciembre"},{"text":"Regalos para todos"}],"size":110}`; cada barra acepta `bg`/`color`.
+- Subtítulos `"style":"clean"`: blancos sin contorno, la palabra que suena pasa a negrita (como "la seguridad **financiera**").
+- Burbuja `"variant":"cream"` para notas suaves.
+Reglas del look vitrina: texto centrado sobre el pecho/torso del sujeto (y≈50–64 %), máximo 2 líneas, nunca sobre la cara;
+una sola caja de color por pantalla salvo en `stack`; cifras y ofertas en `stack`, emociones en `hero` redondeado.
+
+### Crear un tema nuevo desde referencias
+1. Muestrea colores de las capturas con ImageMagick (`convert img -crop WxH+X+Y +repage -colors 3 -format %c histogram:info:-`), escalando las coordenadas al tamaño real de la imagen.
+2. Busca la tipografía gratuita equivalente en `@fontsource` (`npm i -E @fontsource/<fuente>`), impórtala en `fonts.ts`.
+3. Copia un tema en `studio/src/theme.ts`, ajusta `colors`, `fonts`, `weights`, `tracking`, `radius`, `textShadow` y regístralo en `themes` y en `types.ts`.
+4. Haz un `videos/<tema>-demo/spec.json` y revisa fotogramas antes de entregar.

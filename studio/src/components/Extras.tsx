@@ -35,7 +35,7 @@ export const Stat: React.FC<{ value: number; prefix?: string; suffix?: string; l
   const n = interpolate(t, [0, 1], [0, value]);
   return (
     <div style={{ ...posStyle(p, { x: 50, y: 45, w: 80 }), transform: `translate(-50%,-50%) scale(${pop(frame, fps)})`, textAlign: "center", opacity: inOut(frame, fps, duration) }}>
-      <div style={{ fontFamily: theme.fonts.display, fontSize: 300, lineHeight: 0.9, color: palette(color ?? "accent"), textShadow: "0 10px 40px rgba(0,0,0,0.4)" }}>
+      <div style={{ fontFamily: theme.fonts.display, fontWeight: theme.weights.display, letterSpacing: theme.tracking.display, fontSize: 300, lineHeight: 0.9, color: palette(color ?? "accent"), textShadow: "0 10px 40px rgba(0,0,0,0.4)" }}>
         {prefix}
         {n.toLocaleString("es-CO", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}
         {suffix}
@@ -53,12 +53,12 @@ export const List: React.FC<{ title?: string; items: string[]; color?: string; d
   const c = palette(color ?? "accent");
   return (
     <div style={{ ...posStyle(p, { x: 50, y: 50, w: 82 }), transform: "translate(-50%,-50%)", opacity: inOut(frame, fps, duration) }}>
-      {title ? <div style={{ fontFamily: theme.fonts.display, fontSize: 120, color: "#fff", marginBottom: 24 }}>{title}</div> : null}
+      {title ? <div style={{ fontFamily: theme.fonts.display, fontWeight: theme.weights.display, letterSpacing: theme.tracking.display, fontSize: 120, color: "#fff", marginBottom: 24 }}>{title}</div> : null}
       {items.map((it, i) => {
         const s = pop(frame, fps, 6 + i * step);
         return (
           <div key={i} style={{ display: "flex", alignItems: "center", gap: 26, marginBottom: 26, transform: `translateX(${interpolate(s, [0, 1], [-80, 0])}px)`, opacity: Math.min(1, s) }}>
-            <div style={{ flex: "0 0 auto", width: 84, height: 84, borderRadius: 99, background: c, color: theme.colors.dark, fontFamily: theme.fonts.display, fontSize: 64, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
+            <div style={{ flex: "0 0 auto", width: 84, height: 84, borderRadius: 99, background: c, color: theme.colors.dark, fontFamily: theme.fonts.display, fontWeight: theme.weights.display, fontSize: 64, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
             <div style={{ background: "rgba(255,255,255,0.95)", color: theme.colors.dark, fontFamily: theme.fonts.body, fontWeight: 600, fontSize: 46, padding: "16px 28px", borderRadius: theme.radius.md }}>{it}</div>
           </div>
         );

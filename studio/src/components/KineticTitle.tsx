@@ -74,14 +74,15 @@ export const KineticTitle: React.FC<{
           opacity: Math.min(1, s * 1.4),
           color: theme.colors.ink,
           fontFamily: theme.fonts.heading,
-          fontWeight: 800,
+          fontWeight: theme.weights.heading,
+          letterSpacing: theme.tracking.heading,
           fontSize: size,
-          textShadow: "0 6px 24px rgba(0,0,0,0.35)",
+          textShadow: theme.textShadow,
           verticalAlign: "middle",
         };
         if (t.kind === "display")
           return (
-            <span key={k} style={{ ...base, fontFamily: theme.fonts.display, fontWeight: 400, fontSize: size * 1.55, color: accent, letterSpacing: 1 }}>
+            <span key={k} style={{ ...base, fontFamily: theme.fonts.display, fontWeight: theme.weights.display, fontSize: size * (theme.displayUppercase ? 1.55 : 1.3), color: accent, letterSpacing: theme.tracking.display }}>
               {t.text}
             </span>
           );

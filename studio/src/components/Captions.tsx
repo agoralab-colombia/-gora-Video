@@ -6,7 +6,7 @@ import { palette, theme } from "../theme";
 import { pop } from "./anim";
 
 /** Subtítulos estilo TikTok: páginas de 2-4 palabras con la palabra activa resaltada. */
-export const Captions: React.FC<{ data: Caption[]; style?: "karaoke" | "box" | "minimal"; y?: number; color?: string }> = ({ data, style = "karaoke", y = 68, color }) => {
+export const Captions: React.FC<{ data: Caption[]; style?: "karaoke" | "box" | "minimal" | "clean"; y?: number; color?: string }> = ({ data, style = "karaoke", y = 68, color }) => {
   const { fps } = useVideoConfig();
   const { pages } = useMemo(() => createTikTokStyleCaptions({ captions: data, combineTokensWithinMilliseconds: 900 }), [data]);
   return (
@@ -32,6 +32,21 @@ const Page: React.FC<{ page: ReturnType<typeof createTikTokStyleCaptions>["pages
   const nowMs = page.startMs + (frame / fps) * 1000;
   const s = pop(frame, fps);
   const hi = palette(color ?? "accent");
+  if (style === "clean") {
+    // Estilo editorial: blanco, sin contorno, la palabra que suena pasa a negrita
+    return (
+      <div style={{ position: "absolute", left: theme.safe.left, right: theme.safe.right, top: `${y}%`, transform: "translateY(-50%)", textAlign: "center", opacity: Math.min(1, s * 1.5) }}>
+        {page.tokens.map((t, k) => {
+          const active = nowMs >= t.fromMs && nowMs < t.toMs;
+          return (
+            <span key={k} style={{ fontFamily: theme.fonts.body, fontWeight: active ? 800 : 400, letterSpacing: "-0.02em", fontSize: 72, lineHeight: 1.15, color: color ? (active ? hi : "#fff") : "#fff", textShadow: theme.textShadow, whiteSpace: "pre" }}>
+              {t.text}
+            </span>
+          );
+        })}
+      </div>
+    );
+  }
   return (
     <div style={{ position: "absolute", left: theme.safe.left, right: theme.safe.right, top: `${y}%`, transform: `translateY(-50%) scale(${0.85 + 0.15 * s})`, textAlign: "center" }}>
       <span
