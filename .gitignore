@@ -3,3 +3,6 @@ out/
 .DS_Store
 *.log
 __pycache__/
+
+# Videos originales pesados (se descargan de Drive, no se versionan)
+videos/*/original.*
