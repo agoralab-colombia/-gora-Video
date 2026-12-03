@@ -13,6 +13,7 @@ Guía para el usuario (cómo pedir cada estilo): `GUIA-ESTILOS.md`.
 - `scripts/render.mjs` — renderiza un spec (`--still=t`, `--preview`, `--safe`).
 - `scripts/ff.sh` — utilidades FFmpeg (vertical, cortes, loudness, silencios, export, hoja de contactos, versión liviana).
 - `scripts/transcribe.py` — transcripción palabra por palabra (faster-whisper).
+- `videos/sonidos/` — biblioteca de sonidos **originales** (CC0): efectos `.wav` y cama musical `.mp3`, con `CATALOGO.md`. Se regenera con `scripts/gen_sonidos.py`. Se usan en el spec (`sfx`, `music`) con rutas `sonidos/<archivo>`. Para añadir sonidos de terceros: solo libres y con la licencia anotada en el catálogo.
 - `out/` — renders (ignorado por git).
 
 ## Paquetes de skills (`plugins/`, marketplace en `.claude-plugin/marketplace.json`)

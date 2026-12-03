@@ -7,3 +7,5 @@ __pycache__/
 # Videos originales pesados (se descargan de Drive, no se versionan)
 videos/*/original.*
 videos/camila-mateo/
+videos/titulos-falsos/
+videos/titulos-falsos-personas/
