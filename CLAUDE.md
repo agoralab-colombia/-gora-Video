@@ -5,6 +5,8 @@ educativos, interactivos y de marca, con burbujas, imágenes y clips de referenc
 mixta, subtítulos animados y motion graphics. El usuario trabaja normalmente desde **Claude Code en iPhone**
 (sesiones en la nube): entrega siempre previsualizaciones con SendUserFile y responde en español.
 
+Guía para el usuario (cómo pedir cada estilo): `GUIA-ESTILOS.md`.
+
 ## Estructura
 - `studio/` — proyecto Remotion 4 (React). Componentes en `src/components/`, plantilla principal `src/compositions/Short.tsx`, tipos del spec en `src/types.ts`, temas de marca en `src/theme.ts` (`agora`, `vitrina`, `noticias`, `corporativo`; se elige con `"theme"` en el spec), fuentes locales en `src/fonts.ts`.
 - `videos/<slug>/` — un video = `spec.json` + sus assets (imágenes, clips, audio, captions.json). Es el `publicDir` de Remotion: las rutas del spec son relativas a `videos/`.
