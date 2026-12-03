@@ -1,0 +1,7 @@
+{
+  "name": "agora-reels-institucional",
+  "version": "1.0.0",
+  "description": "Paquete de estilo serio para reels: noticias/explicativos y escuela corporativa. Temas noticias y corporativo, rótulos de noticiero, gráficos con fuente, citas, líneas de tiempo, lecciones, pasos, comparaciones y quiz. Requiere agora-video-base.",
+  "author": { "name": "Ágora Lab Colombia" },
+  "keywords": ["noticias", "explicativos", "e-learning", "corporativo", "reels"]
+}

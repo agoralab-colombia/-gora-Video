@@ -1,0 +1,31 @@
+{
+  "title": "Demo noticias: verifica antes de compartir",
+  "theme": "noticias",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 21,
+  "background": { "type": "studio" },
+  "layers": [
+    { "type": "headline", "from": 0, "duration": 4.2, "kicker": "Explicado", "text": "¿Cómo saber si|una noticia|es falsa?", "size": 104, "y": 34 },
+    { "type": "newsbar", "from": 0.8, "duration": 3.4, "tag": "Explicado", "title": "Verifica antes de compartir", "sub": "Ágora Lab · Alfabetización mediática", "y": 60 },
+
+    { "type": "article", "from": 4.2, "duration": 4.4, "outlet": "Diario Ejemplo", "category": "Pieza de ejemplo", "title": "Titular llamativo que no cita ninguna fuente", "date": "Ejemplo ilustrativo · no es una noticia real", "y": 33, "w": 82 },
+    { "type": "newsbar", "from": 4.8, "duration": 3.8, "tag": "Clave 1", "title": "Revisa quién lo publica", "sub": "¿Es un medio reconocido? ¿Tiene autor y fecha?", "y": 61, "color": "primary" },
+
+    { "type": "timeline", "from": 8.6, "duration": 4.6, "title": "Antes de compartir", "items": [
+      { "date": "Paso 1", "text": "Busca la fuente original" },
+      { "date": "Paso 2", "text": "Compara con otros medios" },
+      { "date": "Paso 3", "text": "Revisa la fecha y el contexto" }
+    ], "y": 45 },
+
+    { "type": "chart", "from": 13.2, "duration": 4.2, "title": "Ejemplo de gráfico: ¿dónde se informa tu audiencia?", "items": [
+      { "label": "Redes sociales", "value": 60 },
+      { "label": "Televisión", "value": 25 },
+      { "label": "Prensa", "value": 15 }
+    ], "unit": "%", "highlight": 0, "source": "Datos ilustrativos, no reales", "y": 42 },
+
+    { "type": "quote", "from": 17.4, "duration": 3.6, "text": "Aquí va una declaración textual, verificada y con su fuente.", "author": "Nombre Apellido", "role": "Cargo · Institución", "source": "Cita de ejemplo", "y": 40 },
+
+    { "type": "ticker", "from": 0.4, "duration": 20.6, "label": "En breve", "items": ["Contenido de ejemplo del paquete institucional", "Verifica siempre la fuente", "Las cifras de este demo son ilustrativas"], "y": 73 }
+  ]
+}

@@ -10,6 +10,7 @@ import { RefClip } from "../components/RefClip";
 import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
+import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
 import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
 
@@ -51,6 +52,30 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Stack {...l} duration={d} />;
     case "anim":
       return <AnimClip {...l} duration={d} />;
+    case "newsbar":
+      return <NewsBar {...l} duration={d} />;
+    case "headline":
+      return <Headline {...l} duration={d} />;
+    case "ticker":
+      return <Ticker {...l} duration={d} />;
+    case "quote":
+      return <Quote {...l} duration={d} />;
+    case "chart":
+      return <Chart {...l} duration={d} />;
+    case "article":
+      return <Article {...l} duration={d} />;
+    case "timeline":
+      return <Timeline {...l} duration={d} />;
+    case "lesson":
+      return <Lesson {...l} duration={d} />;
+    case "steps":
+      return <Steps {...l} duration={d} />;
+    case "compare":
+      return <Compare {...l} duration={d} />;
+    case "quiz":
+      return <Quiz {...l} duration={d} />;
+    case "callout":
+      return <Callout {...l} duration={d} />;
   }
 };
 

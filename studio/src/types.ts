@@ -23,6 +23,19 @@ export type Layer = Timed &
     | { type: "flash"; color?: string }
     | ({ type: "hero"; big: string; small?: string; sub?: string; size?: number; color?: string; smallColor?: string; font?: "grotesk" | "rounded"; align?: "left" | "center" | "right"; stars?: boolean } & Pos)
     | ({ type: "select"; lines: string[]; size?: number; color?: string; highlight?: string; highlightInk?: string; cursor?: boolean; delay?: number } & Pos)
+    // ── Paquete institucional (noticias / corporativo) ──
+    | { type: "newsbar"; tag?: string; title: string; sub?: string; live?: boolean; color?: string; y?: number }
+    | ({ type: "headline"; kicker?: string; text: string; byline?: string; size?: number; color?: string; align?: "left" | "center" } & Pos)
+    | { type: "ticker"; label?: string; items: string[]; speed?: number; color?: string; y?: number }
+    | { type: "quote"; text: string; author: string; role?: string; source?: string; color?: string; y?: number }
+    | { type: "chart"; title: string; items: { label: string; value: number }[]; unit?: string; source?: string; highlight?: number; decimals?: number; note?: string; y?: number }
+    | ({ type: "article"; outlet: string; category?: string; title: string; date?: string; src?: string; rotate?: number } & Pos)
+    | { type: "timeline"; title?: string; items: { date: string; text: string }[]; color?: string; y?: number }
+    | { type: "lesson"; module?: string; lesson?: string; title: string; current?: number; total?: number; color?: string; y?: number }
+    | { type: "steps"; title?: string; items: string[]; color?: string; y?: number }
+    | { type: "compare"; left: { title: string; items: string[] }; right: { title: string; items: string[] }; y?: number }
+    | { type: "quiz"; question: string; options: string[]; answer: number; revealAt?: number; explain?: string; y?: number }
+    | ({ type: "callout"; label?: string; title?: string; text: string; icon?: string; color?: string } & Pos)
     | ({ type: "anim"; scene: "urna" | "voces" | "derechos" | "balanza" | "comunidad"; label?: string; bg?: string; frame?: "card" | "phone" | "none" } & Pos)
     | ({ type: "stack"; bars: { text: string; bg?: string; color?: string; size?: number }[]; size?: number; handle?: boolean; align?: "left" | "center" | "right" } & Pos)
   );
@@ -37,11 +50,11 @@ export type Caption = {
 
 export type ShortSpec = {
   title?: string;
-  theme?: "agora" | "vitrina"; // sistema de diseño (studio/src/theme.ts)
+  theme?: "agora" | "vitrina" | "noticias" | "corporativo"; // sistema de diseño (studio/src/theme.ts)
   format?: "vertical" | "square" | "portrait" | "horizontal"; // 9:16, 1:1, 4:5, 16:9
   fps?: number;
   duration: number; // segundos totales
-  background?: { type: "gradient" | "solid" | "video" | "image"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
+  background?: { type: "gradient" | "solid" | "video" | "image" | "studio" | "paper"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
   music?: { src: string; volume?: number; fadeOut?: number };
   sfx?: { src: string; at: number; volume?: number }[];
   captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal" | "clean"; y?: number; color?: string };

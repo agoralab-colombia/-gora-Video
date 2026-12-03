@@ -27,6 +27,7 @@ const agora = {
     tech: "'Space Grotesk', sans-serif", // datos, cifras
     mono: "'JetBrains Mono', monospace", // código
     rounded: "'Poppins', sans-serif", // titulares gruesos redondeados
+    label: "'Montserrat', sans-serif", // etiquetas en mayúsculas (componentes institucionales)
   },
   weights: { display: 400, heading: 800, light: 500, body: 600, rounded: 800 },
   tracking: { display: "0.01em", heading: "0em" },
@@ -73,6 +74,7 @@ const vitrina: Theme = {
     tech: "'Inter Tight', sans-serif",
     mono: "'JetBrains Mono', monospace",
     rounded: "'Poppins', sans-serif",
+    label: "'Inter Tight', sans-serif",
   },
   weights: { display: 800, heading: 700, light: 400, body: 500, rounded: 800 },
   tracking: { display: "-0.045em", heading: "-0.03em" },
@@ -83,7 +85,91 @@ const vitrina: Theme = {
   safe: { top: 220, bottom: 420, left: 70, right: 160 },
 };
 
-export const themes: Record<string, Theme> = { agora, vitrina };
+// ───────────── Paquete institucional ─────────────
+
+/**
+ * "noticias": página de noticias / explicativos. Azul marino institucional, rojo de última hora,
+ * titulares en serif (Source Serif 4), rótulos en IBM Plex Sans Condensed, esquinas rectas.
+ */
+const noticias: Theme = {
+  name: "noticias",
+  colors: {
+    bg: "#0A1A33",
+    bgAlt: "#06101F",
+    ink: "#FFFFFF",
+    inkSoft: "rgba(255,255,255,0.75)",
+    dark: "#0A1A33",
+    primary: "#123A73", // azul institucional
+    accent: "#F2C14E", // oro sobrio (resaltes, cifras)
+    pop: "#D7263D", // rojo "última hora"
+    cool: "#4FA3D9", // azul informativo
+    cream: "#F4F1EA", // papel
+    bubble: "#FFFFFF",
+    bubbleInk: "#0A1A33",
+  },
+  fonts: {
+    display: "'Source Serif 4', Georgia, serif",
+    heading: "'IBM Plex Sans Condensed', sans-serif",
+    light: "'IBM Plex Sans', sans-serif",
+    body: "'IBM Plex Sans', sans-serif",
+    serif: "'Source Serif 4', Georgia, serif",
+    hand: "'Source Serif 4', Georgia, serif",
+    tech: "'IBM Plex Sans Condensed', sans-serif",
+    mono: "'IBM Plex Mono', monospace",
+    rounded: "'IBM Plex Sans', sans-serif",
+    label: "'IBM Plex Sans Condensed', sans-serif",
+  },
+  weights: { display: 700, heading: 700, light: 400, body: 500, rounded: 700 },
+  tracking: { display: "-0.015em", heading: "0.01em" },
+  displayUppercase: false,
+  radius: { sm: 2, md: 4, lg: 6, pill: 999, box: 0 },
+  shadow: "0 12px 32px rgba(0,0,0,0.35)",
+  textShadow: "0 2px 8px rgba(0,0,0,0.45)",
+  safe: { top: 220, bottom: 420, left: 70, right: 160 },
+};
+
+/**
+ * "corporativo": escuela corporativa / microlearning. Fondo claro, azul corporativo, turquesa y ámbar,
+ * todo en Plus Jakarta Sans, tarjetas blancas con sombra suave. OJO: tinta oscura sobre fondo claro.
+ */
+const corporativo: Theme = {
+  name: "corporativo",
+  colors: {
+    bg: "#F5F7FB",
+    bgAlt: "#E9EEF7",
+    ink: "#14213D",
+    inkSoft: "rgba(20,33,61,0.68)",
+    dark: "#14213D",
+    primary: "#1F5EFF", // azul corporativo
+    accent: "#FFB020", // ámbar
+    pop: "#E5484D", // error / alerta
+    cool: "#00A3A3", // turquesa / correcto
+    cream: "#FFF8EC",
+    bubble: "#FFFFFF",
+    bubbleInk: "#14213D",
+  },
+  fonts: {
+    display: "'Plus Jakarta Sans', sans-serif",
+    heading: "'Plus Jakarta Sans', sans-serif",
+    light: "'Plus Jakarta Sans', sans-serif",
+    body: "'Plus Jakarta Sans', sans-serif",
+    serif: "'Source Serif 4', Georgia, serif",
+    hand: "'Plus Jakarta Sans', sans-serif",
+    tech: "'Plus Jakarta Sans', sans-serif",
+    mono: "'IBM Plex Mono', monospace",
+    rounded: "'Plus Jakarta Sans', sans-serif",
+    label: "'Plus Jakarta Sans', sans-serif",
+  },
+  weights: { display: 800, heading: 700, light: 400, body: 500, rounded: 800 },
+  tracking: { display: "-0.03em", heading: "-0.01em" },
+  displayUppercase: false,
+  radius: { sm: 10, md: 18, lg: 26, pill: 999, box: 8 },
+  shadow: "0 14px 36px rgba(20,33,61,0.12)",
+  textShadow: "none",
+  safe: { top: 220, bottom: 420, left: 70, right: 160 },
+};
+
+export const themes: Record<string, Theme> = { agora, vitrina, noticias, corporativo };
 
 export const theme: Theme = structuredClone(agora);
 

@@ -6,19 +6,21 @@ mixta, subtítulos animados y motion graphics. El usuario trabaja normalmente de
 (sesiones en la nube): entrega siempre previsualizaciones con SendUserFile y responde en español.
 
 ## Estructura
-- `studio/` — proyecto Remotion 4 (React). Componentes en `src/components/`, plantilla principal `src/compositions/Short.tsx`, tipos del spec en `src/types.ts`, temas de marca en `src/theme.ts` (`agora`, `vitrina`; se elige con `"theme"` en el spec), fuentes locales en `src/fonts.ts`.
+- `studio/` — proyecto Remotion 4 (React). Componentes en `src/components/`, plantilla principal `src/compositions/Short.tsx`, tipos del spec en `src/types.ts`, temas de marca en `src/theme.ts` (`agora`, `vitrina`, `noticias`, `corporativo`; se elige con `"theme"` en el spec), fuentes locales en `src/fonts.ts`.
 - `videos/<slug>/` — un video = `spec.json` + sus assets (imágenes, clips, audio, captions.json). Es el `publicDir` de Remotion: las rutas del spec son relativas a `videos/`.
 - `scripts/render.mjs` — renderiza un spec (`--still=t`, `--preview`, `--safe`).
 - `scripts/ff.sh` — utilidades FFmpeg (vertical, cortes, loudness, silencios, export, hoja de contactos, versión liviana).
 - `scripts/transcribe.py` — transcripción palabra por palabra (faster-whisper).
 - `out/` — renders (ignorado por git).
 
-## Skills del proyecto (`.claude/skills/`)
-- `editar-video` — flujo maestro de punta a punta (empieza aquí).
-- `guion-video` — ganchos, estructuras y storyboard → línea de tiempo.
-- `diseno-motion` — sistema de diseño, tipografía mixta, burbujas, referencias, animación.
-- `subtitulos` — transcripción, corrección y estilos de captions.
-- `qa-video` — checklist de calidad, especificaciones y entrega.
+## Paquetes de skills (`plugins/`, marketplace en `.claude-plugin/marketplace.json`)
+Las skills viven en `plugins/<paquete>/skills/` y `.claude/skills/` las enlaza (symlinks) para que carguen en este repo.
+Edita siempre el archivo dentro de `plugins/`.
+- **agora-video-base** (motor): `editar-video` (flujo maestro, empieza aquí), `guion-video`, `subtitulos`, `qa-video`.
+- **agora-reels-social**: `diseno-motion` — temas `agora`/`vitrina`, burbujas, tipografía mixta, clips animados.
+- **agora-reels-institucional**: `diseno-institucional`, `noticias-explicativas`, `formacion-corporativa` — temas `noticias`/`corporativo`.
+Instalar en otro proyecto: `/plugin marketplace add agoralab-colombia/-gora-video` y luego `/plugin install agora-reels-institucional@agora-video` (los paquetes de estilo necesitan el motor `studio/` de este repo).
+Los paquetes son aditivos: un paquete nuevo no debe cambiar el aspecto de los temas existentes (verifica con un fotograma antes/después).
 
 ## Comandos
 ```bash

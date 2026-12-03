@@ -1,0 +1,7 @@
+{
+  "name": "agora-video-base",
+  "version": "1.0.0",
+  "description": "Motor de edición de reels de Ágora Video (Remotion + FFmpeg): flujo de edición, guion, subtítulos y control de calidad. Base de los paquetes de estilo.",
+  "author": { "name": "Ágora Lab Colombia" },
+  "keywords": ["video", "reels", "remotion", "ffmpeg", "subtitulos"]
+}

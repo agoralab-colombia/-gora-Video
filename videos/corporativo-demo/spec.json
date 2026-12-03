@@ -1,0 +1,20 @@
+{
+  "title": "Demo corporativo: feedback útil",
+  "theme": "corporativo",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 22,
+  "background": { "type": "paper" },
+  "progressBar": "primary",
+  "layers": [
+    { "type": "lesson", "from": 0, "duration": 4, "module": "Módulo 1", "lesson": "Lección 2", "title": "Cómo dar|feedback útil", "current": 2, "total": 4, "y": 42 },
+
+    { "type": "steps", "from": 4, "duration": 5, "title": "Modelo en 3 pasos", "items": ["Describe la situación concreta", "Explica el impacto", "Propón el siguiente paso"], "y": 46 },
+
+    { "type": "compare", "from": 9, "duration": 4.2, "left": { "title": "Así sí", "items": ["“En la reunión de ayer…”", "Hechos observables", "Tono de ayuda"] }, "right": { "title": "Así no", "items": ["“Siempre haces…”", "Juicios personales", "Tono de reproche"] }, "y": 46 },
+
+    { "type": "quiz", "from": 13.2, "duration": 5.3, "question": "¿Cuál es un buen feedback?", "options": ["“Eres muy desordenado”", "“El informe llegó tarde y retrasó al equipo”", "“Nunca cumples”"], "answer": 1, "revealAt": 3.2, "explain": "Describe un hecho y su impacto, sin juzgar a la persona.", "y": 46 },
+
+    { "type": "callout", "from": 18.5, "duration": 3.5, "label": "Idea clave", "icon": "💡", "title": "Hecho, impacto, acción", "text": "Así el feedback se entiende y se aplica.", "y": 46 }
+  ]
+}

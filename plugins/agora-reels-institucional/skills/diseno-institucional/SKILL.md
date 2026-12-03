@@ -1,0 +1,46 @@
+---
+name: diseno-institucional
+description: Sistema de diseño sobrio para reels serios — páginas de noticias, explicativos, instituciones, escuelas corporativas y formación interna. Temas "noticias" y "corporativo", fondos studio/paper y capas newsbar, headline, ticker, quote, chart, article, timeline, lesson, steps, compare, quiz y callout. Úsala cuando el video deba verse informativo, institucional o corporativo en lugar de "social/divertido".
+---
+
+# Diseño institucional (noticias y corporativo)
+
+Requiere el motor del repositorio Ágora Video (`studio/`, `scripts/`), que incluye el plugin `agora-video-base`.
+Este paquete **no modifica** los temas sociales (`agora`, `vitrina`): solo añade temas y capas.
+
+## Temas
+| | `noticias` | `corporativo` |
+|---|---|---|
+| Uso | Medios, explicativos, verificación, institucional | Escuela corporativa, onboarding, microlearning |
+| Fondo recomendado | `{"type":"studio"}` (marino, retícula, barrido de luz) | `{"type":"paper"}` (claro, retícula, formas suaves) |
+| Colores | marino `#0A1A33`, azul `#123A73`, rojo `#D7263D`, oro `#F2C14E`, papel `#F4F1EA` | tinta `#14213D`, azul `#1F5EFF`, turquesa `#00A3A3`, ámbar `#FFB020`, rojo `#E5484D` |
+| Tipografía | Source Serif 4 (titulares) · IBM Plex Sans Condensed (rótulos) · IBM Plex Sans (texto) · IBM Plex Mono (cifras) | Plus Jakarta Sans (todo) · IBM Plex Mono (cifras) |
+| Esquinas | rectas (0–4 px) | suaves (8–26 px) |
+| Tinta | blanca sobre oscuro | **oscura sobre claro** |
+
+Para un cliente: copia `corporativo` o `noticias` en `studio/src/theme.ts`, cambia `name` y colores de su manual de marca, regístralo en `themes` y en `types.ts`.
+
+## Capas (tiempos en segundos; `y` = centro vertical en %)
+- `headline` — antetítulo con filete + titular serif línea a línea: `{"type":"headline","kicker":"Explicado","text":"¿Cómo saber si|una noticia|es falsa?","size":104,"y":34}`
+- `newsbar` — rótulo de noticiero: `{"type":"newsbar","tag":"Última hora","live":true,"title":"…","sub":"Fuente · fecha","y":60}` (`color` de la etiqueta: `pop` rojo por defecto, `primary` para secciones)
+- `ticker` — cintillo que se desplaza: `{"type":"ticker","label":"En breve","items":["…","…"],"y":73}` (no bajes de y=73: debajo lo tapa la app)
+- `quote` — cita textual: `{"type":"quote","text":"…","author":"…","role":"…","source":"…"}`
+- `chart` — barras horizontales con fuente: `{"type":"chart","title":"…","items":[{"label":"A","value":40}],"unit":"%","highlight":0,"source":"DANE, 2025"}`. Sin `source` muestra un aviso rojo: no lo entregues así.
+- `article` — tarjeta de nota/artículo de referencia con resaltado del titular (y foto opcional `src`).
+- `timeline` — hitos con fecha: `{"type":"timeline","title":"…","items":[{"date":"1991","text":"…"}]}`
+- `lesson` — cabecera de lección: `{"type":"lesson","module":"Módulo 1","lesson":"Lección 2","title":"Cómo dar|feedback útil","current":2,"total":4}`
+- `steps` — proceso numerado: `{"type":"steps","title":"Modelo en 3 pasos","items":["…","…","…"]}`
+- `compare` — dos columnas ✓/✕: `{"type":"compare","left":{"title":"Así sí","items":[…]},"right":{"title":"Así no","items":[…]}}`
+- `quiz` — pregunta con cuenta regresiva y revelación: `{"type":"quiz","question":"…","options":["…","…","…"],"answer":1,"revealAt":3.2,"explain":"…"}` (`revealAt` relativo al inicio de la capa)
+- `callout` — idea clave / advertencia: `{"type":"callout","label":"Idea clave","icon":"💡","title":"…","text":"…","color":"primary"}`
+También sirven `image`, `clip`, `lowerThird` y `stat` del motor base. Ejemplos completos: `videos/noticias-demo/spec.json`, `videos/corporativo-demo/spec.json`.
+
+## Reglas de estilo (lo que lo hace verse "serio")
+- Un bloque de información por pantalla; nada de rotaciones (salvo `article`, −1.5°), ni rebotes exagerados, ni burbujas de cómic.
+- Emojis: ninguno en `noticias`; máximo uno en `corporativo` (íconos de `callout`).
+- Un solo color de acento por pantalla. Rojo solo para "última hora", errores o el dato destacado.
+- Texto mínimo 32 px; titulares 90–110 px; cifras en monoespaciada.
+- Ritmo más pausado que en social: 3–5 s por pantalla, transiciones por desvanecimiento/barrido.
+- Subtítulos: `"style":"box"` (noticias y corporativo) o `"minimal"`; nunca `karaoke`.
+- Barra de progreso: útil en formación (`"progressBar":"primary"`), opcional en noticias.
+- Fuente y fecha visibles siempre que haya datos, citas o capturas de terceros.

@@ -1,0 +1,7 @@
+{
+  "name": "agora-reels-social",
+  "version": "1.0.0",
+  "description": "Paquete de estilo social para reels: temas agora y vitrina, tipografía mixta, burbujas, texto seleccionado, barras apiladas y clips de referencia animados. Requiere agora-video-base.",
+  "author": { "name": "Ágora Lab Colombia" },
+  "keywords": ["reels", "instagram", "tiktok", "motion-graphics"]
+}

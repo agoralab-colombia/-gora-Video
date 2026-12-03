@@ -55,10 +55,16 @@ y la skill `diseno-motion` para elegir capas, tipografías, colores y posiciones
 }
 ```
 Capas: `title`, `bubble`, `image`, `clip`, `stat`, `list`, `lowerThird`, `emoji`, `flash`, y las editoriales `hero`, `select`, `stack` (ver skill `diseno-motion`).
-Tema: `"theme": "agora"` (por defecto) o `"vitrina"` (estilo reels de marca de Instagram). Ejemplo completo: `videos/vitrina-demo/spec.json`.
+Paquete institucional: `newsbar`, `headline`, `ticker`, `quote`, `chart`, `article`, `timeline`, `lesson`, `steps`, `compare`, `quiz`, `callout` (ver skill `diseno-institucional`).
+
+**Elige el paquete según el tono del pedido:**
+- Social / marca / entretenido → temas `agora` o `vitrina` (skill `diseno-motion`). Ejemplos: `videos/vitrina-demo`, `videos/democracia`.
+- Serio / noticias / institucional → tema `noticias` + fondo `studio` (skills `diseno-institucional`, `noticias-explicativas`). Ejemplo: `videos/noticias-demo`.
+- Formación / escuela corporativa → tema `corporativo` + fondo `paper` (skills `diseno-institucional`, `formacion-corporativa`). Ejemplo: `videos/corporativo-demo`.
+Si el pedido es ambiguo, pregunta al usuario cuál quiere.
 Posición: `x`,`y` = centro en % del lienzo; `w` = ancho en %; `rotate` en grados.
 Formatos: `vertical` 1080×1920 · `portrait` 1080×1350 · `square` 1080×1080 · `horizontal` 1920×1080.
-Fondo: `gradient` (con `colors`), `solid`, `image`, `video` (a-roll).
+Fondo: `gradient` (con `colors`), `solid`, `image`, `video` (a-roll), `studio` (plató de noticias), `paper` (aula corporativa).
 Los tipos exactos están en `studio/src/types.ts`; si falta un efecto, créalo en `studio/src/components/` y regístralo en `compositions/Short.tsx`.
 
 ## 5. Previsualizar barato antes de renderizar
