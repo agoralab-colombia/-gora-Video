@@ -9,6 +9,7 @@ import { RefImage } from "../components/RefImage";
 import { RefClip } from "../components/RefClip";
 import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
+import { AnimClip } from "../components/AnimClip";
 import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
 
@@ -48,6 +49,8 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Select {...l} duration={d} />;
     case "stack":
       return <Stack {...l} duration={d} />;
+    case "anim":
+      return <AnimClip {...l} duration={d} />;
   }
 };
 

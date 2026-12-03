@@ -23,6 +23,7 @@ export type Layer = Timed &
     | { type: "flash"; color?: string }
     | ({ type: "hero"; big: string; small?: string; sub?: string; size?: number; color?: string; smallColor?: string; font?: "grotesk" | "rounded"; align?: "left" | "center" | "right"; stars?: boolean } & Pos)
     | ({ type: "select"; lines: string[]; size?: number; color?: string; highlight?: string; highlightInk?: string; cursor?: boolean; delay?: number } & Pos)
+    | ({ type: "anim"; scene: "urna" | "voces" | "derechos" | "balanza" | "comunidad"; label?: string; bg?: string; frame?: "card" | "phone" | "none" } & Pos)
     | ({ type: "stack"; bars: { text: string; bg?: string; color?: string; size?: number }[]; size?: number; handle?: boolean; align?: "left" | "center" | "right" } & Pos)
   );
 

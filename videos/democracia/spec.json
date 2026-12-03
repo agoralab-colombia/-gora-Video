@@ -4,23 +4,185 @@
   "format": "vertical",
   "fps": 30,
   "duration": 20,
-  "background": { "type": "video", "src": "democracia/fondo.mp4", "volume": 0 },
+  "background": {
+    "type": "video",
+    "src": "democracia/fondo.mp4",
+    "volume": 0
+  },
   "layers": [
-    { "type": "select", "from": 0, "duration": 3.2, "lines": ["La democracia", "[no es solo votar]"], "size": 128, "y": 52, "delay": 0.6 },
-    { "type": "emoji", "from": 0.3, "duration": 2.9, "emoji": "🗳️", "x": 50, "y": 33, "size": 190 },
-
-    { "type": "hero", "from": 3.2, "duration": 3.0, "big": "Es decidir", "small": "entre todos", "size": 178, "x": 48, "y": 52 },
-    { "type": "bubble", "from": 4.3, "duration": 1.9, "text": "Tu voz también cuenta", "variant": "cream", "tail": "bottom", "x": 50, "y": 34, "w": 62, "size": 42, "rotate": -2 },
-
-    { "type": "emoji", "from": 6.4, "duration": 3.4, "emoji": "🗣️", "x": 50, "y": 33, "size": 170 },
-    { "type": "stack", "from": 6.4, "duration": 3.4, "bars": [{ "text": "Te protege" }, { "text": "Libertad de expresión" }, { "text": "Derechos para todos", "bg": "accent", "color": "dark" }], "size": 100, "y": 53 },
-
-    { "type": "hero", "from": 9.8, "duration": 3.0, "big": "Límites", "small": "al poder", "size": 240, "y": 50 },
-    { "type": "bubble", "from": 10.9, "duration": 1.9, "text": "Nadie está por encima de la ley", "emoji": "⚖️", "variant": "light", "tail": "none", "x": 50, "y": 68, "w": 76, "size": 40, "rotate": 2 },
-
-    { "type": "select", "from": 12.8, "duration": 3.0, "lines": ["Si participas,", "[todos ganamos]"], "size": 128, "y": 52, "delay": 0.5, "highlight": "accent", "highlightInk": "dark" },
-
-    { "type": "hero", "from": 15.8, "duration": 4.2, "big": "Cuídala|participa", "sub": "(infórmate · vota · opina)", "font": "rounded", "stars": true, "size": 155, "y": 47, "x": 47 },
-    { "type": "stack", "from": 17.4, "duration": 2.6, "bars": [{ "text": "Guárdalo y compártelo", "bg": "pop", "color": "accent" }], "handle": false, "size": 66, "y": 70 }
+    {
+      "type": "anim",
+      "scene": "urna",
+      "from": 0.15,
+      "duration": 3.05,
+      "label": "Votar",
+      "x": 50,
+      "y": 32,
+      "w": 60,
+      "rotate": -2
+    },
+    {
+      "type": "anim",
+      "scene": "voces",
+      "from": 3.2,
+      "duration": 3.0,
+      "label": "Opinar",
+      "x": 50,
+      "y": 31,
+      "w": 60,
+      "rotate": 2
+    },
+    {
+      "type": "anim",
+      "scene": "derechos",
+      "from": 6.4,
+      "duration": 3.4,
+      "label": "Tus derechos",
+      "x": 50,
+      "y": 31,
+      "w": 58,
+      "rotate": -2
+    },
+    {
+      "type": "anim",
+      "scene": "balanza",
+      "from": 9.8,
+      "duration": 3.0,
+      "label": "Equilibrio",
+      "x": 50,
+      "y": 30,
+      "w": 58,
+      "rotate": 2
+    },
+    {
+      "type": "anim",
+      "scene": "comunidad",
+      "from": 12.8,
+      "duration": 3.0,
+      "label": "Participar",
+      "x": 50,
+      "y": 31,
+      "w": 60,
+      "rotate": -2
+    },
+    {
+      "type": "select",
+      "from": 0,
+      "duration": 3.2,
+      "lines": [
+        "La democracia",
+        "[no es solo votar]"
+      ],
+      "size": 120,
+      "y": 67,
+      "delay": 0.6
+    },
+    {
+      "type": "hero",
+      "from": 3.2,
+      "duration": 3.0,
+      "big": "Es decidir",
+      "small": "entre todos",
+      "size": 178,
+      "x": 48,
+      "y": 67
+    },
+    {
+      "type": "bubble",
+      "from": 4.3,
+      "duration": 1.9,
+      "text": "Tu voz también cuenta",
+      "variant": "cream",
+      "tail": "bottom",
+      "x": 62,
+      "y": 52,
+      "w": 56,
+      "size": 38,
+      "rotate": -2
+    },
+    {
+      "type": "stack",
+      "from": 6.4,
+      "duration": 3.4,
+      "bars": [
+        {
+          "text": "Te protege"
+        },
+        {
+          "text": "Libertad de expresión"
+        },
+        {
+          "text": "Derechos para todos",
+          "bg": "accent",
+          "color": "dark"
+        }
+      ],
+      "size": 92,
+      "y": 68
+    },
+    {
+      "type": "hero",
+      "from": 9.8,
+      "duration": 3.0,
+      "big": "Límites",
+      "small": "al poder",
+      "size": 220,
+      "y": 66
+    },
+    {
+      "type": "bubble",
+      "from": 10.9,
+      "duration": 1.9,
+      "text": "Nadie está por encima de la ley",
+      "emoji": "⚖️",
+      "variant": "light",
+      "tail": "none",
+      "x": 50,
+      "y": 51,
+      "w": 70,
+      "size": 36,
+      "rotate": 2
+    },
+    {
+      "type": "select",
+      "from": 12.8,
+      "duration": 3.0,
+      "lines": [
+        "Si participas,",
+        "[todos ganamos]"
+      ],
+      "size": 120,
+      "y": 67,
+      "delay": 0.5,
+      "highlight": "accent",
+      "highlightInk": "dark"
+    },
+    {
+      "type": "hero",
+      "from": 15.8,
+      "duration": 4.2,
+      "big": "Cuídala|participa",
+      "sub": "(infórmate · vota · opina)",
+      "font": "rounded",
+      "stars": true,
+      "size": 155,
+      "y": 47,
+      "x": 47
+    },
+    {
+      "type": "stack",
+      "from": 17.4,
+      "duration": 2.6,
+      "bars": [
+        {
+          "text": "Guárdalo y compártelo",
+          "bg": "pop",
+          "color": "accent"
+        }
+      ],
+      "handle": false,
+      "size": 66,
+      "y": 70
+    }
   ]
 }

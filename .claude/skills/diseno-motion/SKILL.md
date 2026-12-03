@@ -71,3 +71,12 @@ una sola caja de color por pantalla salvo en `stack`; cifras y ofertas en `stack
 2. Busca la tipografía gratuita equivalente en `@fontsource` (`npm i -E @fontsource/<fuente>`), impórtala en `fonts.ts`.
 3. Copia un tema en `studio/src/theme.ts`, ajusta `colors`, `fonts`, `weights`, `tracking`, `radius`, `textShadow` y regístralo en `themes` y en `types.ts`.
 4. Haz un `videos/<tema>-demo/spec.json` y revisa fotogramas antes de entregar.
+
+## Clips de referencia animados (`anim`)
+Cuando no hay metraje real, usa ilustraciones vectoriales en movimiento dentro de una tarjeta tipo video
+(etiqueta ▶, barra de reproducción, entrada con resorte). Escenas en `studio/src/components/AnimClip.tsx`:
+`urna` (voto que cae y suma), `voces` (personas con burbujas que "escriben"), `derechos` (escudo + check que se dibuja),
+`balanza` (balanza que oscila y se equilibra), `comunidad` (multitud que aparece en ola y salta).
+`{"type":"anim","scene":"urna","label":"Votar","x":50,"y":32,"w":60,"rotate":-2}` — `frame`: `card` | `phone` | `none`.
+Composición: clip arriba (y≈30), texto debajo (y≈65), burbuja solapando el borde inferior de la tarjeta (y≈50).
+Para un tema nuevo, añade una escena como componente SVG (viewBox 1000×1000, colores de `theme.colors`, animación en función de `f`) y regístrala en `scenes`.
