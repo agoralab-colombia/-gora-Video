@@ -1,0 +1,328 @@
+{
+ "theme": "beautyech",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 18,
+ "background": {
+  "type": "gradient",
+  "colors": [
+   "#C99CA4",
+   "#E2DCE4",
+   "#E5D8C9"
+  ]
+ },
+ "layers": [
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 4.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.62
+  },
+  {
+   "type": "veil",
+   "from": 4,
+   "duration": 5.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E2DCE4",
+   "opacity": 0.62
+  },
+  {
+   "type": "veil",
+   "from": 9,
+   "duration": 3.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E5D8C9",
+   "opacity": 0.62
+  },
+  {
+   "type": "veil",
+   "from": 12,
+   "duration": 6,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.62
+  },
+  {
+   "type": "flash",
+   "from": 0,
+   "duration": 0.25,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "title",
+   "from": 0,
+   "duration": 4,
+   "text": "Este [diciembre]|_me elijo a mí._",
+   "size": 124,
+   "x": 48,
+   "y": 22,
+   "w": 84,
+   "color": "#C99CA4",
+   "stagger": 4
+  },
+  {
+   "type": "image",
+   "from": 0.5,
+   "duration": 3.5,
+   "src": "beautyech-dia1/apoyo/camila-apertura.jpg",
+   "frame": "circle",
+   "x": 50,
+   "y": 58,
+   "w": 50,
+   "rotate": -3,
+   "zoom": 1.08
+  },
+  {
+   "type": "emoji",
+   "from": 0.4,
+   "duration": 3.4,
+   "emoji": "✨",
+   "x": 84,
+   "y": 40
+  },
+  {
+   "type": "emoji",
+   "from": 0.8,
+   "duration": 3,
+   "emoji": "🌸",
+   "x": 13,
+   "y": 50
+  },
+  {
+   "type": "bubble",
+   "from": 1.4,
+   "duration": 2.6,
+   "text": "Día 1 · Glow Skin",
+   "emoji": "🤍",
+   "variant": "light",
+   "tail": "none",
+   "x": 50,
+   "y": 78,
+   "w": 62
+  },
+  {
+   "type": "flash",
+   "from": 4,
+   "duration": 0.25,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "title",
+   "from": 4,
+   "duration": 5,
+   "text": "Durante [21 días]|compartiré mi ritual|de _autocuidado._",
+   "size": 100,
+   "x": 48,
+   "y": 20,
+   "w": 84,
+   "color": "#C99CA4",
+   "stagger": 4
+  },
+  {
+   "type": "image",
+   "from": 4.5,
+   "duration": 4.5,
+   "src": "beautyech-dia1/apoyo/caja.jpg",
+   "frame": "polaroid",
+   "x": 27,
+   "y": 62,
+   "w": 36,
+   "rotate": -6,
+   "zoom": 1.08
+  },
+  {
+   "type": "image",
+   "from": 5.6,
+   "duration": 3.4,
+   "src": "beautyech-dia1/apoyo/serum.jpg",
+   "frame": "polaroid",
+   "x": 52,
+   "y": 67,
+   "w": 36,
+   "rotate": 3,
+   "zoom": 1.08
+  },
+  {
+   "type": "image",
+   "from": 6.7,
+   "duration": 2.3,
+   "src": "beautyech-dia1/apoyo/dispositivo.jpg",
+   "frame": "polaroid",
+   "x": 74,
+   "y": 60,
+   "w": 36,
+   "rotate": 7,
+   "zoom": 1.08
+  },
+  {
+   "type": "emoji",
+   "from": 4.6,
+   "duration": 4,
+   "emoji": "🌸",
+   "x": 88,
+   "y": 34
+  },
+  {
+   "type": "emoji",
+   "from": 6,
+   "duration": 3,
+   "emoji": "✨",
+   "x": 10,
+   "y": 36
+  },
+  {
+   "type": "flash",
+   "from": 9,
+   "duration": 0.25,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "title",
+   "from": 9,
+   "duration": 3,
+   "text": "Sin filtros,|con [constancia.]",
+   "size": 132,
+   "x": 48,
+   "y": 22,
+   "w": 84,
+   "color": "#C99CA4",
+   "stagger": 4
+  },
+  {
+   "type": "image",
+   "from": 9.4,
+   "duration": 2.6,
+   "src": "beautyech-dia1/apoyo/barras.jpg",
+   "frame": "card",
+   "x": 50,
+   "y": 62,
+   "w": 76,
+   "rotate": -2,
+   "zoom": 1.08
+  },
+  {
+   "type": "emoji",
+   "from": 9.5,
+   "duration": 2.5,
+   "emoji": "✨",
+   "x": 86,
+   "y": 40
+  },
+  {
+   "type": "emoji",
+   "from": 10,
+   "duration": 2,
+   "emoji": "🌸",
+   "x": 12,
+   "y": 46
+  },
+  {
+   "type": "flash",
+   "from": 12,
+   "duration": 0.25,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "title",
+   "from": 12,
+   "duration": 6,
+   "text": "¿Te [sumas?]",
+   "size": 156,
+   "x": 48,
+   "y": 17,
+   "w": 84,
+   "color": "#C99CA4",
+   "stagger": 4
+  },
+  {
+   "type": "veil",
+   "from": 12.4,
+   "duration": 5.6,
+   "top": 985,
+   "height": 420,
+   "solid": 78,
+   "color": "#FAF6F1",
+   "opacity": 0.92
+  },
+  {
+   "type": "image",
+   "from": 12.3,
+   "duration": 5.7,
+   "src": "beautyech-dia1/apoyo/camila-cierre.jpg",
+   "frame": "circle",
+   "x": 50,
+   "y": 40,
+   "w": 44,
+   "rotate": 3,
+   "zoom": 1.08
+  },
+  {
+   "type": "image",
+   "from": 12.6,
+   "duration": 5.4,
+   "src": "_marca/beautyech/beautyech-cami.png",
+   "frame": "none",
+   "x": 50,
+   "y": 55.5,
+   "w": 29.6
+  },
+  {
+   "type": "text",
+   "from": 12.8,
+   "duration": 5.2,
+   "text": "21 días para florecer con propósito",
+   "left": 96,
+   "top": 1140,
+   "width": 804,
+   "size": 42,
+   "lineHeight": 58,
+   "font": "body",
+   "align": "center"
+  },
+  {
+   "type": "text",
+   "from": 13.0,
+   "duration": 5.0,
+   "text": "Glow Skin · Un reto de Glow Up Club",
+   "left": 96,
+   "top": 1215,
+   "width": 804,
+   "size": 36,
+   "lineHeight": 46,
+   "font": "label",
+   "color": "#76535D",
+   "align": "center"
+  },
+  {
+   "type": "emoji",
+   "from": 12.5,
+   "duration": 5,
+   "emoji": "🌸",
+   "x": 88,
+   "y": 30
+  },
+  {
+   "type": "emoji",
+   "from": 13,
+   "duration": 4.5,
+   "emoji": "✨",
+   "x": 10,
+   "y": 34
+  }
+ ],
+ "title": "Día 1 · v2 pastel (música y gancho)",
+ "music": {
+  "src": "beautyech-dia1/audio/mezcla-gancho.wav",
+  "volume": 1
+ }
+}
