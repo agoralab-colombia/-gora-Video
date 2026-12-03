@@ -15,13 +15,19 @@ Biblioteca **original** de Ágora Video, generada con `scripts/gen_sonidos.py` (
 | `glitch.wav` | 0.30 s | Fallo digital corto: dato en duda, corte brusco |
 | `typewriter.wav` | 0.90 s | Teclas: texto que se escribe |
 | `ping.wav` | 0.70 s | Notificación doble: dato nuevo, pregunta |
-| `cama-tension-100bpm-72s.mp3` | 72.00 s | Cama musical tensa 100 BPM (La menor): fondo de noticias/denuncias; volumen 0.4–0.6 en reels sin voz, 0.10–0.15 bajo una voz |
+| `burbuja.wav` | 0.25 s | Burbuja suave que aparece (uso en cada burbuja de texto) |
+| `tarjeta.wav` | 0.40 s | Tarjeta o titular que se desliza (cada captura de noticia) |
+| `brillo.wav` | 0.60 s | Destello de tres notas: llamada a la acción, dato destacado |
+| `golpe-suave.wav` | 0.35 s | Golpe grave discreto: portada grande o dato importante |
+| `clic.wav` | 0.03 s | Clic de interfaz: cambios menores |
+| `cama-suave-100bpm-80s.mp3` | 80.00 s | Cama suave y rítmica 100 BPM (Am-F-C-G) para ir bajo una voz; volumen 0.12–0.18. Los efectos caen bien en múltiplos de 0.3 s (corcheas) |
+| `cama-tension-100bpm-80s.mp3` | 80.00 s | Cama musical tensa 100 BPM (La menor): fondo de noticias/denuncias; volumen 0.4–0.6 en reels sin voz, 0.10–0.15 bajo una voz |
 
 ## Cómo usarlos en un `spec.json`
 Las rutas son relativas a `videos/`:
 
 ```json
-"music": {"src": "sonidos/cama-tension-100bpm-72s.mp3", "volume": 0.5, "fadeOut": 2},
+"music": {"src": "sonidos/cama-tension-100bpm-80s.mp3", "volume": 0.5, "fadeOut": 2},
 "sfx": [{"src": "sonidos/hit.wav", "at": 1.5, "volume": 0.8}, {"src": "sonidos/whoosh.wav", "at": 4.7, "volume": 0.5}]
 ```
 
