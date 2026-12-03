@@ -6,3 +6,4 @@ __pycache__/
 
 # Videos originales pesados (se descargan de Drive, no se versionan)
 videos/*/original.*
+videos/camila-mateo/
