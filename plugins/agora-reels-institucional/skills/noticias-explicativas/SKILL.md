@@ -7,6 +7,15 @@ description: Producir reels informativos tipo página de noticias o explicativo 
 
 Diseño: skill `diseno-institucional` (tema `noticias`, fondo `studio`). Flujo de render: skill `editar-video`.
 
+## Primer paso SIEMPRE: pedir las referencias originales
+Antes de guionizar, pide al usuario **capturas de pantalla o enlaces de las publicaciones originales**
+(periódicos, portales, comunicados oficiales, documentos) que respaldan cada titular, dato o cita.
+- Guarda las capturas en `videos/<slug>/` y úsalas como evidencia en pantalla: capa `image`
+  (`"frame":"card"`, `"credit":"Medio · fecha"`) o capa `article` con `"src"` y el nombre real del medio,
+  titular textual y fecha tal como aparecen en la captura.
+- Recorta la captura al titular/párrafo relevante (`convert in.png -crop WxH+X+Y out.png`) y quita la interfaz del teléfono.
+- Si falta la referencia de algún titular o dato, no lo inventes: pregunta o déjalo fuera.
+
 ## Reglas editoriales (obligatorias)
 1. **Nada inventado**: ni cifras, ni citas, ni fechas, ni titulares de medios reales. Si el usuario no da la fuente, pídela o marca el contenido como "ejemplo ilustrativo".
 2. **Fuente en pantalla** en cada dato (`chart.source`, `quote.source`, `newsbar.sub`): institución + año o medio + fecha.
