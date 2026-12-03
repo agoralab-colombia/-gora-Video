@@ -1,0 +1,190 @@
+{
+  "title": "Demo Ágora: plantilla educativa",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 13,
+  "background": {
+    "type": "gradient"
+  },
+  "progressBar": true,
+  "layers": [
+    {
+      "type": "title",
+      "from": 0,
+      "duration": 3,
+      "text": "3 *trucos* de|diseño _que_ ~enganchan~",
+      "y": 32,
+      "size": 110
+    },
+    {
+      "type": "emoji",
+      "from": 0.6,
+      "duration": 2.4,
+      "emoji": "🎬",
+      "x": 78,
+      "y": 18,
+      "size": 170
+    },
+    {
+      "type": "bubble",
+      "from": 2.2,
+      "duration": 2.6,
+      "text": "Usa burbujas para preguntas y datos rápidos",
+      "emoji": "💬",
+      "title": "Truco 1",
+      "variant": "light",
+      "tail": "left",
+      "x": 50,
+      "y": 62,
+      "w": 78
+    },
+    {
+      "type": "flash",
+      "from": 4.8,
+      "duration": 0.3
+    },
+    {
+      "type": "image",
+      "from": 4.8,
+      "duration": 2.4,
+      "src": "demo/referencia.jpg",
+      "caption": "Imagen de referencia",
+      "credit": "Fuente: Ágora",
+      "frame": "card",
+      "x": 50,
+      "y": 42,
+      "w": 80,
+      "rotate": -3
+    },
+    {
+      "type": "bubble",
+      "from": 5.4,
+      "duration": 1.8,
+      "text": "Truco 2: muestra la evidencia",
+      "variant": "accent",
+      "tail": "bottom",
+      "x": 50,
+      "y": 72,
+      "w": 70,
+      "size": 40
+    },
+    {
+      "type": "clip",
+      "from": 7.2,
+      "duration": 3.2,
+      "src": "demo/clip-referencia.mp4",
+      "label": "Clip de referencia",
+      "frame": "card",
+      "x": 50,
+      "y": 38,
+      "w": 74,
+      "rotate": 2
+    },
+    {
+      "type": "stat",
+      "from": 10.4,
+      "duration": 2.6,
+      "value": 87,
+      "suffix": "%",
+      "label": "dato de ejemplo",
+      "y": 34
+    },
+    {
+      "type": "lowerThird",
+      "from": 10.6,
+      "duration": 2.4,
+      "name": "Ágora Lab",
+      "role": "Edición educativa"
+    }
+  ],
+  "captions": {
+    "data": [
+      {
+        "text": "Hoy",
+        "startMs": 7000,
+        "endMs": 7380,
+        "timestampMs": 7190,
+        "confidence": 1
+      },
+      {
+        "text": " te",
+        "startMs": 7420,
+        "endMs": 7800,
+        "timestampMs": 7610,
+        "confidence": 1
+      },
+      {
+        "text": " enseño",
+        "startMs": 7840,
+        "endMs": 8220,
+        "timestampMs": 8030,
+        "confidence": 1
+      },
+      {
+        "text": " tres",
+        "startMs": 8260,
+        "endMs": 8640,
+        "timestampMs": 8450,
+        "confidence": 1
+      },
+      {
+        "text": " trucos",
+        "startMs": 8680,
+        "endMs": 9060,
+        "timestampMs": 8870,
+        "confidence": 1
+      },
+      {
+        "text": " para",
+        "startMs": 9100,
+        "endMs": 9480,
+        "timestampMs": 9290,
+        "confidence": 1
+      },
+      {
+        "text": " que",
+        "startMs": 9520,
+        "endMs": 9900,
+        "timestampMs": 9710,
+        "confidence": 1
+      },
+      {
+        "text": " tus",
+        "startMs": 9940,
+        "endMs": 10320,
+        "timestampMs": 10130,
+        "confidence": 1
+      },
+      {
+        "text": " videos",
+        "startMs": 10360,
+        "endMs": 10740,
+        "timestampMs": 10550,
+        "confidence": 1
+      },
+      {
+        "text": " se",
+        "startMs": 10780,
+        "endMs": 11160,
+        "timestampMs": 10970,
+        "confidence": 1
+      },
+      {
+        "text": " vean",
+        "startMs": 11200,
+        "endMs": 11580,
+        "timestampMs": 11390,
+        "confidence": 1
+      },
+      {
+        "text": " profesionales",
+        "startMs": 11620,
+        "endMs": 12000,
+        "timestampMs": 11810,
+        "confidence": 1
+      }
+    ],
+    "style": "karaoke",
+    "y": 64
+  }
+}
