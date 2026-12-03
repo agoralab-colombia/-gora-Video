@@ -30,6 +30,6 @@ npx tsc --noEmit                                     # revisar tipos
 
 ## Notas del entorno en la nube
 - Chrome headless: se usa el de `/opt/pw-browsers` (configurado en `studio/remotion.config.ts`, o variable `REMOTION_BROWSER`).
-- Red: npm y PyPI funcionan. `huggingface.co` (modelos de Whisper) y bancos de imágenes pueden estar bloqueados; pide habilitar el host solo cuando se necesite.
+- Red: npm y PyPI funcionan. El entorno "-gora-Video" permite Hugging Face (modelos de Whisper) e instala dependencias al arrancar. Bancos de imágenes y otros sitios pueden estar bloqueados; pide habilitar un host solo cuando se necesite.
 - Remotion es gratis para personas y empresas de hasta 3 empleados; organizaciones más grandes necesitan licencia de empresa (remotion.dev/license).
 - No inventar datos ni citas en los videos; marcar como "dato de ejemplo" cuando sea un placeholder.

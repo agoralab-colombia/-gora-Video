@@ -10,7 +10,7 @@ description: Generar, corregir y estilizar subtítulos palabra por palabra (kara
 pip install -q faster-whisper   # una vez por sesión
 python3 scripts/transcribe.py videos/<slug>/voz.mp4 videos/<slug>/captions.json --model small --lang es
 ```
-La primera vez descarga el modelo desde `huggingface.co`. Si la red lo bloquea (error 403 del proxy), pide al usuario permitir ese host en el entorno (herramienta de entorno) o que pegue el texto: entonces genera tiempos aproximados repartiendo las palabras sobre la duración de cada frase.
+La primera vez descarga el modelo (~470 MB) desde `huggingface.co` y `us.aws.cdn.hf.co` (permitidos en el entorno "-gora-Video"). Si la red lo bloquea (error 403 del proxy), propone permitir ese host con la herramienta de entorno, o pide al usuario el texto y reparte las palabras sobre la duración de cada frase.
 
 Formato (`@remotion/captions`): lista de `{text, startMs, endMs, timestampMs, confidence}`; cada palabra (salvo la primera) empieza con espacio.
 
