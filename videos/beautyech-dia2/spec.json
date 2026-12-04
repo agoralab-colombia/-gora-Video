@@ -163,6 +163,16 @@
    "y": 40
   },
   {
+   "type": "sticker",
+   "from": 1.2,
+   "duration": 2.6,
+   "emoji": "🧰",
+   "x": 14,
+   "y": 45,
+   "size": 125,
+   "motion": "float"
+  },
+  {
    "type": "hero",
    "from": 4,
    "duration": 3,
@@ -189,15 +199,35 @@
    "color": "#76535D"
   },
   {
-   "type": "clip",
-   "from": 4.3,
-   "duration": 2.7,
-   "src": "beautyech-dia2/micro/barra.mp4",
-   "frame": "card",
+   "type": "pile",
+   "from": 4.2,
+   "duration": 2.8,
+   "images": [
+    "beautyech-dia2/fotos/i_3301.jpg",
+    "beautyech-dia2/fotos/i_3303.jpg",
+    "beautyech-dia2/fotos/i_3300.jpg",
+    "beautyech-dia2/fotos/i_3302.jpg"
+   ],
    "x": 50,
-   "y": 58,
-   "w": 56,
-   "rotate": 3
+   "y": 55,
+   "w": 46,
+   "stagger": 0.45,
+   "rotations": [
+    -7,
+    6,
+    -4,
+    2
+   ]
+  },
+  {
+   "type": "sticker",
+   "from": 5.2,
+   "duration": 1.8,
+   "emoji": "🧼",
+   "x": 87,
+   "y": 41,
+   "size": 120,
+   "motion": "wiggle"
   },
   {
    "type": "hero",
@@ -225,15 +255,35 @@
    "color": "#76535D"
   },
   {
-   "type": "clip",
+   "type": "pile",
    "from": 7.2,
    "duration": 2.8,
-   "src": "beautyech-dia2/micro/pausa.mp4",
-   "frame": "card",
+   "images": [
+    "beautyech-dia2/fotos/i_3402.jpg",
+    "beautyech-dia2/fotos/i_3500.jpg",
+    "beautyech-dia2/fotos/i_3400.jpg",
+    "beautyech-dia2/fotos/i_3401.jpg"
+   ],
    "x": 31,
-   "y": 60,
-   "w": 46,
-   "rotate": -4
+   "y": 57,
+   "w": 40,
+   "stagger": 0.4,
+   "rotations": [
+    -8,
+    6,
+    -5,
+    -2
+   ]
+  },
+  {
+   "type": "sticker",
+   "from": 8.2,
+   "duration": 1.8,
+   "emoji": "🪞",
+   "x": 88,
+   "y": 41,
+   "size": 120,
+   "motion": "float"
   },
   {
    "type": "clip",
@@ -322,21 +372,61 @@
    "duration": 4.7,
    "src": "beautyech-dia2/micro/claude.mp4",
    "frame": "card",
-   "x": 31,
-   "y": 63,
-   "w": 44,
+   "x": 30,
+   "y": 62,
+   "w": 46,
    "rotate": -4
   },
   {
    "type": "clip",
-   "from": 15.2,
-   "duration": 3.8,
+   "from": 15.0,
+   "duration": 4.0,
    "src": "beautyech-dia2/micro/codex.mp4",
    "frame": "card",
-   "x": 69,
+   "x": 70,
    "y": 66,
-   "w": 44,
+   "w": 46,
    "rotate": 4
+  },
+  {
+   "type": "sticker",
+   "from": 14.5,
+   "duration": 4.4,
+   "emoji": "🤖",
+   "x": 14,
+   "y": 44,
+   "size": 130,
+   "motion": "float"
+  },
+  {
+   "type": "sticker",
+   "from": 15.0,
+   "duration": 3.9,
+   "emoji": "💻",
+   "x": 87,
+   "y": 43,
+   "size": 125,
+   "motion": "wiggle"
+  },
+  {
+   "type": "sticker",
+   "from": 15.8,
+   "duration": 3.1,
+   "emoji": "⚡",
+   "x": 50,
+   "y": 43,
+   "size": 100,
+   "motion": "pulse"
+  },
+  {
+   "type": "sticker",
+   "from": 16.6,
+   "duration": 2.3,
+   "emoji": "✨",
+   "x": 90,
+   "y": 78,
+   "size": 90,
+   "motion": "spin"
   },
   {
    "type": "hero",
@@ -365,15 +455,43 @@
    "color": "#76535D"
   },
   {
-   "type": "clip",
-   "from": 19.3,
-   "duration": 3.7,
-   "src": "beautyech-dia2/micro/masterclass.mp4",
-   "frame": "card",
+   "type": "pile",
+   "from": 19.2,
+   "duration": 3.8,
+   "images": [
+    "beautyech-dia2/fotos/p_8232.jpg",
+    "beautyech-dia2/fotos/p_9014.jpg",
+    "beautyech-dia2/fotos/p_80C3.jpg"
+   ],
    "x": 50,
-   "y": 58,
-   "w": 56,
-   "rotate": 3
+   "y": 55,
+   "w": 46,
+   "stagger": 0.5,
+   "rotations": [
+    -6,
+    5,
+    -2
+   ]
+  },
+  {
+   "type": "sticker",
+   "from": 20.4,
+   "duration": 2.6,
+   "emoji": "⏰",
+   "x": 87,
+   "y": 41,
+   "size": 125,
+   "motion": "wiggle"
+  },
+  {
+   "type": "sticker",
+   "from": 20.0,
+   "duration": 3.0,
+   "emoji": "💡",
+   "x": 13,
+   "y": 44,
+   "size": 115,
+   "motion": "pulse"
   },
   {
    "type": "hero",

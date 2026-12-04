@@ -11,7 +11,7 @@ import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
 import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
-import { BrandText, Veil } from "../components/Brand";
+import { BrandText, Pile, Sticker, Veil } from "../components/Brand";
 import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
 
@@ -45,6 +45,10 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Emoji {...l} duration={d} />;
     case "text":
       return <BrandText {...l} duration={d} />;
+    case "pile":
+      return <Pile {...l} duration={d} />;
+    case "sticker":
+      return <Sticker {...l} duration={d} />;
     case "veil":
       return <Veil {...l} duration={d} />;
     case "flash":
