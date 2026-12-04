@@ -1,5 +1,5 @@
 import React from "react";
-import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { inOut } from "./anim";
 import { theme } from "../theme";
 
@@ -119,7 +119,15 @@ export const Pile: React.FC<{
               boxShadow: top ? theme.shadow : "0 10px 28px rgba(56,42,48,0.28)",
             }}
           >
-            <Img src={staticFile(src)} style={{ width: "100%", display: "block", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: 3 }} />
+            {/\.(mp4|mov|webm)$/i.test(src) ? (
+              <Sequence layout="none" from={Math.max(0, Math.round(i * stagger * fps))}>
+                <div style={{ position: "relative", width: "100%", aspectRatio: "4 / 5", overflow: "hidden", borderRadius: 3 }}>
+                  <OffthreadVideo src={staticFile(src)} muted style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+                </div>
+              </Sequence>
+            ) : (
+              <Img src={staticFile(src)} style={{ width: "100%", display: "block", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: 3 }} />
+            )}
           </div>
         );
       })}

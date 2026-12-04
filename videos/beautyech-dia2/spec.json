@@ -6,9 +6,9 @@
  "background": {
   "type": "gradient",
   "colors": [
-   "#C99CA4",
-   "#E2DCE4",
-   "#E5D8C9"
+   "#D4849F",
+   "#E8B4C6",
+   "#F0C9B0"
   ]
  },
  "layers": [
@@ -19,8 +19,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#ECD9D8",
-   "opacity": 0.6
+   "color": "#F6D3DF",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -29,8 +29,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#E2DCE4",
-   "opacity": 0.6
+   "color": "#E9D2E6",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -39,8 +39,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#E5D8C9",
-   "opacity": 0.6
+   "color": "#F8DCC7",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -49,8 +49,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#ECD9D8",
-   "opacity": 0.6
+   "color": "#F6D3DF",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -59,8 +59,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#E2DCE4",
-   "opacity": 0.6
+   "color": "#E9D2E6",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -69,8 +69,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#E5D8C9",
-   "opacity": 0.6
+   "color": "#F8DCC7",
+   "opacity": 0.3
   },
   {
    "type": "veil",
@@ -79,8 +79,8 @@
    "top": 0,
    "height": 1920,
    "solid": 100,
-   "color": "#ECD9D8",
-   "opacity": 0.6
+   "color": "#F6D3DF",
+   "opacity": 0.3
   },
   {
    "type": "flash",
@@ -141,7 +141,7 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
    "type": "clip",
@@ -150,8 +150,8 @@
    "src": "beautyech-dia2/micro/apertura.mp4",
    "frame": "card",
    "x": 50,
-   "y": 61,
-   "w": 46,
+   "y": 57,
+   "w": 60,
    "rotate": -3
   },
   {
@@ -159,18 +159,48 @@
    "from": 0.8,
    "duration": 3,
    "emoji": "🌸",
-   "x": 86,
-   "y": 40
+   "x": 88,
+   "y": 43
   },
   {
    "type": "sticker",
-   "from": 1.2,
-   "duration": 2.6,
-   "emoji": "🧰",
-   "x": 14,
-   "y": 45,
-   "size": 125,
+   "from": 0.9,
+   "duration": 3.0,
+   "emoji": "🎀",
+   "x": 12,
+   "y": 40,
+   "size": 130,
    "motion": "float"
+  },
+  {
+   "type": "sticker",
+   "from": 1.3,
+   "duration": 2.6,
+   "emoji": "🌷",
+   "x": 90,
+   "y": 25,
+   "size": 100,
+   "motion": "wiggle"
+  },
+  {
+   "type": "sticker",
+   "from": 1.6,
+   "duration": 2.3,
+   "emoji": "✨",
+   "x": 10,
+   "y": 26,
+   "size": 90,
+   "motion": "spin"
+  },
+  {
+   "type": "sticker",
+   "from": 1.8,
+   "duration": 2.1,
+   "emoji": "💖",
+   "x": 88,
+   "y": 64,
+   "size": 100,
+   "motion": "pulse"
   },
   {
    "type": "hero",
@@ -196,7 +226,7 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
    "type": "pile",
@@ -218,6 +248,26 @@
     -4,
     2
    ]
+  },
+  {
+   "type": "sticker",
+   "from": 5.0,
+   "duration": 2.0,
+   "emoji": "🌷",
+   "x": 12,
+   "y": 43,
+   "size": 115,
+   "motion": "float"
+  },
+  {
+   "type": "sticker",
+   "from": 5.6,
+   "duration": 1.4,
+   "emoji": "✨",
+   "x": 88,
+   "y": 67,
+   "size": 90,
+   "motion": "spin"
   },
   {
    "type": "sticker",
@@ -252,7 +302,7 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
    "type": "pile",
@@ -274,6 +324,16 @@
     -5,
     -2
    ]
+  },
+  {
+   "type": "sticker",
+   "from": 8.0,
+   "duration": 2.0,
+   "emoji": "💖",
+   "x": 12,
+   "y": 38,
+   "size": 105,
+   "motion": "pulse"
   },
   {
    "type": "sticker",
@@ -320,7 +380,7 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
    "type": "clip",
@@ -338,8 +398,28 @@
    "from": 10.8,
    "duration": 3,
    "emoji": "✨",
-   "x": 86,
-   "y": 40
+   "x": 88,
+   "y": 41
+  },
+  {
+   "type": "sticker",
+   "from": 10.6,
+   "duration": 3.2,
+   "emoji": "🎀",
+   "x": 12,
+   "y": 44,
+   "size": 120,
+   "motion": "float"
+  },
+  {
+   "type": "sticker",
+   "from": 11.0,
+   "duration": 2.8,
+   "emoji": "🌸",
+   "x": 88,
+   "y": 70,
+   "size": 100,
+   "motion": "float"
   },
   {
    "type": "hero",
@@ -364,29 +444,28 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
-   "type": "clip",
-   "from": 14.3,
-   "duration": 4.7,
-   "src": "beautyech-dia2/micro/claude.mp4",
-   "frame": "card",
-   "x": 30,
-   "y": 62,
-   "w": 46,
-   "rotate": -4
-  },
-  {
-   "type": "clip",
-   "from": 15.0,
-   "duration": 4.0,
-   "src": "beautyech-dia2/micro/codex.mp4",
-   "frame": "card",
-   "x": 70,
-   "y": 66,
-   "w": 46,
-   "rotate": 4
+   "type": "pile",
+   "from": 14.2,
+   "duration": 4.8,
+   "images": [
+    "beautyech-dia2/micro/ia4.mp4",
+    "beautyech-dia2/micro/ia3.mp4",
+    "beautyech-dia2/micro/ia1.mp4",
+    "beautyech-dia2/micro/ia2.mp4"
+   ],
+   "x": 50,
+   "y": 58,
+   "w": 44,
+   "stagger": 0.55,
+   "rotations": [
+    -7,
+    6,
+    -4,
+    2
+   ]
   },
   {
    "type": "sticker",
@@ -452,16 +531,16 @@
    "lineHeight": 56,
    "font": "body",
    "align": "center",
-   "color": "#76535D"
+   "color": "#5A3445"
   },
   {
    "type": "pile",
    "from": 19.2,
    "duration": 3.8,
    "images": [
-    "beautyech-dia2/fotos/p_8232.jpg",
     "beautyech-dia2/fotos/p_9014.jpg",
-    "beautyech-dia2/fotos/p_80C3.jpg"
+    "beautyech-dia2/fotos/p_80C3.jpg",
+    "beautyech-dia2/micro/piensa.mp4"
    ],
    "x": 50,
    "y": 55,
@@ -472,6 +551,16 @@
     5,
     -2
    ]
+  },
+  {
+   "type": "sticker",
+   "from": 21.0,
+   "duration": 1.8,
+   "emoji": "🌸",
+   "x": 88,
+   "y": 72,
+   "size": 95,
+   "motion": "float"
   },
   {
    "type": "sticker",
@@ -524,6 +613,36 @@
    "y": 43,
    "w": 44,
    "rotate": 3
+  },
+  {
+   "type": "sticker",
+   "from": 23.8,
+   "duration": 3.1,
+   "emoji": "🌸",
+   "x": 10,
+   "y": 27,
+   "size": 110,
+   "motion": "float"
+  },
+  {
+   "type": "sticker",
+   "from": 24.0,
+   "duration": 2.9,
+   "emoji": "🌷",
+   "x": 90,
+   "y": 27,
+   "size": 110,
+   "motion": "wiggle"
+  },
+  {
+   "type": "sticker",
+   "from": 24.4,
+   "duration": 2.5,
+   "emoji": "✨",
+   "x": 12,
+   "y": 60,
+   "size": 85,
+   "motion": "spin"
   },
   {
    "type": "image",
