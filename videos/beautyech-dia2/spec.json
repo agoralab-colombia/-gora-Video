@@ -80,7 +80,8 @@
    "height": 1920,
    "solid": 100,
    "color": "#F6D3DF",
-   "opacity": 0.3
+   "opacity": 0.3,
+   "fadeFrames": 24
   },
   {
    "type": "flash",
@@ -113,12 +114,6 @@
    "color": "#FAF6F1"
   },
   {
-   "type": "flash",
-   "from": 23,
-   "duration": 0.22,
-   "color": "#FAF6F1"
-  },
-  {
    "type": "hero",
    "from": 0,
    "duration": 4,
@@ -135,7 +130,7 @@
    "duration": 3.5,
    "text": "Para mi piel, mi cabello y mi mente.",
    "left": 96,
-   "top": 630,
+   "top": 595,
    "width": 888,
    "size": 42,
    "lineHeight": 56,
@@ -150,8 +145,8 @@
    "src": "beautyech-dia2/micro/apertura.mp4",
    "frame": "card",
    "x": 50,
-   "y": 57,
-   "w": 60,
+   "y": 59,
+   "w": 54,
    "rotate": -3
   },
   {
@@ -597,9 +592,11 @@
    "type": "veil",
    "from": 23.3,
    "duration": 3.7,
-   "top": 1090,
-   "height": 470,
-   "solid": 78,
+   "top": 1000,
+   "height": 680,
+   "solid": 80,
+   "fadeTop": 24,
+   "fadeFrames": 20,
    "color": "#FAF6F1",
    "opacity": 0.95
   },

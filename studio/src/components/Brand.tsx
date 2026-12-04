@@ -49,13 +49,14 @@ export const BrandText: React.FC<{
   );
 };
 
-export const Veil: React.FC<{ top?: number; height?: number; color?: string; opacity?: number; solid?: number; fadeFrames?: number; duration: number }> = ({
+export const Veil: React.FC<{ top?: number; height?: number; color?: string; opacity?: number; solid?: number; fadeFrames?: number; fadeTop?: number; duration: number }> = ({
   top = 0,
   height = 800,
   color,
   opacity = 1,
   solid = 55,
   fadeFrames = 4,
+  fadeTop = 0,
 }) => {
   const frame = useCurrentFrame();
   const c = color ?? theme.colors.bg;
@@ -68,7 +69,7 @@ export const Veil: React.FC<{ top?: number; height?: number; color?: string; opa
         top,
         height,
         opacity: opacity * fade(frame, 0, fadeFrames),
-        background: `linear-gradient(180deg, ${c} 0%, ${c} ${solid}%, ${c}00 100%)`,
+        background: fadeTop > 0 ? `linear-gradient(180deg, ${c}00 0%, ${c} ${fadeTop}%, ${c} ${solid}%, ${c}00 100%)` : `linear-gradient(180deg, ${c} 0%, ${c} ${solid}%, ${c}00 100%)`,
       }}
     />
   );
