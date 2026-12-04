@@ -1,0 +1,459 @@
+{
+ "theme": "beautyech-pop",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 27,
+ "background": {
+  "type": "gradient",
+  "colors": [
+   "#C99CA4",
+   "#E2DCE4",
+   "#E5D8C9"
+  ]
+ },
+ "layers": [
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 4.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 4,
+   "duration": 3.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E2DCE4",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 7,
+   "duration": 3.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E5D8C9",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 10,
+   "duration": 4.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 14,
+   "duration": 5.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E2DCE4",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 19,
+   "duration": 4.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#E5D8C9",
+   "opacity": 0.6
+  },
+  {
+   "type": "veil",
+   "from": 23,
+   "duration": 4.2,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.6
+  },
+  {
+   "type": "flash",
+   "from": 4,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "flash",
+   "from": 7,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "flash",
+   "from": 10,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "flash",
+   "from": 14,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "flash",
+   "from": 19,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "flash",
+   "from": 23,
+   "duration": 0.22,
+   "color": "#FAF6F1"
+  },
+  {
+   "type": "hero",
+   "from": 0,
+   "duration": 4,
+   "big": "Mi caja de|herramientas|íntimas",
+   "size": 108,
+   "x": 50,
+   "y": 19,
+   "color": "#382A30",
+   "stars": true
+  },
+  {
+   "type": "text",
+   "from": 0.5,
+   "duration": 3.5,
+   "text": "Para mi piel, mi cabello y mi mente.",
+   "left": 96,
+   "top": 630,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 0.3,
+   "duration": 3.7,
+   "src": "beautyech-dia2/micro/apertura.mp4",
+   "frame": "card",
+   "x": 50,
+   "y": 61,
+   "w": 46,
+   "rotate": -3
+  },
+  {
+   "type": "emoji",
+   "from": 0.8,
+   "duration": 3,
+   "emoji": "🌸",
+   "x": 86,
+   "y": 40
+  },
+  {
+   "type": "hero",
+   "from": 4,
+   "duration": 3,
+   "big": "Epoch|Polishing Bar",
+   "size": 130,
+   "x": 50,
+   "y": 19,
+   "color": "#E6007E",
+   "stars": true,
+   "font": "rounded"
+  },
+  {
+   "type": "text",
+   "from": 4.5,
+   "duration": 2.5,
+   "text": "La barra con la que me lavo la cara.",
+   "left": 96,
+   "top": 560,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 4.3,
+   "duration": 2.7,
+   "src": "beautyech-dia2/micro/barra.mp4",
+   "frame": "card",
+   "x": 50,
+   "y": 58,
+   "w": 56,
+   "rotate": 3
+  },
+  {
+   "type": "hero",
+   "from": 7,
+   "duration": 3,
+   "big": "ageLOC Boost|+ su sérum",
+   "size": 115,
+   "x": 50,
+   "y": 19,
+   "color": "#382A30",
+   "stars": true
+  },
+  {
+   "type": "text",
+   "from": 7.5,
+   "duration": 2.5,
+   "text": "Mi pausa frente al espejo.",
+   "left": 96,
+   "top": 560,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 7.2,
+   "duration": 2.8,
+   "src": "beautyech-dia2/micro/pausa.mp4",
+   "frame": "card",
+   "x": 31,
+   "y": 60,
+   "w": 46,
+   "rotate": -4
+  },
+  {
+   "type": "clip",
+   "from": 7.6,
+   "duration": 2.4,
+   "src": "beautyech-dia2/micro/ageloc.mp4",
+   "frame": "card",
+   "x": 69,
+   "y": 63,
+   "w": 46,
+   "rotate": 4
+  },
+  {
+   "type": "hero",
+   "from": 10,
+   "duration": 4,
+   "big": "Mis favoritos|para el cabello",
+   "size": 120,
+   "x": 50,
+   "y": 19,
+   "color": "#E6007E",
+   "stars": true,
+   "font": "rounded"
+  },
+  {
+   "type": "text",
+   "from": 10.5,
+   "duration": 3.5,
+   "text": "Llegaron a mi rutina por recomendación.",
+   "left": 96,
+   "top": 560,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 10.3,
+   "duration": 3.7,
+   "src": "beautyech-dia2/micro/cabello.mp4",
+   "frame": "card",
+   "x": 50,
+   "y": 58,
+   "w": 56,
+   "rotate": -3
+  },
+  {
+   "type": "emoji",
+   "from": 10.8,
+   "duration": 3,
+   "emoji": "✨",
+   "x": 86,
+   "y": 40
+  },
+  {
+   "type": "hero",
+   "from": 14,
+   "duration": 5,
+   "big": "Mis dos|herramientas|de IA",
+   "size": 108,
+   "x": 50,
+   "y": 19,
+   "color": "#382A30",
+   "stars": true
+  },
+  {
+   "type": "text",
+   "from": 14.5,
+   "duration": 4.5,
+   "text": "Las uso en paralelo para recuperar tiempo.",
+   "left": 96,
+   "top": 630,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 14.3,
+   "duration": 4.7,
+   "src": "beautyech-dia2/micro/claude.mp4",
+   "frame": "card",
+   "x": 31,
+   "y": 63,
+   "w": 44,
+   "rotate": -4
+  },
+  {
+   "type": "clip",
+   "from": 15.2,
+   "duration": 3.8,
+   "src": "beautyech-dia2/micro/codex.mp4",
+   "frame": "card",
+   "x": 69,
+   "y": 66,
+   "w": 44,
+   "rotate": 4
+  },
+  {
+   "type": "hero",
+   "from": 19,
+   "duration": 4,
+   "big": "¿Y qué hago|con ese tiempo?",
+   "size": 118,
+   "x": 50,
+   "y": 19,
+   "color": "#E6007E",
+   "stars": true,
+   "font": "rounded"
+  },
+  {
+   "type": "text",
+   "from": 19.5,
+   "duration": 3.5,
+   "text": "Hoy, una masterclass de negocios.",
+   "left": 96,
+   "top": 560,
+   "width": 888,
+   "size": 42,
+   "lineHeight": 56,
+   "font": "body",
+   "align": "center",
+   "color": "#76535D"
+  },
+  {
+   "type": "clip",
+   "from": 19.3,
+   "duration": 3.7,
+   "src": "beautyech-dia2/micro/masterclass.mp4",
+   "frame": "card",
+   "x": 50,
+   "y": 58,
+   "w": 56,
+   "rotate": 3
+  },
+  {
+   "type": "hero",
+   "from": 23,
+   "duration": 4,
+   "big": "21 días para|florecer con propósito",
+   "size": 84,
+   "x": 50,
+   "y": 17,
+   "color": "#382A30",
+   "stars": true
+  },
+  {
+   "type": "veil",
+   "from": 23.3,
+   "duration": 3.7,
+   "top": 1090,
+   "height": 470,
+   "solid": 78,
+   "color": "#FAF6F1",
+   "opacity": 0.95
+  },
+  {
+   "type": "clip",
+   "from": 23.3,
+   "duration": 3.7,
+   "src": "beautyech-dia2/micro/cierre.mp4",
+   "frame": "card",
+   "x": 50,
+   "y": 43,
+   "w": 44,
+   "rotate": 3
+  },
+  {
+   "type": "image",
+   "from": 23.6,
+   "duration": 3.4,
+   "src": "_marca/beautyech/beautyech-cami.png",
+   "frame": "none",
+   "x": 50,
+   "y": 62,
+   "w": 29.6
+  },
+  {
+   "type": "text",
+   "from": 23.8,
+   "duration": 3.2,
+   "text": "Día 2 · Glow Skin, un reto de",
+   "left": 96,
+   "top": 1262,
+   "width": 804,
+   "size": 40,
+   "lineHeight": 58,
+   "font": "body",
+   "align": "center",
+   "color": "#382A30"
+  },
+  {
+   "type": "image",
+   "from": 24.2,
+   "duration": 2.8,
+   "src": "_marca/beautyech/glow-palabra.png",
+   "frame": "none",
+   "x": 42.6,
+   "y": 72.5,
+   "w": 30.6
+  },
+  {
+   "type": "text",
+   "from": 24.4,
+   "duration": 2.6,
+   "text": "_Up_",
+   "left": 641,
+   "top": 1336,
+   "width": 260,
+   "size": 128,
+   "lineHeight": 100,
+   "font": "heading",
+   "color": "#E6007E",
+   "align": "left"
+  }
+ ]
+}

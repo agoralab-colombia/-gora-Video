@@ -58,3 +58,9 @@ Logo completo y sin halo · área libre respetada · texto sobre soporte Porcela
 - **Camila nunca a pantalla completa ni en fotogramas fijos**: va en retratos (`clip` frame `card`, 50–62 % de ancho) como **micro-clips mudos en movimiento** recortados 576×680 (sin la etiqueta del nombre), con boomerang (adelante+atrás) si el tramo es corto. Camila solo en apertura y cierre; en el medio, acciones del unboxing (caja, producto, presentación).
 - **Letras**: referencias de reels (`hero` grotesca + línea fina, `select` con caja Dusty Rose y tiradores rosa, `hero` redondeada con estrellas). Texto plum `#382A30` o rosa Glow sobre fondos pastel difuminados (`gradient` + `veil` de color por escena).
 - Capas nuevas: `text` (posición en px, fuente, `_cursiva_`) y `veil` (degradado localizado). Micro-clips con `ffmpeg crop=576:680:x0:0,scale=720:850`.
+
+## Actualización (Día 2, "Mi caja de herramientas íntimas")
+- Reel mudo de 27 s solo con texto: 7 escenas (título + segunda línea) con micro-clips en tarjetas, mismo estilo `beautyech-pop` del Día 1 (fondo pastel degradado, título grueso, "Glow Up" sin "Club").
+- Nombres: solo los visibles/confirmados. Producto de cabello sin etiqueta legible completa → se mantiene "Mis favoritos para el cabello". Herramientas de IA: nombres de plataforma visibles en pantalla (Claude, Codex); no inferir modelos ni planes.
+- Audio de los clips de apoyo (masterclass de terceros): no usar. Evitar mostrar nombres de participantes de llamadas.
+- Fotos fijas → micro-clip con zoom lento (`zoompan`) para que todo esté en movimiento. Spec: `videos/beautyech-dia2/spec.json`.
