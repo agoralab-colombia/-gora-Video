@@ -499,8 +499,8 @@
   "top": "Cuando voy a urgencias,\nespero que me pregunten\nqué me ==_duele_==.",
   "fact": "En Herat, a las pacientes **se les exigió llevar burka** para entrar al hospital.",
   "mark": "Provincia de Herat · Noviembre 2025 / Restricción local de acceso a centros públicos de salud",
-  "fondo": "beautyech-dia3/fondos/banca.jpg",
-  "fondoPos": "50% 50%",
+  "fondo": "beautyech-dia3/fondos/cruzroja.jpg",
+  "fondoPos": "50% 45%",
   "flip": false,
   "decor": [
    {
@@ -785,7 +785,10 @@
     "c": "#FFFFFF"
    }
   ],
-  "topSize": 64
+  "topSize": 64,
+  "fondo": "beautyech-dia3/fondos/burka2.jpg",
+  "fondoPos": "50% 50%",
+  "flip": false
  },
  {
   "kind": "dato",
@@ -857,7 +860,10 @@
     "c": "#E6007E"
    }
   ],
-  "topSize": 64
+  "topSize": 64,
+  "fondo": "beautyech-dia3/fondos/matrimonio.jpg",
+  "fondoPos": "50% 50%",
+  "flip": false
  },
  {
   "kind": "cierre",
