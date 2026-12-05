@@ -26,7 +26,7 @@
       "kicker": "Cultura política",
       "text": "¿Por qué|informarte bien|importa?",
       "size": 110,
-      "y": 33
+      "y": 31
     },
     {
       "type": "newsbar",
@@ -35,7 +35,7 @@
       "tag": "El Laboratorio Político",
       "title": "Informarse bien es un acto ciudadano",
       "sub": "Ágora: Laboratorio Político · Frecuencia U 940 AM",
-      "y": 60
+      "y": 55
     },
     {
       "type": "headline",
@@ -44,7 +44,7 @@
       "kicker": "Por qué importa",
       "text": "Decidimos mejor|con información|confiable",
       "size": 96,
-      "y": 33
+      "y": 31
     },
     {
       "type": "newsbar",
@@ -54,7 +54,7 @@
       "color": "primary",
       "title": "Tu voto y tu opinión parten de lo que lees",
       "sub": "Lo que consumes influye en lo que decides",
-      "y": 60
+      "y": 55
     },
     {
       "type": "article",
@@ -65,8 +65,9 @@
       "title": "«¡Urgente! Compártelo antes de que lo borren»",
       "date": "Sin autor · sin fecha · sin fuente",
       "y": 32,
-      "w": 76,
-      "x": 48
+      "w": 72,
+      "x": 50,
+      "scale": 1.15
     },
     {
       "type": "newsbar",
@@ -76,7 +77,7 @@
       "color": "primary",
       "title": "No todo lo que circula es cierto",
       "sub": "Titulares sin fuente, fechas viejas, imágenes fuera de contexto",
-      "y": 61
+      "y": 53.5
     },
     {
       "type": "timeline",
@@ -101,7 +102,7 @@
           "text": "¿Fecha y contexto son actuales?"
         }
       ],
-      "y": 44
+      "y": 43
     },
     {
       "type": "headline",
@@ -110,7 +111,7 @@
       "kicker": "Clave 3",
       "text": "Responsabilidad|ciudadana",
       "size": 84,
-      "y": 26
+      "y": 28
     },
     {
       "type": "compare",
@@ -132,7 +133,63 @@
           "Difundir rumores"
         ]
       },
-      "y": 54
+      "y": 51.5
+    },
+    {
+      "from": 1.6,
+      "duration": 3.0,
+      "label": "Filtra la información",
+      "items": [
+        "Lee más allá del titular",
+        "Pregunta: ¿quién lo dice?"
+      ],
+      "y": 70,
+      "type": "ideas"
+    },
+    {
+      "from": 5.8,
+      "duration": 3.4,
+      "label": "Idea clave",
+      "items": [
+        "Contrastar fortalece el debate",
+        "Informarse es un hábito"
+      ],
+      "y": 70,
+      "type": "ideas"
+    },
+    {
+      "from": 10.6,
+      "duration": 3.2,
+      "label": "Señales de alerta",
+      "items": [
+        "Mensajes con prisa o miedo",
+        "Sin autor ni fecha",
+        "Datos sin fuente"
+      ],
+      "y": 70.5,
+      "type": "ideas"
+    },
+    {
+      "from": 16.0,
+      "duration": 3.6,
+      "label": "Herramientas",
+      "items": [
+        "Verificadores de datos",
+        "Búsqueda inversa de imágenes"
+      ],
+      "y": 70,
+      "type": "ideas"
+    },
+    {
+      "from": 21.6,
+      "duration": 3.6,
+      "label": "Recuerda",
+      "items": [
+        "Si dudas, no lo compartas",
+        "Compartir también es responsabilidad"
+      ],
+      "y": 71,
+      "type": "ideas"
     },
     {
       "type": "ticker",
@@ -142,10 +199,11 @@
       "items": [
         "Programa de cultura política y educación ciudadana",
         "Podcast El Laboratorio Político",
-        "Producen: Ágora: Laboratorio Político y Frecuencia U 940 AM",
+        "Producen Ágora: Laboratorio Político y Frecuencia U",
         "Verifica antes de compartir"
       ],
-      "y": 73
+      "y": 79.5,
+      "right": "940 AM"
     },
     {
       "type": "logo",
@@ -153,7 +211,7 @@
       "duration": 5.8,
       "src": "marcas/el-laboratorio-politico/blanco.png",
       "x": 6.5,
-      "y": 25,
+      "y": 27,
       "w": 72,
       "align": "left"
     },
@@ -164,7 +222,7 @@
       "kicker": "Escucha el podcast",
       "text": "Programa de cultura política|y educación ciudadana",
       "size": 48,
-      "y": 40
+      "y": 43.5
     },
     {
       "type": "logos",
@@ -182,7 +240,7 @@
         }
       ],
       "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
-      "y": 60
+      "y": 63
     }
   ]
 }

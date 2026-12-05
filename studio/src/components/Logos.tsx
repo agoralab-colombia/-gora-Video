@@ -84,3 +84,24 @@ export const Logos: React.FC<{
     </div>
   );
 };
+
+/**
+ * Pie de marca en la franja inferior (la que tapan los textos de Instagram/TikTok):
+ * solo información redundante (logo + programa), para que el encuadre no quede vacío
+ * en reproductores sin interfaz y no se pierda nada si la app lo cubre.
+ */
+export const Footer: React.FC<{ src?: string; text?: string; y?: number; duration: number }> = ({ src, text, y = 88, duration }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = smooth(frame, fps);
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: `${y}%`, transform: "translateY(-50%)", opacity: interpolate(s, [0, 1], [0, 1]) * inOut(frame, fps, duration, 8) }}>
+      <div style={{ margin: `0 ${theme.safe.left}px`, height: 2, background: theme.colors.inkSoft, opacity: 0.25, marginBottom: 26 }} />
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 26 }}>
+        {src ? <Img src={staticFile(src)} style={{ height: 58, width: "auto", opacity: 0.9 }} /> : null}
+        {src && text ? <div style={{ width: 2, height: 46, background: theme.colors.inkSoft, opacity: 0.4 }} /> : null}
+        {text ? <div style={{ fontFamily: theme.fonts.label, fontWeight: 600, fontSize: 28, letterSpacing: "0.08em", textTransform: "uppercase", color: theme.colors.inkSoft }}>{text}</div> : null}
+      </div>
+    </div>
+  );
+};

@@ -10,7 +10,8 @@ import { RefClip } from "../components/RefClip";
 import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
-import { Logo, Logos } from "../components/Logos";
+import { Footer, Logo, Logos } from "../components/Logos";
+import { Ideas } from "../components/Institucional";
 import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
 import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
@@ -55,6 +56,8 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <AnimClip {...l} duration={d} />;
     case "logo":
       return <Logo {...l} duration={d} />;
+    case "footer":
+      return <Footer {...l} duration={d} />;
     case "logos":
       return <Logos {...l} duration={d} />;
     case "newsbar":
@@ -79,6 +82,8 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Compare {...l} duration={d} />;
     case "quiz":
       return <Quiz {...l} duration={d} />;
+    case "ideas":
+      return <Ideas {...l} duration={d} />;
     case "callout":
       return <Callout {...l} duration={d} />;
   }

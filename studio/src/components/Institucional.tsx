@@ -98,22 +98,43 @@ export const Headline: React.FC<Pos & { kicker?: string; text: string; byline?: 
   );
 };
 
-/** Cintillo de noticias que se desplaza (por encima de la zona tapada por la app). */
-export const Ticker: React.FC<Pos & { label?: string; items: string[]; speed?: number; color?: string }> = ({ label = "En breve", items, speed = 4, color, ...p }) => {
+/**
+ * Cintillo de noticiero: filete superior dorado, etiqueta con corte diagonal (punto "en vivo" opcional),
+ * banda oscura con titulares en mayúsculas separados por cuadros de color y recuadro fijo a la derecha.
+ */
+export const Ticker: React.FC<Pos & { label?: string; items: string[]; speed?: number; color?: string; right?: string; live?: boolean }> = ({ label = "En breve", items, speed = 3.2, color, right, live = true, ...p }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const text = items.join("   •   ") + "   •   ";
-  const offset = (frame * speed) % (text.length * 22);
+  const c = palette(color ?? "pop");
+  const H = 84;
+  const unit = items.join("").length * 16 + items.length * 70;
+  const reps = Math.ceil((p.duration * speed + 1400) / Math.max(200, unit)) + 1;
+  const enter = smooth(frame, fps);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: `${p.y ?? 76}%`, height: 72, display: "flex", opacity: inOut(frame, fps, p.duration, 6), ...wipe(frame, fps) }}>
-      <div style={{ flex: "0 0 auto", zIndex: 1, background: palette(color ?? "pop"), color: "#fff", display: "flex", alignItems: "center", padding: "0 26px 0 70px", fontFamily: theme.fonts.label, fontWeight: 700, fontSize: 30, letterSpacing: "0.1em", textTransform: "uppercase" }}>{label}</div>
-      <div style={{ flex: 1, overflow: "hidden", background: theme.colors.bubble, color: theme.colors.bubbleInk, display: "flex", alignItems: "center" }}>
-        <div style={{ whiteSpace: "nowrap", transform: `translateX(${-offset}px)`, fontFamily: theme.fonts.body, fontWeight: 600, fontSize: 32, paddingLeft: 24 }}>
-          {text}
-          {text}
-          {text}
+    <div style={{ position: "absolute", left: 0, right: 0, top: `${p.y ?? 76}%`, height: H, opacity: inOut(frame, fps, p.duration, 6) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: -4, height: 4, background: theme.colors.accent, transform: `scaleX(${enter})`, transformOrigin: "left" }} />
+      <div style={{ position: "absolute", inset: 0, background: `linear-gradient(180deg, ${theme.colors.primary} 0%, ${theme.colors.bgAlt} 100%)`, boxShadow: "0 -8px 24px rgba(0,0,0,0.35)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, overflow: "hidden", WebkitMaskImage: "linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%)", maskImage: "linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%)" }}>
+        <div style={{ position: "absolute", top: 0, bottom: 0, display: "flex", alignItems: "center", whiteSpace: "nowrap", transform: `translateX(${260 - frame * speed}px)` }}>
+          {Array.from({ length: reps }).flatMap((_, r) =>
+            items.map((it, i) => (
+              <span key={`${r}-${i}`} style={{ display: "inline-flex", alignItems: "center" }}>
+                <span style={{ width: 12, height: 12, background: c, margin: "0 26px" }} />
+                <span style={{ fontFamily: theme.fonts.label, fontWeight: 600, fontSize: 30, letterSpacing: "0.04em", textTransform: "uppercase", color: "#fff" }}>{it}</span>
+              </span>
+            )),
+          )}
         </div>
       </div>
+      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, display: "flex", alignItems: "center", gap: 14, padding: "0 46px 0 60px", background: c, clipPath: `polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%)`, transform: `translateX(${interpolate(enter, [0, 1], [-100, 0])}%)` }}>
+        {live ? <span style={{ width: 16, height: 16, borderRadius: 99, background: "#fff", opacity: 0.45 + 0.55 * Math.abs(Math.sin(frame / 10)) }} /> : null}
+        <span style={{ fontFamily: theme.fonts.label, fontWeight: 700, fontSize: 32, letterSpacing: "0.12em", textTransform: "uppercase", color: "#fff" }}>{label}</span>
+      </div>
+      {right ? (
+        <div style={{ position: "absolute", right: 0, top: 0, bottom: 0, display: "flex", alignItems: "center", padding: "0 36px 0 46px", background: theme.colors.bubble, clipPath: "polygon(26px 0, 100% 0, 100% 100%, 0 100%)", transform: `translateX(${interpolate(enter, [0, 1], [100, 0])}%)` }}>
+          <span style={{ fontFamily: theme.fonts.label, fontWeight: 700, fontSize: 30, letterSpacing: "0.06em", color: theme.colors.bubbleInk }}>{right}</span>
+        </div>
+      ) : null}
     </div>
   );
 };
@@ -182,14 +203,14 @@ export const Chart: React.FC<Pos & { title: string; items: { label: string; valu
 };
 
 /** Tarjeta de artículo/nota de referencia (medio, sección, titular, fecha, imagen opcional) con resaltado. */
-export const Article: React.FC<Pos & { outlet: string; category?: string; title: string; date?: string; src?: string; rotate?: number }> = ({ outlet, category, title, date, src, rotate = -1.5, ...p }) => {
+export const Article: React.FC<Pos & { outlet: string; category?: string; title: string; date?: string; src?: string; rotate?: number; scale?: number }> = ({ outlet, category, title, date, src, rotate = -1.5, scale = 1, ...p }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = smooth(frame, fps);
   const mark = interpolate(frame, [16, 30], [0, 100], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
     <Block y={p.y ?? 40} x={p.x ?? 50} w={p.w ?? 80} duration={p.duration}>
-      <div style={{ ...card(), borderRadius: theme.radius.sm, overflow: "hidden", transform: `translateY(${interpolate(s, [0, 1], [160, 0])}px) rotate(${rotate}deg)`, opacity: s }}>
+      <div style={{ ...card(), borderRadius: theme.radius.sm, overflow: "hidden", transform: `translateY(${interpolate(s, [0, 1], [160, 0])}px) rotate(${rotate}deg) scale(${scale})`, opacity: s }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "20px 28px", borderBottom: "2px solid rgba(0,0,0,0.08)" }}>
           <div style={{ fontFamily: theme.fonts.serif, fontWeight: 800, fontSize: 40 }}>{outlet}</div>
           {category ? <div style={{ fontFamily: theme.fonts.label, fontWeight: 700, fontSize: 22, letterSpacing: "0.1em", textTransform: "uppercase", color: theme.colors.pop }}>{category}</div> : null}
@@ -374,6 +395,73 @@ export const Callout: React.FC<Pos & { label?: string; title?: string; text: str
           <div style={{ fontFamily: theme.fonts.body, fontWeight: 500, fontSize: 36, lineHeight: 1.3, marginTop: 10 }}>{text}</div>
         </div>
       </div>
+    </Block>
+  );
+};
+
+/**
+ * Ideas principales como conversación: mensajes que se alternan izquierda/derecha, cada uno precedido
+ * por un indicador de "escribiendo…". Sobrio: sin rotación, entrada corta desde la esquina de la colita.
+ */
+export const Ideas: React.FC<Pos & { label?: string; items: string[]; color?: string; size?: number }> = ({ label, items, color, size = 34, ...p }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const n = items.length;
+  const step = Math.max(14, Math.floor((p.duration * 0.55) / Math.max(1, n)));
+  const typing = 10;
+  const sides = [
+    { bg: palette(color ?? "primary"), ink: "#fff", border: `2px solid ${theme.colors.cool}` },
+    { bg: theme.colors.bubble, ink: theme.colors.bubbleInk, border: "2px solid transparent" },
+  ];
+  return (
+    <Block y={p.y ?? 70} duration={p.duration}>
+      {label ? (
+        <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 16, ...rise(frame, fps, 0, 10) }}>
+          <Label color="cool" style={{ fontSize: 24 }}>{label}</Label>
+          <div style={{ flex: 1, height: 2, background: theme.colors.cool, opacity: 0.35 }} />
+        </div>
+      ) : null}
+      {items.map((it, i) => {
+        const right = i % 2 === 1;
+        const st = sides[i % 2];
+        const t0 = 4 + i * step;
+        const showTyping = frame >= t0 && frame < t0 + typing;
+        const m = smooth(frame, fps, t0 + typing);
+        const radius = right ? "26px 26px 6px 26px" : "26px 26px 26px 6px";
+        if (frame < t0) return <div key={i} style={{ height: size * 1.2 + size * 0.8 + 14 }} />;
+        return (
+          <div key={i} style={{ display: "flex", justifyContent: right ? "flex-end" : "flex-start", marginBottom: 14 }}>
+            {showTyping ? (
+              <div style={{ background: st.bg, border: st.border, borderRadius: radius, padding: `${size * 0.42}px ${size * 0.6}px`, display: "flex", gap: 10 }}>
+                {[0, 1, 2].map((d) => (
+                  <span key={d} style={{ width: 12, height: 12, borderRadius: 99, background: st.ink, opacity: 0.35 + 0.65 * Math.max(0, Math.sin((frame - d * 3) / 3)) }} />
+                ))}
+              </div>
+            ) : (
+              <div
+                style={{
+                  maxWidth: "82%",
+                  background: st.bg,
+                  color: st.ink,
+                  border: st.border,
+                  borderRadius: radius,
+                  padding: `${size * 0.4}px ${size * 0.65}px`,
+                  fontFamily: theme.fonts.body,
+                  fontWeight: 500,
+                  fontSize: size,
+                  lineHeight: 1.2,
+                  boxShadow: "0 8px 20px rgba(0,0,0,0.25)",
+                  opacity: interpolate(m, [0, 0.6], [0, 1], clamp),
+                  transform: `translateY(${interpolate(m, [0, 1], [14, 0])}px) scale(${interpolate(m, [0, 1], [0.92, 1])})`,
+                  transformOrigin: right ? "100% 100%" : "0% 100%",
+                }}
+              >
+                {it}
+              </div>
+            )}
+          </div>
+        );
+      })}
     </Block>
   );
 };

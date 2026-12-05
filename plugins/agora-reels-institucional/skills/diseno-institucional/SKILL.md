@@ -23,7 +23,7 @@ Para un cliente: copia `corporativo` o `noticias` en `studio/src/theme.ts`, camb
 ## Capas (tiempos en segundos; `y` = centro vertical en %)
 - `headline` — antetítulo con filete + titular serif línea a línea: `{"type":"headline","kicker":"Explicado","text":"¿Cómo saber si|una noticia|es falsa?","size":104,"y":34}`
 - `newsbar` — rótulo de noticiero: `{"type":"newsbar","tag":"Última hora","live":true,"title":"…","sub":"Fuente · fecha","y":60}` (`color` de la etiqueta: `pop` rojo por defecto, `primary` para secciones)
-- `ticker` — cintillo que se desplaza: `{"type":"ticker","label":"En breve","items":["…","…"],"y":73}` (no bajes de y=73: debajo lo tapa la app)
+- `ticker` — cintillo de noticiero (filete dorado, etiqueta roja con corte diagonal y punto "en vivo", titulares en mayúsculas separados por cuadros, recuadro fijo a la derecha): `{"type":"ticker","label":"Ágora","right":"940 AM","items":["…","…"],"y":79.5}`. Úsalo para la información del programa; `live:false` quita el punto.
 - `quote` — cita textual: `{"type":"quote","text":"…","author":"…","role":"…","source":"…"}`
 - `chart` — barras horizontales con fuente: `{"type":"chart","title":"…","items":[{"label":"A","value":40}],"unit":"%","highlight":0,"source":"DANE, 2025"}`. Sin `source` muestra un aviso rojo: no lo entregues así.
 - `article` — tarjeta de nota/artículo de referencia con resaltado del titular (y foto opcional `src`).
@@ -54,3 +54,15 @@ También sirven `image`, `clip`, `lowerThird` y `stat` del motor base. Ejemplos 
   `{"type":"logos","label":"Organizan","items":[{"src":"marcas/a/color.png","h":200},{"src":"marcas/b/azul.png","h":74}],"note":"…"}`.
   Ajusta `h` de cada logo para que tengan el mismo peso visual (los logos finos o cuadrados necesitan más altura).
 - Pide siempre los logos oficiales en PNG transparente y pregunta el rol de cada entidad (organiza, apoya, produce).
+- **Regla del usuario: un solo logo del programa por pantalla** (la marca de agua). Nada de logos repetidos.
+  Única excepción: el cierre, con el logo del programa grande + el bloque de productores (sin marca de agua).
+- La información del programa va en el `ticker` (no la repitas en un pie). Puede bajar hasta y≈80.
+- Espacio libre entre el contenido y el ticker → **burbujas de ideas principales** (`ideas`): se muestran como una conversación
+  (mensajes alternados izquierda/derecha, con indicador "escribiendo…" antes de cada uno), sobrias y de valor pedagógico:
+  `{"type":"ideas","label":"Señales de alerta","items":["Mensajes con prisa o miedo","Sin autor ni fecha","Datos sin fuente"],"y":71}`
+  2–3 ideas cortas (≤ 5 palabras) por pantalla, que amplíen la idea de esa pantalla sin repetirla; entran ~1 s después del bloque principal.
+- La capa `footer` (pie de solo texto, y≈88) existe, pero úsala solo si la información no está ya en el ticker.
+- **Equilibrio vertical** (pedido del usuario): cada pantalla reparte su contenido de forma pareja entre la marca de agua (y≈15 %)
+  y el ticker (y≈79 %), sin huecos grandes ni bloques amontonados. Orden típico: bloque principal (y≈28–35) → rótulo/comparación
+  (y≈50–55) → conversación de ideas (y≈70). Revisa fotogramas al FINAL de cada pantalla (todo visible) antes del render.
+  `article` acepta `scale` (1.1–1.2) para que la tarjeta pese lo suficiente.

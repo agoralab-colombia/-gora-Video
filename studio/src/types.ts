@@ -26,18 +26,20 @@ export type Layer = Timed &
     // ── Logos oficiales (motor base) ──
     | { type: "logo"; src: string; x?: number; y?: number; w?: number; opacity?: number; align?: "left" | "center" | "right" }
     | { type: "logos"; label?: string; items: { src: string; h?: number }[]; plate?: "light" | "none"; note?: string; y?: number; w?: number }
+    | { type: "footer"; src?: string; text?: string; y?: number }
     // ── Paquete institucional (noticias / corporativo) ──
     | { type: "newsbar"; tag?: string; title: string; sub?: string; live?: boolean; color?: string; y?: number }
     | ({ type: "headline"; kicker?: string; text: string; byline?: string; size?: number; color?: string; align?: "left" | "center" } & Pos)
-    | { type: "ticker"; label?: string; items: string[]; speed?: number; color?: string; y?: number }
+    | { type: "ticker"; label?: string; items: string[]; speed?: number; color?: string; right?: string; live?: boolean; y?: number }
     | { type: "quote"; text: string; author: string; role?: string; source?: string; color?: string; y?: number }
     | { type: "chart"; title: string; items: { label: string; value: number }[]; unit?: string; source?: string; highlight?: number; decimals?: number; note?: string; y?: number }
-    | ({ type: "article"; outlet: string; category?: string; title: string; date?: string; src?: string; rotate?: number } & Pos)
+    | ({ type: "article"; outlet: string; category?: string; title: string; date?: string; src?: string; rotate?: number; scale?: number } & Pos)
     | { type: "timeline"; title?: string; items: { date: string; text: string }[]; color?: string; y?: number }
     | { type: "lesson"; module?: string; lesson?: string; title: string; current?: number; total?: number; color?: string; y?: number }
     | { type: "steps"; title?: string; items: string[]; color?: string; y?: number }
     | { type: "compare"; left: { title: string; items: string[] }; right: { title: string; items: string[] }; y?: number }
     | { type: "quiz"; question: string; options: string[]; answer: number; revealAt?: number; explain?: string; y?: number }
+    | { type: "ideas"; label?: string; items: string[]; color?: string; size?: number; y?: number }
     | ({ type: "callout"; label?: string; title?: string; text: string; icon?: string; color?: string } & Pos)
     | ({ type: "anim"; scene: "urna" | "voces" | "derechos" | "balanza" | "comunidad"; label?: string; bg?: string; frame?: "card" | "phone" | "none" } & Pos)
     | ({ type: "stack"; bars: { text: string; bg?: string; color?: string; size?: number }[]; size?: number; handle?: boolean; align?: "left" | "center" | "right" } & Pos)
