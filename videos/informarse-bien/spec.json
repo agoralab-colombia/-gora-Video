@@ -4,30 +4,185 @@
   "format": "vertical",
   "fps": 30,
   "duration": 31,
-  "background": { "type": "studio" },
+  "background": {
+    "type": "studio"
+  },
   "layers": [
-    { "type": "headline", "from": 0, "duration": 4.6, "kicker": "Cultura política", "text": "¿Por qué|informarte bien|importa?", "size": 110, "y": 33 },
-    { "type": "newsbar", "from": 0.9, "duration": 3.7, "tag": "El Laboratorio Político", "title": "Informarse bien es un acto ciudadano", "sub": "Ágora: Laboratorio Político · Frecuencia U 940 AM", "y": 60 },
-
-    { "type": "headline", "from": 4.6, "duration": 4.6, "kicker": "Por qué importa", "text": "Decidimos mejor|con información|confiable", "size": 96, "y": 33 },
-    { "type": "newsbar", "from": 5.2, "duration": 4.0, "tag": "Clave 1", "color": "primary", "title": "Tu voto y tu opinión parten de lo que lees", "sub": "Lo que consumes influye en lo que decides", "y": 60 },
-
-    { "type": "article", "from": 9.2, "duration": 4.6, "outlet": "Cadena reenviada", "category": "Ejemplo ilustrativo", "title": "«¡Urgente! Compártelo antes de que lo borren»", "date": "Sin autor · sin fecha · sin fuente", "y": 32, "w": 82 },
-    { "type": "newsbar", "from": 9.8, "duration": 4.0, "tag": "Clave 2", "color": "primary", "title": "No todo lo que circula es cierto", "sub": "Titulares sin fuente, fechas viejas, imágenes fuera de contexto", "y": 61 },
-
-    { "type": "timeline", "from": 13.8, "duration": 5.8, "title": "Verifica en 4 pasos", "items": [
-      { "date": "Paso 1", "text": "¿Quién lo publica?" },
-      { "date": "Paso 2", "text": "¿Cuál es la fuente original?" },
-      { "date": "Paso 3", "text": "¿Otros medios lo confirman?" },
-      { "date": "Paso 4", "text": "¿Fecha y contexto son actuales?" }
-    ], "y": 44 },
-
-    { "type": "headline", "from": 19.6, "duration": 5.6, "kicker": "Clave 3", "text": "Responsabilidad|ciudadana", "size": 84, "y": 21 },
-    { "type": "compare", "from": 20.0, "duration": 5.2, "left": { "title": "Así sí", "items": ["Contrastar antes de compartir", "Citar la fuente", "Corregir si te equivocaste"] }, "right": { "title": "Así no", "items": ["Compartir solo por el titular", "Reenviar sin leer", "Difundir rumores"] }, "y": 50 },
-
-    { "type": "headline", "from": 25.2, "duration": 5.8, "kicker": "Escucha el podcast", "text": "El Laboratorio|Político", "byline": "Programa de cultura política y educación ciudadana", "size": 112, "y": 33 },
-    { "type": "newsbar", "from": 26.0, "duration": 5.0, "tag": "Frecuencia U 940 AM", "title": "Ágora: Laboratorio Político", "sub": "Radio Universidad de Medellín", "y": 61 },
-
-    { "type": "ticker", "from": 0.4, "duration": 30.6, "label": "Ágora", "items": ["Programa de cultura política y educación ciudadana", "Podcast El Laboratorio Político", "Ágora: Laboratorio Político × Frecuencia U 940 AM", "Verifica antes de compartir"], "y": 73 }
+    {
+      "type": "logo",
+      "from": 0.6,
+      "duration": 24.4,
+      "src": "marcas/el-laboratorio-politico/blanco.png",
+      "x": 6.5,
+      "y": 14.5,
+      "w": 25,
+      "align": "left",
+      "opacity": 0.92
+    },
+    {
+      "type": "headline",
+      "from": 0,
+      "duration": 4.6,
+      "kicker": "Cultura política",
+      "text": "¿Por qué|informarte bien|importa?",
+      "size": 110,
+      "y": 33
+    },
+    {
+      "type": "newsbar",
+      "from": 0.9,
+      "duration": 3.7,
+      "tag": "El Laboratorio Político",
+      "title": "Informarse bien es un acto ciudadano",
+      "sub": "Ágora: Laboratorio Político · Frecuencia U 940 AM",
+      "y": 60
+    },
+    {
+      "type": "headline",
+      "from": 4.6,
+      "duration": 4.6,
+      "kicker": "Por qué importa",
+      "text": "Decidimos mejor|con información|confiable",
+      "size": 96,
+      "y": 33
+    },
+    {
+      "type": "newsbar",
+      "from": 5.2,
+      "duration": 4.0,
+      "tag": "Clave 1",
+      "color": "primary",
+      "title": "Tu voto y tu opinión parten de lo que lees",
+      "sub": "Lo que consumes influye en lo que decides",
+      "y": 60
+    },
+    {
+      "type": "article",
+      "from": 9.2,
+      "duration": 4.6,
+      "outlet": "Cadena reenviada",
+      "category": "Ejemplo ilustrativo",
+      "title": "«¡Urgente! Compártelo antes de que lo borren»",
+      "date": "Sin autor · sin fecha · sin fuente",
+      "y": 32,
+      "w": 76,
+      "x": 48
+    },
+    {
+      "type": "newsbar",
+      "from": 9.8,
+      "duration": 4.0,
+      "tag": "Clave 2",
+      "color": "primary",
+      "title": "No todo lo que circula es cierto",
+      "sub": "Titulares sin fuente, fechas viejas, imágenes fuera de contexto",
+      "y": 61
+    },
+    {
+      "type": "timeline",
+      "from": 13.8,
+      "duration": 5.8,
+      "title": "Verifica en 4 pasos",
+      "items": [
+        {
+          "date": "Paso 1",
+          "text": "¿Quién lo publica?"
+        },
+        {
+          "date": "Paso 2",
+          "text": "¿Cuál es la fuente original?"
+        },
+        {
+          "date": "Paso 3",
+          "text": "¿Otros medios lo confirman?"
+        },
+        {
+          "date": "Paso 4",
+          "text": "¿Fecha y contexto son actuales?"
+        }
+      ],
+      "y": 44
+    },
+    {
+      "type": "headline",
+      "from": 19.6,
+      "duration": 5.6,
+      "kicker": "Clave 3",
+      "text": "Responsabilidad|ciudadana",
+      "size": 84,
+      "y": 26
+    },
+    {
+      "type": "compare",
+      "from": 20.0,
+      "duration": 5.2,
+      "left": {
+        "title": "Así sí",
+        "items": [
+          "Contrastar antes de compartir",
+          "Citar la fuente",
+          "Corregir si te equivocaste"
+        ]
+      },
+      "right": {
+        "title": "Así no",
+        "items": [
+          "Compartir solo por el titular",
+          "Reenviar sin leer",
+          "Difundir rumores"
+        ]
+      },
+      "y": 54
+    },
+    {
+      "type": "ticker",
+      "from": 0.4,
+      "duration": 30.6,
+      "label": "Ágora",
+      "items": [
+        "Programa de cultura política y educación ciudadana",
+        "Podcast El Laboratorio Político",
+        "Ágora: Laboratorio Político × Frecuencia U 940 AM",
+        "Verifica antes de compartir"
+      ],
+      "y": 73
+    },
+    {
+      "type": "logo",
+      "from": 25.2,
+      "duration": 5.8,
+      "src": "marcas/el-laboratorio-politico/blanco.png",
+      "x": 6.5,
+      "y": 25,
+      "w": 72,
+      "align": "left"
+    },
+    {
+      "type": "headline",
+      "from": 25.5,
+      "duration": 5.5,
+      "kicker": "Escucha el podcast",
+      "text": "Programa de cultura política|y educación ciudadana",
+      "size": 48,
+      "y": 40
+    },
+    {
+      "type": "logos",
+      "from": 26.2,
+      "duration": 4.8,
+      "label": "Organizan",
+      "items": [
+        {
+          "src": "marcas/frecuencia-u/color.png",
+          "h": 200
+        },
+        {
+          "src": "marcas/agora-lab/azul.png",
+          "h": 74
+        }
+      ],
+      "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
+      "y": 60
+    }
   ]
 }

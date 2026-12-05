@@ -44,3 +44,13 @@ También sirven `image`, `clip`, `lowerThird` y `stat` del motor base. Ejemplos 
 - Subtítulos: `"style":"box"` (noticias y corporativo) o `"minimal"`; nunca `karaoke`.
 - Barra de progreso: útil en formación (`"progressBar":"primary"`), opcional en noticias.
 - Fuente y fecha visibles siempre que haya datos, citas o capturas de terceros.
+
+## Logos oficiales (manera sobria)
+- Guarda cada marca en `videos/marcas/<marca>/`: `original.png` intacto + variantes. Prepara variantes sin alterar la forma:
+  logo negro sobre blanco → máscara por luminancia (`-colorspace gray -negate` + `CopyOpacity`) para `blanco.png`/`negro.png`;
+  logo de un color → `-fill <color> -colorize 100` (conserva la transparencia). Logos multicolor **no se recolorean**: van sobre placa clara.
+- Marca de agua del programa: `{"type":"logo","src":"marcas/<marca>/blanco.png","x":6.5,"y":14.5,"w":25,"align":"left","opacity":0.92}` durante todo el video (no tapes titulares; deja ≥ 40 px con el antetítulo).
+- Cierre: logo del programa grande alineado a la izquierda (`w` ≤ 72) + `headline` breve + bloque `logos`:
+  `{"type":"logos","label":"Organizan","items":[{"src":"marcas/a/color.png","h":200},{"src":"marcas/b/azul.png","h":74}],"note":"…"}`.
+  Ajusta `h` de cada logo para que tengan el mismo peso visual (los logos finos o cuadrados necesitan más altura).
+- Pide siempre los logos oficiales en PNG transparente y pregunta el rol de cada entidad (organiza, apoya, produce).

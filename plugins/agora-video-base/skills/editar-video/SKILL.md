@@ -55,6 +55,7 @@ y la skill `diseno-motion` para elegir capas, tipografías, colores y posiciones
 }
 ```
 Capas: `title`, `bubble`, `image`, `clip`, `stat`, `list`, `lowerThird`, `emoji`, `flash`, y las editoriales `hero`, `select`, `stack` (ver skill `diseno-motion`).
+Logos oficiales: `logo` (suelto: marca de agua o protagonista) y `logos` (bloque de créditos "Organizan" con placa clara). Logos guardados en `videos/marcas/<marca>/` (original + versiones `blanco`, `negro`, `azul`, `color`). Ejemplo: `videos/informarse-bien`.
 Paquete institucional: `newsbar`, `headline`, `ticker`, `quote`, `chart`, `article`, `timeline`, `lesson`, `steps`, `compare`, `quiz`, `callout` (ver skill `diseno-institucional`).
 
 **Elige el paquete según el tono del pedido:**

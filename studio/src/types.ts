@@ -23,6 +23,9 @@ export type Layer = Timed &
     | { type: "flash"; color?: string }
     | ({ type: "hero"; big: string; small?: string; sub?: string; size?: number; color?: string; smallColor?: string; font?: "grotesk" | "rounded"; align?: "left" | "center" | "right"; stars?: boolean } & Pos)
     | ({ type: "select"; lines: string[]; size?: number; color?: string; highlight?: string; highlightInk?: string; cursor?: boolean; delay?: number } & Pos)
+    // ── Logos oficiales (motor base) ──
+    | { type: "logo"; src: string; x?: number; y?: number; w?: number; opacity?: number; align?: "left" | "center" | "right" }
+    | { type: "logos"; label?: string; items: { src: string; h?: number }[]; plate?: "light" | "none"; note?: string; y?: number; w?: number }
     // ── Paquete institucional (noticias / corporativo) ──
     | { type: "newsbar"; tag?: string; title: string; sub?: string; live?: boolean; color?: string; y?: number }
     | ({ type: "headline"; kicker?: string; text: string; byline?: string; size?: number; color?: string; align?: "left" | "center" } & Pos)

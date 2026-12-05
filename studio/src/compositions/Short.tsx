@@ -10,6 +10,7 @@ import { RefClip } from "../components/RefClip";
 import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
+import { Logo, Logos } from "../components/Logos";
 import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
 import { applyTheme } from "../theme";
 import { Emoji, Flash, List, LowerThird, ProgressBar, SafeZones, Stat } from "../components/Extras";
@@ -52,6 +53,10 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Stack {...l} duration={d} />;
     case "anim":
       return <AnimClip {...l} duration={d} />;
+    case "logo":
+      return <Logo {...l} duration={d} />;
+    case "logos":
+      return <Logos {...l} duration={d} />;
     case "newsbar":
       return <NewsBar {...l} duration={d} />;
     case "headline":
