@@ -72,18 +72,16 @@ const POP = "#E6007E";
 const PLAYFAIR = "'Playfair Display', serif";
 const POPPINS = "'Poppins', sans-serif";
 
-const Logos: React.FC<{ light?: boolean; top?: number }> = ({ light, top = 38 }) => {
-  const f = light ? "brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0,0,0,0.35))" : undefined;
-  return (
-    <>
-      <Img src={staticFile("_marca/beautyech/beautyech-cami.png")} style={{ position: "absolute", left: M - 6, top: top - 4, width: 270, filter: f }} />
-      <div style={{ position: "absolute", right: M, top: top + 6, display: "flex", alignItems: "flex-end", gap: 6 }}>
-        <Img src={staticFile("_marca/beautyech/glow-palabra.png")} style={{ width: 142, filter: f }} />
-        <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, fontSize: 60, lineHeight: 0.8, color: POP, marginBottom: -2, textShadow: light ? "0 2px 6px rgba(0,0,0,0.3)" : undefined }}>Up</span>
-      </div>
-    </>
-  );
-};
+const Beautyech: React.FC<{ light?: boolean; width?: number; style?: React.CSSProperties }> = ({ light, width = 270, style }) => (
+  <Img src={staticFile("_marca/beautyech/beautyech-cami.png")} style={{ width, filter: light ? "brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0,0,0,0.35))" : undefined, ...style }} />
+);
+
+const GlowUp: React.FC<{ light?: boolean; scale?: number }> = ({ light, scale = 1 }) => (
+  <div style={{ display: "flex", alignItems: "flex-end", gap: 6 * scale }}>
+    <Img src={staticFile("_marca/beautyech/glow-palabra.png")} style={{ width: 150 * scale, filter: light ? "brightness(0) invert(1)" : undefined }} />
+    <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, fontSize: 62 * scale, lineHeight: 0.8, color: light ? "#FF4FA3" : POP, marginBottom: -2 * scale }}>Up</span>
+  </div>
+);
 
 const Sparkle: React.FC<{ x: number; y: number; s: number; c?: string }> = ({ x, y, s, c = POP }) => (
   <svg width={s} height={s} viewBox="0 0 24 24" style={{ position: "absolute", left: x - s / 2, top: y - s / 2 }}>
@@ -128,7 +126,7 @@ export const Ficha: React.FC<FichaProps> = (p) => {
       <AbsoluteFill style={{ background: C.porcelana }}>
         <Img src={staticFile(p.photo!)} style={{ position: "absolute", left: 0, top: -70, width: 1080, height: 1440, objectFit: "cover" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 16%, rgba(250,246,241,0) 50%, rgba(250,246,241,0.80) 66%, rgba(250,246,241,0.97) 80%, #FAF6F1 100%)" }} />
-        <Logos light />
+        <Beautyech light style={{ position: "absolute", left: 405, top: 40 }} />
         <div style={{ position: "absolute", left: M, top: 868, width: 1080 - M * 2, color: C.ink, textAlign: "center" }}>
           <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 60, lineHeight: 1.12, whiteSpace: "pre-line" }}>{parse(p.title!, C.rosa, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div>
           <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 33, lineHeight: 1.38, marginTop: 24 }}>{p.sub}</div>
@@ -156,14 +154,13 @@ export const Ficha: React.FC<FichaProps> = (p) => {
           <div style={{ position: "absolute", inset: 0, background: p.fondo ? "rgba(16,16,19,0.85)" : "transparent" }} />
         </div>
         <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 675, background: topBg }}>
-          <Logos />
           {!p.noFlower && <Flower />}
           {(p.sparkles ?? []).map((q, i) => <Sparkle key={i} {...q} c={q.c ?? POP} />)}
           {(p.decor ?? []).map((d, i) => (
             <div key={i} style={{ position: "absolute", left: d.x - d.s / 2, top: d.y - d.s / 2, fontSize: d.s, lineHeight: 1, transform: `rotate(${d.r}deg)`, filter: "drop-shadow(0 4px 8px rgba(56,42,48,0.16))" }}>{d.e}</div>
           ))}
           <div style={{ position: "absolute", left: M, top: 0, width: 1080 - M * 2, height: 675, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", color: C.ink, fontFamily: POPPINS, fontWeight: 800, fontSize: p.topSize ?? 60, lineHeight: 1.14, whiteSpace: "pre-line" }}>
-            <div>{parse(p.top!, mant ? C.rosa : C.mantequilla, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div>
+            <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}><div>{parse(p.top!, mant ? C.rosa : C.mantequilla, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div><Beautyech width={250} style={{ marginTop: 28 }} /></div>
           </div>
         </div>
         <div style={{ position: "absolute", left: M, top: 675, width: 1080 - M * 2, height: 675, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: TIMES, textAlign: "center" }}>
@@ -183,18 +180,11 @@ export const Ficha: React.FC<FichaProps> = (p) => {
       <AbsoluteFill style={{ background: C.carbon }}>
         <Img src={staticFile(p.photo!)} style={{ position: "absolute", left: 0, top: -90, width: 1080, height: 1350, objectFit: "cover" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 14%, rgba(16,16,19,0) 52%, rgba(16,16,19,0.70) 64%, rgba(16,16,19,0.94) 76%, #101013 100%)" }} />
-        <Logos light />
+        <Beautyech light style={{ position: "absolute", left: 405, top: 40 }} />
         <div style={{ position: "absolute", left: M, top: 872, width: 1080 - M * 2, color: C.porcelana, textAlign: "center" }}>
           <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![0], "transparent", HL)}</div>
           <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", marginTop: 22, textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![1], "transparent", HL)}</div>
-          <div style={{ marginTop: 30, display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 34 }}>
-            <Img src={staticFile("_marca/beautyech/beautyech-cami.png")} style={{ width: 250, filter: "brightness(0) invert(1)" }} />
-            <div style={{ width: 2, height: 52, background: "rgba(250,246,241,0.5)", marginBottom: 8 }} />
-            <div style={{ display: "flex", alignItems: "flex-end", gap: 6 }}>
-              <Img src={staticFile("_marca/beautyech/glow-palabra.png")} style={{ width: 150, filter: "brightness(0) invert(1)" }} />
-              <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, fontSize: 62, lineHeight: 0.8, color: "#FF4FA3", marginBottom: -2 }}>Up</span>
-            </div>
-          </div>
+          <div style={{ marginTop: 30, display: "flex", justifyContent: "center" }}><GlowUp light scale={1.1} /></div>
           <div style={{ marginTop: 14, fontFamily: "'Dancing Script', cursive", fontWeight: 600, fontSize: 50, lineHeight: 1.1, color: "#FFD3E4" }}>{p.signature![1]}</div>
           <div style={{ marginTop: 20, fontFamily: MANROPE, fontWeight: 500, fontSize: 24, lineHeight: 1.3, color: "rgba(250,246,241,0.78)", whiteSpace: "nowrap" }}>{p.credit}</div>
         </div>
@@ -204,12 +194,12 @@ export const Ficha: React.FC<FichaProps> = (p) => {
 
   return (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 92% 6%, #F9D3E0 0%, rgba(249,211,224,0) 42%), radial-gradient(circle at 6% 96%, #FFF0B5 0%, rgba(255,240,181,0) 40%), #FAF6F1", color: C.ink, fontFamily: MANROPE, fontWeight: 500 }}>
-      <Logos />
+      <Beautyech style={{ position: "absolute", right: M - 6, top: 34 }} />
       <Flower />
       <div style={{ position: "absolute", left: 960, top: 150, fontSize: 64, transform: "rotate(10deg)" }}>🌸</div>
-      <Sparkle x={640} y={170} s={30} />
+      <Sparkle x={880} y={176} s={28} />
       <div style={{ position: "absolute", left: M, top: 172, width: 1080 - M * 2 }}>
-        <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 54, lineHeight: 1.1, marginBottom: 30 }}>Fuentes del <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: POP }}>carrusel</span></div>
+        <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 54, lineHeight: 1.1, marginBottom: 30, textAlign: "center" }}>Fuentes del <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: POP }}>carrusel</span></div>
         {p.lines!.map((l, i) => (
           <div key={i} style={{ display: "flex", gap: 22, alignItems: "flex-start", padding: "15px 0", borderTop: "1.5px solid rgba(56,42,48,0.14)" }}>
             <div style={{ flex: "0 0 150px", fontFamily: POPPINS, fontWeight: 800, fontSize: 30, lineHeight: 1.2, color: POP, paddingTop: 3 }}>{l.tag}</div>
