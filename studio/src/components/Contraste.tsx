@@ -53,15 +53,69 @@ const Sparkle: React.FC<{ x: number; y: number; s: number; delay: number; color?
   );
 };
 
+// Pregunta tierna (Poppins 800 + palabra en Playfair itálica rosada con resaltador). "|" = salto de línea.
+const Pregunta: React.FC<{ text: string; tono: "amarillo" | "rosa"; y: number }> = ({ text, tono, y }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const lines = text.split("|");
+  const size = lines.length > 3 ? 60 : 64;
+  const barra = tono === "rosa" ? "rgba(255,232,140,0.85)" : "rgba(246,178,212,0.6)";
+  return (
+    <div style={{ position: "absolute", left: 140, width: 800, top: y, transform: "translateY(-50%)", textAlign: "center", fontFamily: "'Poppins', sans-serif", fontWeight: 800, fontSize: size, lineHeight: 1.12, letterSpacing: "-0.025em", color: "#2F2229" }}>
+      {lines.map((line, li) => {
+        const d = 4 + li * 5;
+        const sp = spring({ frame: f - d, fps, config: { damping: 15, mass: 0.6 } });
+        return (
+          <div key={li} style={{ opacity: interpolate(f, [d, d + 8], [0, 1], clamp), transform: `translateY(${(1 - sp) * 26}px)`, filter: `blur(${interpolate(f, [d, d + 8], [5, 0], clamp)}px)` }}>
+            {line.split(/(_[^_]+_)/).map((seg, si) => {
+              if (!seg.startsWith("_")) return <span key={si}>{seg}</span>;
+              const w = seg.slice(1, -1);
+              const hd = d + 10;
+              const bar = interpolate(f, [hd, hd + 12], [0, 1], clamp);
+              const bob = Math.sin((f - hd) / 14) * 2.2;
+              const glow = 0.25 + 0.2 * Math.sin((f - hd) / 11);
+              return (
+                <span key={si} style={{ position: "relative", display: "inline-block", padding: "0 0.06em" }}>
+                  <span style={{ position: "absolute", left: 0, right: 0, bottom: "0.12em", height: "0.42em", background: barra, transform: `scaleX(${bar})`, transformOrigin: "left center", borderRadius: 3 }} />
+                  <span
+                    style={{
+                      position: "relative",
+                      display: "inline-block",
+                      fontFamily: "'Playfair Display', serif",
+                      fontStyle: "italic",
+                      fontWeight: 700,
+                      fontSize: "1.1em",
+                      letterSpacing: "-0.01em",
+                      color: ROSA,
+                      transform: `translateY(${bob}px) rotate(${Math.sin((f - hd) / 19) * 1.2}deg)`,
+                      textShadow: `0 0 18px rgba(228,21,124,${f > hd ? glow : 0})`,
+                    }}
+                  >
+                    {w}
+                  </span>
+                  <span style={{ position: "absolute", right: -6, top: 4, width: 0, height: 0 }}>{f > hd + 8 ? <Sparkle x={0} y={0} s={24} delay={hd + 8} /> : null}</span>
+                </span>
+              );
+            })}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 export const Contraste: React.FC<{
   arriba: string;
   fondo: string;
   texto: string;
+  pregunta?: string; // texto tierno de arriba (si la imagen "arriba" viene sin texto)
+  tono?: "amarillo" | "rosa";
+  preguntaY?: number; // centro vertical de la pregunta en px
   meta?: string[];
   split?: number; // px donde empieza el panel oscuro (1080x1920)
   revela?: number; // segundos hasta que sube el panel oscuro
   duration: number;
-}> = ({ arriba, fondo, texto, meta = [], split = 860, revela = 1.1, duration }) => {
+}> = ({ arriba, fondo, texto, pregunta, tono = "amarillo", preguntaY = 505, meta = [], split = 860, revela = 1.1, duration }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const words = parse(texto);
@@ -86,15 +140,10 @@ export const Contraste: React.FC<{
     <AbsoluteFill style={{ opacity: inO * (out < 1 ? 0.6 + 0.4 * out : 1), backgroundColor: "#0b0b10" }}>
       {/* panel tierno */}
       <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: split, overflow: "hidden" }}>
-        <Img
-          src={staticFile(arriba)}
-          style={{
-            width: 1080,
-            height: split,
-            objectFit: "cover",
-            transform: `translateY(${(1 - top) * -40 + float}px) scale(${1.04 - 0.04 * top})`,
-          }}
-        />
+        <div style={{ position: "absolute", inset: 0, transform: `translateY(${(1 - top) * -40 + float}px) scale(${1.04 - 0.04 * top})` }}>
+          <Img src={staticFile(arriba)} style={{ width: 1080, height: split, objectFit: "cover" }} />
+          {pregunta ? <Pregunta text={pregunta} tono={tono} y={preguntaY} /> : null}
+        </div>
       </div>
 
       {/* panel oscuro difuminado */}
@@ -124,10 +173,12 @@ export const Contraste: React.FC<{
       <div
         style={{
           position: "absolute",
-          left: 90,
-          width: 830,
-          top: split + 50,
-          height: 1500 - split - 50,
+          left: 100,
+          width: 880,
+          top: split,
+          height: 1920 - split,
+          paddingBottom: 90,
+          boxSizing: "border-box",
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",

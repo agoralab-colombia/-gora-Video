@@ -28,7 +28,10 @@
         "Prohibición ministerial de alcance nacional"
       ],
       "from": 3.6,
-      "duration": 5.0
+      "duration": 5.0,
+      "pregunta": "Quiero volver al|gimnasio. Me da|_pena_ que me miren.",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -40,7 +43,10 @@
         "Suspensión nacional por orden del Ministerio de Educación Superior"
       ],
       "from": 8.4,
-      "duration": 5.0
+      "duration": 5.0,
+      "pregunta": "¿Y si ya es _tarde_|para volver a la|universidad?",
+      "tono": "rosa",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -52,7 +58,10 @@
         "Orden nacional de cierre emitida el 26 de junio"
       ],
       "from": 13.2,
-      "duration": 5.4
+      "duration": 5.4,
+      "pregunta": "¿Y si abro mi salón y|el primer día no llega|_nadie_?",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -64,7 +73,10 @@
         "Instrucción nacional dirigida a la televisión"
       ],
       "from": 18.4,
-      "duration": 5.1
+      "duration": 5.1,
+      "pregunta": "Me grabé tres veces.|Todavía me da _pena_|subir el video.",
+      "tono": "rosa",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -76,7 +88,10 @@
         "Ley de la Virtud y el Vicio, art. 13 · Alcance nacional"
       ],
       "from": 23.3,
-      "duration": 5.2
+      "duration": 5.2,
+      "pregunta": "Me gusta cantar.|Me da pena que|alguien me _oiga_.",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -88,7 +103,10 @@
         "Represión documentada de una manifestación"
       ],
       "from": 28.3,
-      "duration": 5.2
+      "duration": 5.2,
+      "pregunta": "Quiero ser yo quien|tome la _palabra_.|¿Y si me quedo|en blanco?",
+      "tono": "rosa",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -100,7 +118,10 @@
         "Restricción local de acceso a centros públicos de salud"
       ],
       "from": 33.3,
-      "duration": 5.2
+      "duration": 5.2,
+      "pregunta": "Cuando voy a urgencias,|espero que me pregunten|qué me _duele_.",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -112,7 +133,10 @@
         "Decreto nacional n.º 18 sobre separación judicial"
       ],
       "from": 38.3,
-      "duration": 5.5
+      "duration": 5.5,
+      "pregunta": "Si me divorcio,|¿qué va a decir|mi _familia_?",
+      "tono": "rosa",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -124,7 +148,10 @@
         "Práctica local reportada en centros de salud"
       ],
       "from": 43.6,
-      "duration": 5.4
+      "duration": 5.4,
+      "pregunta": "No me gusta que me|llamen por mi|segundo _nombre_.",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -136,7 +163,10 @@
         "Decreto nacional n.º 12 · Violencia en el matrimonio"
       ],
       "from": 48.8,
-      "duration": 5.4
+      "duration": 5.4,
+      "pregunta": "Quiero sentirme|_segura_ cuando cierro|la puerta de mi casa.",
+      "tono": "rosa",
+      "revela": 1.4
     },
     {
       "type": "contraste",
@@ -148,14 +178,17 @@
         "Decreto nacional n.º 18 · Matrimonio infantil"
       ],
       "from": 54.0,
-      "duration": 5.4
+      "duration": 5.4,
+      "pregunta": "¿Hoy puedo salir a|_jugar_ con mis|amiguitas?",
+      "tono": "amarillo",
+      "revela": 1.4
     },
     {
       "type": "fotograma",
       "src": "glow-up-afganistan/13-vertical.jpg",
       "from": 59.2,
       "duration": 6.2,
-      "zoom": 1.08
+      "zoom": 1.05
     },
     {
       "type": "fotograma",
