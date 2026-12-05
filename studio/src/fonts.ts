@@ -42,6 +42,11 @@ import "@fontsource/plus-jakarta-sans/400.css";
 import "@fontsource/plus-jakarta-sans/500.css";
 import "@fontsource/plus-jakarta-sans/700.css";
 import "@fontsource/plus-jakarta-sans/800.css";
+// Paquete Beautyech
+import "@fontsource/cormorant-garamond/500.css";
+import "@fontsource/cormorant-garamond/500-italic.css";
+import "@fontsource/manrope/500.css";
+import "@fontsource/manrope/600.css";
 import { continueRender, delayRender } from "remotion";
 
 const toLoad = [
@@ -68,6 +73,10 @@ const toLoad = [
   ...[500, 600, 700].map((w) => `${w} 64px 'IBM Plex Sans Condensed'`),
   "500 64px 'IBM Plex Mono'",
   ...[400, 500, 700, 800].map((w) => `${w} 64px 'Plus Jakarta Sans'`),
+  "500 64px 'Cormorant Garamond'",
+  "italic 500 64px 'Cormorant Garamond'",
+  "500 64px 'Manrope'",
+  "600 64px 'Manrope'",
 ];
 
 let started = false;

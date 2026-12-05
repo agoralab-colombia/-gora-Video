@@ -1,0 +1,17 @@
+{
+  "title": "Demo Beautyech x Glow Skin",
+  "theme": "beautyech",
+  "format": "vertical",
+  "fps": 30,
+  "duration": 14,
+  "background": { "type": "solid", "colors": ["#FAF6F1"] },
+  "progressBar": "#C99CA4",
+  "layers": [
+    { "type": "title", "from": 0.3, "duration": 3.4, "text": "Tu piel. Tu ritual.|Tu _mejor versión._", "y": 36, "size": 80, "color": "#382A30" },
+    { "type": "bubble", "from": 3.8, "duration": 3, "text": "Un ritual diario, juntas", "emoji": "✨", "variant": "light", "tail": "left", "x": 50, "y": 52, "w": 72 },
+    { "type": "list", "from": 6.9, "duration": 3.6, "title": "Lo que nos mueve", "items": ["Autocuidado", "Disciplina", "Comunidad", "Confianza"] },
+    { "type": "image", "from": 10.6, "duration": 3.4, "src": "_marca/beautyech/glow-skin.png", "frame": "none", "x": 50, "y": 40, "w": 62 },
+    { "type": "image", "from": 11.2, "duration": 2.8, "src": "_marca/beautyech/beautyech-cami.png", "frame": "none", "x": 50, "y": 74, "w": 30 },
+    { "type": "title", "from": 11.6, "duration": 2.4, "text": "Glow Skin · un reto de Glow Up Club", "y": 84, "size": 36 }
+  ]
+}

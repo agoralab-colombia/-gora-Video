@@ -1,0 +1,130 @@
+{
+ "theme": "beautyech",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 18,
+ "title": "Día 1 · Glow Skin × Beautyech (principal, sin audio)",
+ "background": {
+  "type": "video",
+  "src": "beautyech-dia1/base-a.mp4",
+  "volume": 0
+ },
+ "layers": [
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 18,
+   "top": 0,
+   "height": 1920,
+   "solid": 100,
+   "color": "#ECD9D8",
+   "opacity": 0.5,
+   "fadeFrames": 0
+  },
+  {
+   "type": "veil",
+   "from": 0,
+   "duration": 18,
+   "top": 0,
+   "height": 1100,
+   "solid": 55,
+   "color": "#FAF6F1",
+   "opacity": 0.62,
+   "fadeFrames": 0
+  },
+  {
+   "type": "text",
+   "from": 0,
+   "duration": 4,
+   "text": "Este diciembre",
+   "left": 96,
+   "top": 330,
+   "width": 804,
+   "size": 112,
+   "lineHeight": 116,
+   "fadeFrames": 0
+  },
+  {
+   "type": "text",
+   "from": 0.8,
+   "duration": 3.2,
+   "text": "_me elijo a mí._",
+   "left": 96,
+   "top": 446,
+   "width": 804,
+   "size": 112,
+   "lineHeight": 116
+  },
+  {
+   "type": "text",
+   "from": 4,
+   "duration": 5,
+   "text": "Durante 21 días compartiré\nmi ritual de autocuidado.",
+   "left": 72,
+   "top": 330,
+   "width": 888,
+   "size": 84,
+   "lineHeight": 90,
+   "align": "right"
+  },
+  {
+   "type": "text",
+   "from": 9,
+   "duration": 3,
+   "text": "Sin filtros,\ncon _constancia._",
+   "left": 96,
+   "top": 330,
+   "width": 804,
+   "size": 112,
+   "lineHeight": 116
+  },
+  {
+   "type": "text",
+   "from": 12,
+   "duration": 6,
+   "text": "¿Te sumas?",
+   "left": 96,
+   "top": 330,
+   "width": 804,
+   "size": 128,
+   "lineHeight": 132
+  },
+  {
+   "type": "image",
+   "src": "_marca/beautyech/beautyech-cami.png",
+   "frame": "none",
+   "from": 12.25,
+   "duration": 5.75,
+   "x": 46,
+   "y": 29.2,
+   "w": 29.6
+  },
+  {
+   "type": "text",
+   "from": 12.4,
+   "duration": 5.6,
+   "text": "21 días para florecer con propósito",
+   "left": 96,
+   "top": 650,
+   "width": 804,
+   "size": 42,
+   "lineHeight": 58,
+   "font": "body",
+   "align": "center"
+  },
+  {
+   "type": "text",
+   "from": 12.55,
+   "duration": 5.45,
+   "text": "Glow Skin · Un reto de Glow Up Club",
+   "left": 96,
+   "top": 725,
+   "width": 804,
+   "size": 36,
+   "lineHeight": 46,
+   "font": "label",
+   "color": "#76535D",
+   "align": "center"
+  }
+ ]
+}

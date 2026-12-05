@@ -51,3 +51,6 @@ Ejemplos para copiar:
 - **Imágenes y capturas:** adjúntalas directamente en el chat.
 - **Videos:** súbelos a Google Drive y pega el enlace.
 - **Archivos de menos de ~25 MB:** también se pueden subir al repo desde GitHub, en `videos/<nombre-del-video>/`.
+
+## Beautyech × Glow Skin (casual, nice)
+Pide: «video estilo Beautyech/Glow Skin sobre …». Usa el tema `beautyech`: fondo Porcelain, titulares en Cormorant Garamond con una frase en cursiva, subtítulos Manrope, firma «beautyech. cami» al cierre y crédito «Glow Skin · un reto de Glow Up Club». Ver skill `marca-beautyech` y `videos/beautyech-demo`.

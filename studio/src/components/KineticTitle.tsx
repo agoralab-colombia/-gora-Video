@@ -88,7 +88,7 @@ export const KineticTitle: React.FC<{
           );
         if (t.kind === "serif")
           return (
-            <span key={k} style={{ ...base, fontFamily: theme.fonts.serif, fontStyle: "italic", fontWeight: 900, fontSize: size * 1.1 }}>
+            <span key={k} style={{ ...base, fontFamily: theme.fonts.serif, fontStyle: "italic", fontWeight: theme.weights.serifItalic, fontSize: size * 1.1 }}>
               {t.text}
             </span>
           );

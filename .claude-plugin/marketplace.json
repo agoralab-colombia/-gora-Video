@@ -1,10 +1,31 @@
 {
   "name": "agora-video",
-  "owner": { "name": "Ágora Lab Colombia" },
-  "metadata": { "description": "Paquetes de skills de Ágora Video para editar reels con Claude Code." },
+  "owner": {
+    "name": "Ágora Lab Colombia"
+  },
+  "metadata": {
+    "description": "Paquetes de skills de Ágora Video para editar reels con Claude Code."
+  },
   "plugins": [
-    { "name": "agora-video-base", "source": "./plugins/agora-video-base", "description": "Motor: edición, guion, subtítulos y QA." },
-    { "name": "agora-reels-social", "source": "./plugins/agora-reels-social", "description": "Estilo social (agora, vitrina)." },
-    { "name": "agora-reels-institucional", "source": "./plugins/agora-reels-institucional", "description": "Estilo serio: noticias y escuela corporativa." }
+    {
+      "name": "agora-video-base",
+      "source": "./plugins/agora-video-base",
+      "description": "Motor: edición, guion, subtítulos y QA."
+    },
+    {
+      "name": "agora-reels-social",
+      "source": "./plugins/agora-reels-social",
+      "description": "Estilo social (agora, vitrina)."
+    },
+    {
+      "name": "agora-reels-institucional",
+      "source": "./plugins/agora-reels-institucional",
+      "description": "Estilo serio: noticias y escuela corporativa."
+    },
+    {
+      "name": "agora-reels-beautyech",
+      "source": "./plugins/agora-reels-beautyech",
+      "description": "Marca Beautyech × Glow Skin: tema beautyech, logos y dirección creativa casual."
+    }
   ]
 }
