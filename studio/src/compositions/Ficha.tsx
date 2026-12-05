@@ -122,23 +122,24 @@ export const Ficha: React.FC<FichaProps> = (p) => {
   }
 
   if (p.kind === "cierre") {
+    const BAND = p.photo ? 860 : 800;
     return (
       <AbsoluteFill style={{ background: C.carbon }}>
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 800, overflow: "hidden", background: "linear-gradient(160deg,#3a2a2e,#1c1517)" }}>
+        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: BAND, overflow: "hidden", background: "linear-gradient(160deg,#3a2a2e,#1c1517)" }}>
           {p.photo ? (
-            <Img src={staticFile(p.photo)} style={{ width: 1080, height: 800, objectFit: "cover", objectPosition: "50% 30%" }} />
+            <Img src={staticFile(p.photo)} style={{ position: "absolute", left: 0, top: -70, width: 1080, height: 1350, objectFit: "cover" }} />
           ) : (
             <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", border: "2px dashed rgba(250,246,241,0.45)", margin: 28, color: "rgba(250,246,241,0.7)", fontFamily: MANROPE, fontWeight: 500, fontSize: 30, textAlign: "center", lineHeight: 1.4, whiteSpace: "pre-line" }}>
-              ESPACIO RESERVADO{"\n"}Retrato de Sharbat Gula · reproducción autorizada{"\n"}(usar imagen original, ojos despejados)
+              ESPACIO RESERVADO{"\n"}Retrato de Sharbat Gula · reproducción autorizada
             </div>
           )}
-          <div style={{ position: "absolute", left: M, bottom: 26, color: "#fff", fontFamily: MANROPE, fontWeight: 500, fontSize: 26, lineHeight: 1.3, textShadow: "0 1px 6px rgba(0,0,0,0.7)", whiteSpace: "pre-line" }}>{p.credit}</div>
         </div>
-        <div style={{ position: "absolute", left: M, top: 800 + 46, width: 1080 - M * 2, color: C.porcelana }}>
-          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 50, lineHeight: 1.12, whiteSpace: "pre-line" }}>{p.closing![0]}</div>
-          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 50, lineHeight: 1.12, whiteSpace: "pre-line", marginTop: 26 }}>{p.closing![1]}</div>
-          <div style={{ marginTop: 34, fontFamily: MANROPE, fontWeight: 600, fontSize: 36, lineHeight: 1.25 }}>{p.signature![0]}</div>
-          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 31, lineHeight: 1.3, color: "rgba(250,246,241,0.85)" }}>{p.signature![1]}</div>
+        <div style={{ position: "absolute", left: M, top: BAND + 40, width: 1080 - M * 2, color: C.porcelana }}>
+          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 46, lineHeight: 1.12, whiteSpace: "pre-line" }}>{p.closing![0]}</div>
+          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 46, lineHeight: 1.12, whiteSpace: "pre-line", marginTop: 20 }}>{p.closing![1]}</div>
+          <div style={{ marginTop: 28, fontFamily: MANROPE, fontWeight: 600, fontSize: 34, lineHeight: 1.25 }}>{p.signature![0]}</div>
+          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: "rgba(250,246,241,0.85)" }}>{p.signature![1]}</div>
+          <div style={{ marginTop: 22, fontFamily: MANROPE, fontWeight: 500, fontSize: 25, lineHeight: 1.3, color: "rgba(250,246,241,0.8)", whiteSpace: "nowrap" }}>{p.credit}</div>
         </div>
       </AbsoluteFill>
     );
