@@ -3,88 +3,861 @@
   "kind": "portada",
   "photo": "beautyech-dia3/portada.jpg",
   "title": "¿En qué momento\ncuidarse se vuelve\nun _privilegio_?",
-  "sub": "Cuando hablamos de autocuidado, damos por hecha la libertad de elegir."
+  "sub": "Cuando hablamos de autocuidado, damos por hecha la libertad de elegir.",
+  "decor": [
+   {
+    "e": "🌸",
+    "x": 930,
+    "y": 800,
+    "s": 84,
+    "r": 12
+   },
+   {
+    "e": "✨",
+    "x": 150,
+    "y": 810,
+    "s": 64,
+    "r": -10
+   },
+   {
+    "e": "🎀",
+    "x": 960,
+    "y": 1230,
+    "s": 76,
+    "r": -12
+   },
+   {
+    "e": "🌷",
+    "x": 120,
+    "y": 1235,
+    "s": 72,
+    "r": 10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 860,
+    "y": 860,
+    "s": 30,
+    "c": "#E6007E"
+   },
+   {
+    "x": 230,
+    "y": 1215,
+    "s": 26,
+    "c": "#E6007E"
+   }
+  ]
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
-  "top": "Quiero volver al\ngimnasio. Me da\n==pena== que me miren.",
+  "top": "Quiero volver al\ngimnasio. Me da\n==_pena_== que me miren.",
   "fact": "Los talibanes **prohibieron** a las mujeres entrar a los gimnasios.",
-  "mark": "Afganistán · 10 nov. 2022 / Prohibición ministerial de alcance nacional"
+  "mark": "Afganistán · 10 nov. 2022 / Prohibición ministerial de alcance nacional",
+  "fondo": "beautyech-dia3/fondos/mercado.jpg",
+  "fondoPos": "20% 50%",
+  "flip": false,
+  "decor": [
+   {
+    "e": "💖",
+    "x": 62,
+    "y": 175,
+    "s": 84,
+    "r": -14
+   },
+   {
+    "e": "🦋",
+    "x": 1018,
+    "y": 170,
+    "s": 68,
+    "r": 12
+   },
+   {
+    "e": "🤍",
+    "x": 1036,
+    "y": 360,
+    "s": 76,
+    "r": 10
+   },
+   {
+    "e": "🌼",
+    "x": 112,
+    "y": 540,
+    "s": 84,
+    "r": 8
+   },
+   {
+    "e": "💗",
+    "x": 970,
+    "y": 538,
+    "s": 68,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 38,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 26,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 38,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "rosa",
-  "top": "¿Y si ya es ==tarde==\npara volver a la\nuniversidad?",
+  "top": "¿Y si ya es ==_tarde_==\npara volver a la\nuniversidad?",
   "fact": "Una orden talibana **dejó a las mujeres fuera de la universidad.**",
-  "mark": "Afganistán · 20 dic. 2022 / Suspensión nacional por orden del Ministerio de Educación Superior"
+  "mark": "Afganistán · 20 dic. 2022 / Suspensión nacional por orden del Ministerio de Educación Superior",
+  "fondo": "beautyech-dia3/fondos/cuaderno.jpg",
+  "fondoPos": "50% 30%",
+  "flip": false,
+  "decor": [
+   {
+    "e": "🤍",
+    "x": 62,
+    "y": 175,
+    "s": 68,
+    "r": -14
+   },
+   {
+    "e": "🌼",
+    "x": 1018,
+    "y": 170,
+    "s": 76,
+    "r": 12
+   },
+   {
+    "e": "💗",
+    "x": 44,
+    "y": 345,
+    "s": 84,
+    "r": -8
+   },
+   {
+    "e": "🌸",
+    "x": 112,
+    "y": 540,
+    "s": 68,
+    "r": 8
+   },
+   {
+    "e": "🎀",
+    "x": 970,
+    "y": 538,
+    "s": 76,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 26,
+    "c": "#E6007E"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 26,
+    "c": "#FFFFFF"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
-  "top": "¿Y si abro mi salón y\nel primer día no llega\n==nadie==?",
+  "top": "¿Y si abro mi salón y\nel primer día no llega\n==_nadie_==?",
   "fact": "Las dueñas de salones de belleza recibieron una orden: **cerrar antes de que terminara el 25 de julio.**",
-  "mark": "Afganistán · 2023 / Orden nacional de cierre emitida el 26 de junio"
+  "mark": "Afganistán · 2023 / Orden nacional de cierre emitida el 26 de junio",
+  "fondo": "beautyech-dia3/fondos/mercado.jpg",
+  "fondoPos": "60% 50%",
+  "flip": true,
+  "decor": [
+   {
+    "e": "💗",
+    "x": 62,
+    "y": 175,
+    "s": 76,
+    "r": -14
+   },
+   {
+    "e": "🌸",
+    "x": 1018,
+    "y": 170,
+    "s": 84,
+    "r": 12
+   },
+   {
+    "e": "🎀",
+    "x": 1036,
+    "y": 360,
+    "s": 68,
+    "r": 10
+   },
+   {
+    "e": "✨",
+    "x": 112,
+    "y": 540,
+    "s": 76,
+    "r": 8
+   },
+   {
+    "e": "🌷",
+    "x": 970,
+    "y": 538,
+    "s": 84,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 32,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 62
  },
  {
   "kind": "dato",
   "bg": "rosa",
-  "top": "Me grabé tres veces.\nTodavía me da ==pena==\nsubir el video.",
+  "top": "Me grabé tres veces.\nTodavía me da ==_pena_==\nsubir el video.",
   "fact": "A las presentadoras de televisión les ordenaron **cubrirse el rostro al aire.**",
-  "mark": "Afganistán · Mayo 2022 / Instrucción nacional dirigida a la televisión"
+  "mark": "Afganistán · Mayo 2022 / Instrucción nacional dirigida a la televisión",
+  "fondo": "beautyech-dia3/fondos/oculta.jpg",
+  "fondoPos": "50% 40%",
+  "flip": false,
+  "decor": [
+   {
+    "e": "🎀",
+    "x": 62,
+    "y": 175,
+    "s": 84,
+    "r": -14
+   },
+   {
+    "e": "✨",
+    "x": 1018,
+    "y": 170,
+    "s": 68,
+    "r": 12
+   },
+   {
+    "e": "🌷",
+    "x": 44,
+    "y": 345,
+    "s": 76,
+    "r": -8
+   },
+   {
+    "e": "💖",
+    "x": 112,
+    "y": 540,
+    "s": 84,
+    "r": 8
+   },
+   {
+    "e": "🦋",
+    "x": 970,
+    "y": 538,
+    "s": 68,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 32,
+    "c": "#E6007E"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 38,
+    "c": "#FFFFFF"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
-  "top": "Me gusta cantar.\nMe da pena que\nalguien me ==oiga==.",
+  "top": "Me gusta cantar.\nMe da pena que\nalguien me ==_oiga_==.",
   "fact": "La ley talibana **restringe que se oiga a una mujer cantar en público.**",
-  "mark": "Afganistán · Agosto 2024 / Ley de la Virtud y el Vicio, art. 13 · Alcance nacional"
+  "mark": "Afganistán · Agosto 2024 / Ley de la Virtud y el Vicio, art. 13 · Alcance nacional",
+  "fondo": "beautyech-dia3/fondos/multitud.jpg",
+  "fondoPos": "50% 60%",
+  "flip": false,
+  "decor": [
+   {
+    "e": "🌷",
+    "x": 62,
+    "y": 175,
+    "s": 68,
+    "r": -14
+   },
+   {
+    "e": "💖",
+    "x": 1018,
+    "y": 170,
+    "s": 76,
+    "r": 12
+   },
+   {
+    "e": "🦋",
+    "x": 1036,
+    "y": 360,
+    "s": 84,
+    "r": 10
+   },
+   {
+    "e": "🤍",
+    "x": 112,
+    "y": 540,
+    "s": 68,
+    "r": 8
+   },
+   {
+    "e": "🌼",
+    "x": 970,
+    "y": 538,
+    "s": 76,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 32,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 38,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 26,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "rosa",
-  "topSize": 68,
-  "top": "Quiero ser yo quien\ntome la ==palabra==.\n¿Y si me quedo\nen blanco?",
+  "top": "Quiero ser yo quien\ntome la ==_palabra_==.\n¿Y si me quedo\nen blanco?",
   "fact": "En Kabul, combatientes talibanes **golpearon a mujeres** que marchaban por _«pan, trabajo y libertad»_.",
-  "mark": "Kabul, Afganistán · 13 ago. 2022 / Represión documentada de una manifestación"
+  "mark": "Kabul, Afganistán · 13 ago. 2022 / Represión documentada de una manifestación",
+  "fondo": "beautyech-dia3/fondos/multitud.jpg",
+  "fondoPos": "50% 30%",
+  "flip": true,
+  "decor": [
+   {
+    "e": "🦋",
+    "x": 62,
+    "y": 175,
+    "s": 76,
+    "r": -14
+   },
+   {
+    "e": "🤍",
+    "x": 1018,
+    "y": 170,
+    "s": 84,
+    "r": 12
+   },
+   {
+    "e": "🌼",
+    "x": 44,
+    "y": 345,
+    "s": 68,
+    "r": -8
+   },
+   {
+    "e": "💗",
+    "x": 112,
+    "y": 540,
+    "s": 76,
+    "r": 8
+   },
+   {
+    "e": "🌸",
+    "x": 970,
+    "y": 538,
+    "s": 84,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 32,
+    "c": "#E6007E"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 38,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 26,
+    "c": "#E6007E"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 32,
+    "c": "#FFFFFF"
+   }
+  ],
+  "topSize": 62
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
-  "topSize": 68,
-  "top": "Cuando voy a urgencias,\nespero que me pregunten\nqué me ==duele==.",
+  "top": "Cuando voy a urgencias,\nespero que me pregunten\nqué me ==_duele_==.",
   "fact": "En Herat, a las pacientes **se les exigió llevar burka** para entrar al hospital.",
-  "mark": "Provincia de Herat · Noviembre 2025 / Restricción local de acceso a centros públicos de salud"
+  "mark": "Provincia de Herat · Noviembre 2025 / Restricción local de acceso a centros públicos de salud",
+  "fondo": "beautyech-dia3/fondos/banca.jpg",
+  "fondoPos": "50% 50%",
+  "flip": false,
+  "decor": [
+   {
+    "e": "🌼",
+    "x": 62,
+    "y": 175,
+    "s": 84,
+    "r": -14
+   },
+   {
+    "e": "💗",
+    "x": 1018,
+    "y": 170,
+    "s": 68,
+    "r": 12
+   },
+   {
+    "e": "🌸",
+    "x": 1036,
+    "y": 360,
+    "s": 76,
+    "r": 10
+   },
+   {
+    "e": "🎀",
+    "x": 112,
+    "y": 540,
+    "s": 84,
+    "r": 8
+   },
+   {
+    "e": "✨",
+    "x": 970,
+    "y": 538,
+    "s": 68,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 38,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 26,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 38,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 56
  },
  {
   "kind": "dato",
   "bg": "rosa",
-  "top": "Si me divorcio,\n¿qué va a decir\nmi ==familia==?",
+  "top": "Si me divorcio,\n¿qué va a decir\nmi ==_familia_==?",
   "fact": "Él puede divorciarse por decisión propia. A ella **se le exige acudir a un juez** para obtener la separación judicial.",
-  "mark": "Afganistán · 14 mayo 2026 / Decreto nacional n.º 18 sobre separación judicial"
+  "mark": "Afganistán · 14 mayo 2026 / Decreto nacional n.º 18 sobre separación judicial",
+  "fondo": "beautyech-dia3/fondos/oculta.jpg",
+  "fondoPos": "50% 60%",
+  "flip": true,
+  "decor": [
+   {
+    "e": "🌸",
+    "x": 62,
+    "y": 175,
+    "s": 68,
+    "r": -14
+   },
+   {
+    "e": "🎀",
+    "x": 1018,
+    "y": 170,
+    "s": 76,
+    "r": 12
+   },
+   {
+    "e": "✨",
+    "x": 44,
+    "y": 345,
+    "s": 84,
+    "r": -8
+   },
+   {
+    "e": "🌷",
+    "x": 112,
+    "y": 540,
+    "s": 68,
+    "r": 8
+   },
+   {
+    "e": "💖",
+    "x": 970,
+    "y": 538,
+    "s": 76,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 26,
+    "c": "#E6007E"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 26,
+    "c": "#FFFFFF"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
-  "top": "No me gusta que me\nllamen por mi\nsegundo ==nombre==.",
+  "top": "No me gusta que me\nllamen por mi\nsegundo ==_nombre_==.",
   "fact": "En algunos hospitales de Balj, pacientes recibieron recetas que decían _«Bibi»_ o _«esposa de»_ **en lugar de su nombre.**",
-  "mark": "Provincia de Balj, Afganistán · Nov.–dic. 2026 / Práctica local reportada en centros de salud"
+  "mark": "Provincia de Balj, Afganistán · Nov.–dic. 2026 / Práctica local reportada en centros de salud",
+  "fondo": "beautyech-dia3/fondos/banca.jpg",
+  "fondoPos": "50% 40%",
+  "flip": true,
+  "decor": [
+   {
+    "e": "✨",
+    "x": 62,
+    "y": 175,
+    "s": 76,
+    "r": -14
+   },
+   {
+    "e": "🌷",
+    "x": 1018,
+    "y": 170,
+    "s": 84,
+    "r": 12
+   },
+   {
+    "e": "💖",
+    "x": 1036,
+    "y": 360,
+    "s": 68,
+    "r": 10
+   },
+   {
+    "e": "🦋",
+    "x": 112,
+    "y": 540,
+    "s": 76,
+    "r": 8
+   },
+   {
+    "e": "🤍",
+    "x": 970,
+    "y": 538,
+    "s": 84,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 32,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 32,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 66
  },
  {
   "kind": "dato",
   "bg": "rosa",
   "noFlower": true,
-  "top": "Quiero sentirme\n==segura== cuando cierro\nla puerta de mi casa.",
+  "top": "Quiero sentirme\n==_segura_== cuando cierro\nla puerta de mi casa.",
   "fact": "El Decreto 12 **solo permite que un juez intervenga** si el esposo golpea gravemente a su mujer.",
-  "mark": "Afganistán · 2026 / Decreto nacional n.º 12 · Violencia en el matrimonio"
+  "mark": "Afganistán · 2026 / Decreto nacional n.º 12 · Violencia en el matrimonio",
+  "decor": [
+   {
+    "e": "💖",
+    "x": 62,
+    "y": 175,
+    "s": 84,
+    "r": -14
+   },
+   {
+    "e": "🦋",
+    "x": 1018,
+    "y": 170,
+    "s": 68,
+    "r": 12
+   },
+   {
+    "e": "🤍",
+    "x": 44,
+    "y": 345,
+    "s": 76,
+    "r": -8
+   },
+   {
+    "e": "🌼",
+    "x": 112,
+    "y": 540,
+    "s": 84,
+    "r": 8
+   },
+   {
+    "e": "💗",
+    "x": 970,
+    "y": 538,
+    "s": 68,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 38,
+    "c": "#E6007E"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 32,
+    "c": "#E6007E"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 38,
+    "c": "#FFFFFF"
+   }
+  ],
+  "topSize": 64
  },
  {
   "kind": "dato",
   "bg": "mantequilla",
   "noFlower": true,
-  "top": "¿Hoy puedo salir a\n==jugar== con mis\namiguitas?",
+  "top": "¿Hoy puedo salir a\n==_jugar_== con mis\namiguitas?",
   "fact": "Al llegar a la pubertad, **el silencio de una niña puede tomarse como un** _«sí»_ **al matrimonio.**",
-  "mark": "Afganistán · 14 mayo 2026 / Decreto nacional n.º 18 · Matrimonio infantil"
+  "mark": "Afganistán · 14 mayo 2026 / Decreto nacional n.º 18 · Matrimonio infantil",
+  "decor": [
+   {
+    "e": "🤍",
+    "x": 62,
+    "y": 175,
+    "s": 68,
+    "r": -14
+   },
+   {
+    "e": "🌼",
+    "x": 1018,
+    "y": 170,
+    "s": 76,
+    "r": 12
+   },
+   {
+    "e": "💗",
+    "x": 1036,
+    "y": 360,
+    "s": 84,
+    "r": 10
+   },
+   {
+    "e": "🌸",
+    "x": 112,
+    "y": 540,
+    "s": 68,
+    "r": 8
+   },
+   {
+    "e": "🎀",
+    "x": 970,
+    "y": 538,
+    "s": 76,
+    "r": -10
+   }
+  ],
+  "sparkles": [
+   {
+    "x": 205,
+    "y": 118,
+    "s": 26,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 870,
+    "y": 125,
+    "s": 32,
+    "c": "#E6007E"
+   },
+   {
+    "x": 160,
+    "y": 455,
+    "s": 38,
+    "c": "#FFFFFF"
+   },
+   {
+    "x": 900,
+    "y": 452,
+    "s": 26,
+    "c": "#E6007E"
+   }
+  ],
+  "topSize": 64
  },
  {
   "kind": "cierre",
@@ -97,7 +870,9 @@
    "Una comunidad para crecer con propósito."
   ],
   "credit": "Sharbat Gula · Steve McCurry / National Geographic · Pakistán, 1984",
-  "photo": "beautyech-dia3/retrato.jpg"
+  "photo": "beautyech-dia3/retrato.jpg",
+  "fondo": "beautyech-dia3/fondos/multitud.jpg",
+  "fondoPos": "50% 40%"
  },
  {
   "kind": "fuentes",
@@ -131,6 +906,7 @@
     "text": "Afghanistan International, 30 nov. y 1 dic. 2026. Testimonios de la red DROPS y personal sanitario de Balj."
    }
   ],
-  "credits": "Portada: archivo personal de Cami. Cierre: retrato de archivo histórico, Sharbat Gula, fotografía de Steve McCurry para National Geographic, Pakistán, 1984."
+  "credits": "Portada: archivo personal de Cami. Cierre: retrato de archivo histórico, Sharbat Gula, fotografía de Steve McCurry para National Geographic, Pakistán, 1984.",
+  "photo": "beautyech-dia3/portada.jpg"
  }
 ]
