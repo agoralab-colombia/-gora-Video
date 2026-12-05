@@ -9,6 +9,8 @@ import "@fontsource/tinos/700-italic.css";
 import "@fontsource/poppins/800.css";
 import "@fontsource/playfair-display/700-italic.css";
 import "@fontsource/manrope/500.css";
+import "@fontsource/manrope/700.css";
+import "@fontsource/dancing-script/600.css";
 import "@fontsource/manrope/600.css";
 
 /**
@@ -27,7 +29,7 @@ export type FichaProps = {
   title?: string;
   sub?: string;
   photo?: string;
-  lines?: { tag: string; text: string }[];
+  lines?: { tag: string; org: string; ref: string; note?: string }[];
   credits?: string;
   closing?: string[];
   signature?: string[];
@@ -110,6 +112,8 @@ const useFonts = () => {
       document.fonts.load("800 60px Poppins"),
       document.fonts.load("italic 700 60px 'Playfair Display'"),
       document.fonts.load("500 36px Manrope"),
+      document.fonts.load("700 36px Manrope"),
+      document.fonts.load("600 44px 'Dancing Script'"),
       document.fonts.load("600 36px Manrope"),
     ]).then(() => continueRender(h));
   }, [h]);
@@ -145,25 +149,25 @@ export const Ficha: React.FC<FichaProps> = (p) => {
       : "radial-gradient(circle at 88% 8%, #F6BFD1 0%, rgba(246,191,209,0) 45%), radial-gradient(circle at 8% 95%, #FDEFF3 0%, rgba(253,239,243,0) 55%), #F8DBE4";
     return (
       <AbsoluteFill style={{ background: C.carbon }}>
-        <div style={{ position: "absolute", left: 0, top: 590, width: 1080, height: 760, overflow: "hidden", background: C.carbon }}>
+        <div style={{ position: "absolute", left: 0, top: 675, width: 1080, height: 675, overflow: "hidden", background: C.carbon }}>
           {p.fondo ? (
             <Img src={staticFile(p.fondo)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: p.fondoPos ?? "50% 50%", transform: p.flip ? "scaleX(-1)" : undefined }} />
           ) : null}
           <div style={{ position: "absolute", inset: 0, background: p.fondo ? "rgba(16,16,19,0.85)" : "transparent" }} />
         </div>
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 590, background: topBg }}>
+        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 675, background: topBg }}>
           <Logos />
           {!p.noFlower && <Flower />}
           {(p.sparkles ?? []).map((q, i) => <Sparkle key={i} {...q} c={q.c ?? POP} />)}
           {(p.decor ?? []).map((d, i) => (
             <div key={i} style={{ position: "absolute", left: d.x - d.s / 2, top: d.y - d.s / 2, fontSize: d.s, lineHeight: 1, transform: `rotate(${d.r}deg)`, filter: "drop-shadow(0 4px 8px rgba(56,42,48,0.16))" }}>{d.e}</div>
           ))}
-          <div style={{ position: "absolute", left: M, top: 140, width: 1080 - M * 2, height: 420, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", color: C.ink, fontFamily: POPPINS, fontWeight: 800, fontSize: p.topSize ?? 60, lineHeight: 1.14, whiteSpace: "pre-line" }}>
+          <div style={{ position: "absolute", left: M, top: 0, width: 1080 - M * 2, height: 675, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", color: C.ink, fontFamily: POPPINS, fontWeight: 800, fontSize: p.topSize ?? 60, lineHeight: 1.14, whiteSpace: "pre-line" }}>
             <div>{parse(p.top!, mant ? C.rosa : C.mantequilla, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div>
           </div>
         </div>
-        <div style={{ position: "absolute", left: M, top: 590 + 58, width: 1080 - M * 2, color: "#fff", fontFamily: TIMES, textAlign: "center" }}>
-          <div style={{ fontSize: p.factSize ?? ((p.fact ?? "").length < 80 ? 62 : (p.fact ?? "").length < 112 ? 60 : 57), lineHeight: 1.12, whiteSpace: "pre-line", textWrap: "balance" as never }}>{parse(p.fact!, "transparent")}</div>
+        <div style={{ position: "absolute", left: M, top: 675, width: 1080 - M * 2, height: 675, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: TIMES, textAlign: "center" }}>
+          <div style={{ fontSize: p.factSize ?? ((p.fact ?? "").length < 80 ? 64 : (p.fact ?? "").length < 112 ? 61 : 58), lineHeight: 1.12, whiteSpace: "pre-line", textWrap: "balance" as never }}>{parse(p.fact!, "transparent")}</div>
           <div style={{ marginTop: 34, fontSize: 34, lineHeight: 1.2, color: C.soft }}>
             <div>{place}</div>
             <div>{scope}</div>
@@ -174,49 +178,49 @@ export const Ficha: React.FC<FichaProps> = (p) => {
   }
 
   if (p.kind === "cierre") {
-    const BAND = p.photo ? 860 : 800;
+    const HL = { fontFamily: PLAYFAIR, fontWeight: 700, color: "#FF9CC2" } as React.CSSProperties;
     return (
       <AbsoluteFill style={{ background: C.carbon }}>
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: BAND, overflow: "hidden", background: "linear-gradient(160deg,#3a2a2e,#1c1517)" }}>
-          {p.photo ? (
-            <Img src={staticFile(p.photo)} style={{ position: "absolute", left: 0, top: -70, width: 1080, height: 1350, objectFit: "cover" }} />
-          ) : (
-            <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", border: "2px dashed rgba(250,246,241,0.45)", margin: 28, color: "rgba(250,246,241,0.7)", fontFamily: MANROPE, fontWeight: 500, fontSize: 30, textAlign: "center", lineHeight: 1.4, whiteSpace: "pre-line" }}>
-              ESPACIO RESERVADO{"\n"}Retrato de Sharbat Gula · reproducción autorizada
+        <Img src={staticFile(p.photo!)} style={{ position: "absolute", left: 0, top: -90, width: 1080, height: 1350, objectFit: "cover" }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 14%, rgba(16,16,19,0) 52%, rgba(16,16,19,0.70) 64%, rgba(16,16,19,0.94) 76%, #101013 100%)" }} />
+        <Logos light />
+        <div style={{ position: "absolute", left: M, top: 872, width: 1080 - M * 2, color: C.porcelana, textAlign: "center" }}>
+          <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![0], "transparent", HL)}</div>
+          <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", marginTop: 22, textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![1], "transparent", HL)}</div>
+          <div style={{ marginTop: 30, display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 34 }}>
+            <Img src={staticFile("_marca/beautyech/beautyech-cami.png")} style={{ width: 250, filter: "brightness(0) invert(1)" }} />
+            <div style={{ width: 2, height: 52, background: "rgba(250,246,241,0.5)", marginBottom: 8 }} />
+            <div style={{ display: "flex", alignItems: "flex-end", gap: 6 }}>
+              <Img src={staticFile("_marca/beautyech/glow-palabra.png")} style={{ width: 150, filter: "brightness(0) invert(1)" }} />
+              <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, fontSize: 62, lineHeight: 0.8, color: "#FF4FA3", marginBottom: -2 }}>Up</span>
             </div>
-          )}
-        </div>
-        {p.fondo ? (
-          <div style={{ position: "absolute", left: 0, top: BAND, width: 1080, height: 1350 - BAND, overflow: "hidden" }}>
-            <Img src={staticFile(p.fondo)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: p.fondoPos ?? "50% 50%" }} />
-            <div style={{ position: "absolute", inset: 0, background: "rgba(16,16,19,0.85)" }} />
           </div>
-        ) : null}
-        <div style={{ position: "absolute", left: M, top: BAND + 40, width: 1080 - M * 2, color: C.porcelana }}>
-          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 46, lineHeight: 1.12, whiteSpace: "pre-line" }}>{p.closing![0]}</div>
-          <div style={{ fontFamily: NUNITO, fontWeight: 800, fontStyle: "italic", fontSize: 46, lineHeight: 1.12, whiteSpace: "pre-line", marginTop: 20 }}>{p.closing![1]}</div>
-          <div style={{ marginTop: 28, fontFamily: MANROPE, fontWeight: 600, fontSize: 34, lineHeight: 1.25 }}>{p.signature![0]}</div>
-          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: "rgba(250,246,241,0.85)" }}>{p.signature![1]}</div>
-          <div style={{ marginTop: 22, fontFamily: MANROPE, fontWeight: 500, fontSize: 25, lineHeight: 1.3, color: "rgba(250,246,241,0.8)", whiteSpace: "nowrap" }}>{p.credit}</div>
+          <div style={{ marginTop: 14, fontFamily: "'Dancing Script', cursive", fontWeight: 600, fontSize: 50, lineHeight: 1.1, color: "#FFD3E4" }}>{p.signature![1]}</div>
+          <div style={{ marginTop: 20, fontFamily: MANROPE, fontWeight: 500, fontSize: 24, lineHeight: 1.3, color: "rgba(250,246,241,0.78)", whiteSpace: "nowrap" }}>{p.credit}</div>
         </div>
       </AbsoluteFill>
     );
   }
 
   return (
-    <AbsoluteFill style={{ background: C.porcelana, color: C.ink, fontFamily: MANROPE, fontWeight: 500 }}>
-      {p.photo ? <Img src={staticFile(p.photo)} style={{ position: "absolute", left: 0, top: -40, width: 1080, height: 1440, objectFit: "cover" }} /> : null}
-      <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(250,246,241,0.90) 0%, rgba(250,246,241,0.86) 60%, rgba(250,246,241,0.80) 100%)" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 92% 6%, #F9D3E0 0%, rgba(249,211,224,0) 42%), radial-gradient(circle at 6% 96%, #FFF0B5 0%, rgba(255,240,181,0) 40%), #FAF6F1", color: C.ink, fontFamily: MANROPE, fontWeight: 500 }}>
       <Logos />
-      <div style={{ position: "absolute", left: M, top: 168, width: 1080 - M * 2 }}>
-        <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 52, lineHeight: 1.1, marginBottom: 34 }}>Fuentes del <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: POP }}>carrusel</span></div>
+      <Flower />
+      <div style={{ position: "absolute", left: 960, top: 150, fontSize: 64, transform: "rotate(10deg)" }}>🌸</div>
+      <Sparkle x={640} y={170} s={30} />
+      <div style={{ position: "absolute", left: M, top: 172, width: 1080 - M * 2 }}>
+        <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 54, lineHeight: 1.1, marginBottom: 30 }}>Fuentes del <span style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: POP }}>carrusel</span></div>
         {p.lines!.map((l, i) => (
-          <div key={i} style={{ fontSize: 34, lineHeight: 1.3, marginBottom: 18 }}>
-            <span style={{ fontWeight: 600 }}>{l.tag}</span> · {l.text}
+          <div key={i} style={{ display: "flex", gap: 22, alignItems: "flex-start", padding: "15px 0", borderTop: "1.5px solid rgba(56,42,48,0.14)" }}>
+            <div style={{ flex: "0 0 150px", fontFamily: POPPINS, fontWeight: 800, fontSize: 30, lineHeight: 1.2, color: POP, paddingTop: 3 }}>{l.tag}</div>
+            <div style={{ flex: 1, fontSize: 31, lineHeight: 1.32 }}>
+              <strong style={{ fontWeight: 700 }}>{l.org}</strong>, {l.ref}
+              {l.note ? <> <em style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: "#7A4A5A", fontSize: 32 }}>{l.note}</em></> : null}
+            </div>
           </div>
         ))}
-        <div style={{ fontSize: 34, lineHeight: 1.3, marginTop: 30 }}>
-          <span style={{ fontWeight: 600 }}>Fotografías</span> · {p.credits}
+        <div style={{ borderTop: "1.5px solid rgba(56,42,48,0.14)", padding: "18px 0 0", fontSize: 31, lineHeight: 1.32 }}>
+          <strong style={{ fontFamily: POPPINS, fontWeight: 800, color: POP }}>Fotografías</strong> · <strong style={{ fontWeight: 700 }}>Portada:</strong> archivo personal de Cami. <strong style={{ fontWeight: 700 }}>Cierre:</strong> <em style={{ fontFamily: PLAYFAIR, fontStyle: "italic", fontWeight: 700, color: "#7A4A5A", fontSize: 32 }}>retrato de archivo histórico</em>, Sharbat Gula, fotografía de Steve McCurry para National Geographic, Pakistán, 1984.
         </div>
       </div>
     </AbsoluteFill>
