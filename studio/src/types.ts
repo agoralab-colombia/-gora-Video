@@ -12,6 +12,8 @@ type Timed = { from: number; duration: number };
 
 export type Layer = Timed &
   (
+    | { type: "contraste"; arriba: string; fondo: string; texto: string; meta?: string[]; split?: number; revela?: number }
+    | { type: "fotograma"; src: string; zoom?: number; destellos?: boolean }
     | ({ type: "title"; text: string; size?: number; color?: string; align?: "left" | "center" | "right"; stagger?: number; box?: boolean } & Pos)
     | ({ type: "bubble"; text: string; emoji?: string; tail?: "left" | "right" | "bottom" | "none"; variant?: "light" | "dark" | "accent" | "pop" | "primary" | "cream"; size?: number; title?: string } & Pos)
     | ({ type: "image"; src: string; caption?: string; credit?: string; frame?: "card" | "polaroid" | "circle" | "none"; zoom?: number } & Pos)

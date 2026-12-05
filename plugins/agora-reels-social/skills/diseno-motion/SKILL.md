@@ -80,3 +80,9 @@ Cuando no hay metraje real, usa ilustraciones vectoriales en movimiento dentro d
 `{"type":"anim","scene":"urna","label":"Votar","x":50,"y":32,"w":60,"rotate":-2}` — `frame`: `card` | `phone` | `none`.
 Composición: clip arriba (y≈30), texto debajo (y≈65), burbuja solapando el borde inferior de la tarjeta (y≈50).
 Para un tema nuevo, añade una escena como componente SVG (viewBox 1000×1000, colores de `theme.colors`, animación en función de `f`) y regístrala en `scenes`.
+
+## Estilo "contraste" (carrusel → reel, tierno con conciencia)
+Capas `contraste` y `fotograma` (`studio/src/components/Contraste.tsx`). Ejemplo: `videos/glow-up-afganistan`.
+- Preparación (ImageMagick): de cada imagen 1080×1350 del carrusel se sacan `NN-arriba.jpg` (mitad superior extendida por el borde a 1080×860) y `NN-fondo.jpg` (mitad inferior a 1080×1060, blur 0x38 y oscurecida, para borrar el texto original). Portada, cierre y fuentes → `NN-vertical.jpg` 1080×1920. Originales en `fotogramas/`.
+- `contraste`: `arriba`, `fondo`, `texto` (`**negrita**`, `_itálica_`), `meta` (lugar · fecha / tipo de norma), `revela` (s, por defecto 1.1). El dato se reescribe en Source Serif 4 blanco, palabra por palabra; costura con línea rosada y destello.
+- Duración por pantalla ≈ 4.3 s + 0.05 s por palabra. Copiar los datos tal como vienen en el carrusel y conservar la diapositiva de fuentes y los créditos de fotos.
