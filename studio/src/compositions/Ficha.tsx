@@ -126,10 +126,15 @@ export const Ficha: React.FC<FichaProps> = (p) => {
       <AbsoluteFill style={{ background: C.porcelana }}>
         <Img src={staticFile(p.photo!)} style={{ position: "absolute", left: 0, top: -70, width: 1080, height: 1440, objectFit: "cover" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 16%, rgba(250,246,241,0) 50%, rgba(250,246,241,0.80) 66%, rgba(250,246,241,0.97) 80%, #FAF6F1 100%)" }} />
-        <Beautyech light style={{ position: "absolute", left: 405, top: 40 }} />
+        <Beautyech light width={340} style={{ position: "absolute", left: 370, top: 34 }} />
         <div style={{ position: "absolute", left: M, top: 868, width: 1080 - M * 2, color: C.ink, textAlign: "center" }}>
           <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 60, lineHeight: 1.12, whiteSpace: "pre-line" }}>{parse(p.title!, C.rosa, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div>
-          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 33, lineHeight: 1.38, marginTop: 24 }}>{p.sub}</div>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 16, marginTop: 30 }}>
+            <div style={{ width: 90, height: 2, background: "linear-gradient(90deg, rgba(230,0,126,0), #E6007E)" }} />
+            <svg width={24} height={24} viewBox="0 0 24 24"><path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0 Z" fill="#E6007E" /></svg>
+            <div style={{ width: 90, height: 2, background: "linear-gradient(270deg, rgba(230,0,126,0), #E6007E)" }} />
+          </div>
+          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 35, lineHeight: 1.42, marginTop: 22, whiteSpace: "pre-line", letterSpacing: "0.01em", color: "#4A3640" }}>{parse(p.sub!, "transparent", { fontFamily: PLAYFAIR, fontWeight: 700, fontSize: 40, color: POP })}</div>
         </div>
         {(p.decor ?? []).map((d, i) => (
           <div key={i} style={{ position: "absolute", left: d.x - d.s / 2, top: d.y - d.s / 2, fontSize: d.s, lineHeight: 1, transform: `rotate(${d.r}deg)`, filter: "drop-shadow(0 4px 8px rgba(56,42,48,0.18))" }}>{d.e}</div>
@@ -160,7 +165,7 @@ export const Ficha: React.FC<FichaProps> = (p) => {
             <div key={i} style={{ position: "absolute", left: d.x - d.s / 2, top: d.y - d.s / 2, fontSize: d.s, lineHeight: 1, transform: `rotate(${d.r}deg)`, filter: "drop-shadow(0 4px 8px rgba(56,42,48,0.16))" }}>{d.e}</div>
           ))}
           <div style={{ position: "absolute", left: M, top: 0, width: 1080 - M * 2, height: 675, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", color: C.ink, fontFamily: POPPINS, fontWeight: 800, fontSize: p.topSize ?? 60, lineHeight: 1.14, whiteSpace: "pre-line" }}>
-            <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}><div>{parse(p.top!, mant ? C.rosa : C.mantequilla, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div><Beautyech width={250} style={{ marginTop: 28 }} /></div>
+            <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}><Beautyech width={250} style={{ marginBottom: 30 }} /><div>{parse(p.top!, mant ? C.rosa : C.mantequilla, { fontFamily: PLAYFAIR, fontWeight: 700, color: POP })}</div></div>
           </div>
         </div>
         <div style={{ position: "absolute", left: M, top: 675, width: 1080 - M * 2, height: 675, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: "#fff", fontFamily: TIMES, textAlign: "center" }}>
@@ -180,13 +185,15 @@ export const Ficha: React.FC<FichaProps> = (p) => {
       <AbsoluteFill style={{ background: C.carbon }}>
         <Img src={staticFile(p.photo!)} style={{ position: "absolute", left: 0, top: -90, width: 1080, height: 1350, objectFit: "cover" }} />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 14%, rgba(16,16,19,0) 52%, rgba(16,16,19,0.70) 64%, rgba(16,16,19,0.94) 76%, #101013 100%)" }} />
-        <Beautyech light style={{ position: "absolute", left: 405, top: 40 }} />
-        <div style={{ position: "absolute", left: M, top: 872, width: 1080 - M * 2, color: C.porcelana, textAlign: "center" }}>
-          <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![0], "transparent", HL)}</div>
-          <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", marginTop: 22, textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![1], "transparent", HL)}</div>
-          <div style={{ marginTop: 30, display: "flex", justifyContent: "center" }}><GlowUp light scale={1.1} /></div>
-          <div style={{ marginTop: 14, fontFamily: "'Dancing Script', cursive", fontWeight: 600, fontSize: 50, lineHeight: 1.1, color: "#FFD3E4" }}>{p.signature![1]}</div>
-          <div style={{ marginTop: 20, fontFamily: MANROPE, fontWeight: 500, fontSize: 24, lineHeight: 1.3, color: "rgba(250,246,241,0.78)", whiteSpace: "nowrap" }}>{p.credit}</div>
+        <Beautyech light width={340} style={{ position: "absolute", left: 370, top: 34 }} />
+        <div style={{ position: "absolute", left: M, top: 868, width: 1080 - M * 2, height: 440, color: C.porcelana, textAlign: "center", display: "flex", flexDirection: "column", justifyContent: "space-between", alignItems: "center" }}>
+          <div>
+            <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![0], "transparent", HL)}</div>
+            <div style={{ fontFamily: POPPINS, fontWeight: 800, fontSize: 38, lineHeight: 1.18, whiteSpace: "pre-line", marginTop: 22, textShadow: "0 2px 12px rgba(0,0,0,0.5)" }}>{parse(p.closing![1], "transparent", HL)}</div>
+          </div>
+          <div style={{ display: "flex", justifyContent: "center" }}><GlowUp light scale={1.1} /></div>
+          <div style={{ fontFamily: "'Dancing Script', cursive", fontWeight: 600, fontSize: 50, lineHeight: 1.1, color: "#FFD3E4" }}>{p.signature![1]}</div>
+          <div style={{ fontFamily: MANROPE, fontWeight: 500, fontSize: 17, lineHeight: 1.3, letterSpacing: "0.02em", color: "rgba(250,246,241,0.46)", whiteSpace: "nowrap" }}>{p.credit}</div>
         </div>
       </AbsoluteFill>
     );

@@ -3,7 +3,7 @@
   "kind": "portada",
   "photo": "beautyech-dia3/portada.jpg",
   "title": "¿En qué momento\ncuidarse se vuelve\nun _privilegio_?",
-  "sub": "Cuando hablamos de autocuidado, damos por hecha la libertad de elegir.",
+  "sub": "Cuando hablamos de autocuidado,\ndamos por hecha la _libertad de elegir_.",
   "decor": [
    {
     "e": "🌸",
@@ -42,9 +42,9 @@
     "c": "#E6007E"
    },
    {
-    "x": 230,
-    "y": 1215,
-    "s": 26,
+    "x": 990,
+    "y": 1000,
+    "s": 24,
     "c": "#E6007E"
    }
   ]
