@@ -109,7 +109,7 @@ export const PodCard: React.FC<{ label?: string; text: string; emoji?: string; v
           {words.map((t, i) => {
             const a = spring({ frame: frame - 10 - i * 2, fps, config: { damping: 15, stiffness: 190 } });
             return (
-              <span key={i} style={{ display: "inline-block", opacity: Math.min(1, a * 1.5), transform: `translateY(${(1 - Math.min(a, 1)) * 18}px)`, marginRight: "0.28em", ...(t.em ? { background: v.emBg, color: v.em, borderRadius: 12, padding: "0 12px", marginLeft: 2 } : {}) }}>
+              <span key={i} style={{ display: "inline-block", opacity: Math.min(1, a * 1.5), transform: `translateY(${(1 - Math.min(a, 1)) * 18}px)`, marginRight: "0.28em", ...(t.em ? { color: variant === "red" ? "#fff" : variant === "dark" ? "#FF4A57" : red, textDecoration: "underline", textDecorationThickness: 5, textUnderlineOffset: 7, fontWeight: 800 } : {}) }}>
                 {t.w}
               </span>
             );

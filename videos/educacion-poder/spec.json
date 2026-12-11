@@ -3,30 +3,16 @@
  "theme": "podcast",
  "format": "vertical",
  "fps": 30,
- "duration": 59.46,
+ "duration": 59.73,
  "background": {
   "type": "podcast"
  },
  "captions": {
   "src": "educacion-poder/captions.json",
   "style": "podcast",
-  "y": 54.7,
-  "fontSize": 50,
-  "maxChars": 34,
-  "highlight": [
-   "poder",
-   "ciudadanía",
-   "crítico",
-   "político",
-   "ausente",
-   "subjetividad",
-   "libertad",
-   "emancipar",
-   "excluidas",
-   "revolucionario",
-   "público",
-   "incidir"
-  ]
+  "y": 56.2,
+  "fontSize": 56,
+  "maxChars": 32
  },
  "progressBar": "primary",
  "layers": [
@@ -34,7 +20,7 @@
    "type": "podvideo",
    "src": "educacion-poder/aroll.mp4",
    "from": 0,
-   "duration": 56.76,
+   "duration": 57.03,
    "x": 50,
    "y": 30.7,
    "w": 92,
@@ -45,7 +31,7 @@
    "type": "logo",
    "src": "marcas/el-laboratorio-politico/blanco.png",
    "from": 0.2,
-   "duration": 56.559999999999995,
+   "duration": 56.83,
    "x": 5,
    "y": 6.2,
    "w": 26,
@@ -63,7 +49,7 @@
   },
   {
    "type": "nametag",
-   "from": 7.0,
+   "from": 7.1,
    "duration": 3.4,
    "name": "Álvaro Pío Jaramillo",
    "role": "Abogado · decano de Derecho",
@@ -72,7 +58,7 @@
   },
   {
    "type": "nametag",
-   "from": 18.2,
+   "from": 18.4,
    "duration": 3.4,
    "name": "María Camila Chala Mena",
    "role": "Conduce El Laboratorio Político",
@@ -81,7 +67,7 @@
   },
   {
    "type": "nametag",
-   "from": 38.1,
+   "from": 38.3,
    "duration": 3.4,
    "name": "Álvaro Pío Jaramillo",
    "role": "Abogado · decano de Derecho",
@@ -101,8 +87,8 @@
   },
   {
    "type": "podcard",
-   "from": 7.1,
-   "duration": 10.8,
+   "from": 7.2,
+   "duration": 10.7,
    "variant": "light",
    "label": "Ciudadanía",
    "text": "Educar desarrolla *pensamiento crítico* para incidir en lo *político*",
@@ -112,8 +98,8 @@
   },
   {
    "type": "podcard",
-   "from": 18.3,
-   "duration": 11.8,
+   "from": 18.5,
+   "duration": 11.7,
    "variant": "dark",
    "label": "El poder",
    "text": "El *poder* nunca está ausente: siempre lo ostenta alguien",
@@ -123,8 +109,8 @@
   },
   {
    "type": "podcard",
-   "from": 30.5,
-   "duration": 7.3,
+   "from": 30.7,
+   "duration": 7.2,
    "variant": "red",
    "label": "Educación y libertad",
    "text": "Educar es un *acto político*: educar para la *libertad*",
@@ -134,8 +120,8 @@
   },
   {
    "type": "podcard",
-   "from": 38.2,
-   "duration": 10.9,
+   "from": 38.4,
+   "duration": 11.0,
    "variant": "light",
    "label": "Acceso",
    "text": "Estar en el sector educativo *ya es revolucionario*",
@@ -145,7 +131,7 @@
   },
   {
    "type": "podcard",
-   "from": 49.6,
+   "from": 49.9,
    "duration": 6.9,
    "variant": "dark",
    "label": "Lo político",
@@ -157,7 +143,7 @@
   {
    "type": "logo",
    "src": "marcas/el-laboratorio-politico/blanco.png",
-   "from": 56.76,
+   "from": 57.03,
    "duration": 2.7,
    "x": 6.5,
    "y": 22,
@@ -166,7 +152,7 @@
   },
   {
    "type": "headline",
-   "from": 56.86,
+   "from": 57.13,
    "duration": 2.6,
    "kicker": "Escucha la conversación completa",
    "text": "Educación y poder",
@@ -175,7 +161,7 @@
   },
   {
    "type": "logos",
-   "from": 57.059999999999995,
+   "from": 57.33,
    "duration": 2.4,
    "label": "Producen",
    "items": [
