@@ -57,7 +57,7 @@
    "duration": 3.8,
    "tag": "El Laboratorio Político",
    "title": "Dos voces, una pregunta",
-   "sub": "María Camila y Álvaro, médico invitado",
+   "sub": "María Camila y Álvaro, abogado y decano de Derecho",
    "y": 68
   },
   {
@@ -87,7 +87,7 @@
    "type": "bubble",
    "from": 6.2,
    "duration": 8.3,
-   "title": "Álvaro · médico invitado",
+   "title": "Álvaro · abogado y decano de Derecho",
    "text": "Educar es cultivar nuestras dimensiones internas y el pensamiento crítico, no solo preparar para el trabajo",
    "tail": "bottom",
    "variant": "light",
@@ -231,7 +231,7 @@
    "type": "bubble",
    "from": 36.2,
    "duration": 10.3,
-   "title": "Álvaro · médico invitado",
+   "title": "Álvaro · abogado y decano de Derecho",
    "text": "Frente a la mercantilización y la prisa por resultados rápidos, el aprendizaje es como una planta: necesita tiempo y raíces",
    "tail": "bottom",
    "variant": "pop",

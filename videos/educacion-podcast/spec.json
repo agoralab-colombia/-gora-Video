@@ -1,0 +1,243 @@
+{
+ "title": "Educación y poder — El Laboratorio Político",
+ "theme": "podcast",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 60.940000000000005,
+ "background": {
+  "type": "podcast"
+ },
+ "captions": {
+  "src": "educacion-podcast/captions.json",
+  "style": "clean",
+  "y": 63,
+  "color": "primary"
+ },
+ "progressBar": "primary",
+ "layers": [
+  {
+   "type": "podvideo",
+   "src": "educacion-podcast/aroll.mp4",
+   "from": 0,
+   "duration": 58.34,
+   "x": 50,
+   "y": 33.3,
+   "w": 100,
+   "aspect": 1.3333333333333333,
+   "volume": 1
+  },
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 0.2,
+   "duration": 58.14,
+   "x": 6,
+   "y": 7.2,
+   "w": 26,
+   "align": "left",
+   "opacity": 0.95
+  },
+  {
+   "type": "nametag",
+   "from": 0.4,
+   "duration": 3.4,
+   "name": "Álvaro Pío Jaramillo",
+   "role": "Abogado · decano de Derecho",
+   "x": 5,
+   "y": 47.2
+  },
+  {
+   "type": "nametag",
+   "from": 17.9,
+   "duration": 3.4,
+   "name": "María Camila Chala Mena",
+   "role": "Conduce El Laboratorio Político",
+   "x": 5,
+   "y": 47.2
+  },
+  {
+   "type": "nametag",
+   "from": 37.5,
+   "duration": 3.4,
+   "name": "Álvaro Pío Jaramillo",
+   "role": "Abogado · decano de Derecho",
+   "x": 5,
+   "y": 47.2
+  },
+  {
+   "type": "bubble",
+   "from": 0.6,
+   "duration": 7.6,
+   "title": "Idea clave",
+   "text": "Pensamiento crítico y discernimiento para transformar la sociedad",
+   "tail": "none",
+   "variant": "primary",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "anim",
+   "from": 1.1,
+   "duration": 6.8,
+   "scene": "comunidad",
+   "x": 85,
+   "y": 49,
+   "w": 27
+  },
+  {
+   "type": "bubble",
+   "from": 9.0,
+   "duration": 8.3,
+   "title": "Ciudadanía",
+   "text": "Participar es más que votar: la Constitución nos da mecanismos",
+   "tail": "none",
+   "variant": "light",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "anim",
+   "from": 9.5,
+   "duration": 7.500000000000001,
+   "scene": "urna",
+   "x": 85,
+   "y": 49,
+   "w": 27
+  },
+  {
+   "type": "bubble",
+   "from": 18.2,
+   "duration": 10.6,
+   "title": "Cuidado",
+   "text": "Escuelas y universidades como centros de cuidado",
+   "tail": "none",
+   "variant": "primary",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "anim",
+   "from": 18.7,
+   "duration": 9.799999999999999,
+   "scene": "derechos",
+   "x": 85,
+   "y": 49,
+   "w": 27
+  },
+  {
+   "type": "bubble",
+   "from": 29.6,
+   "duration": 7.4,
+   "title": "Lo humano",
+   "text": "Las personas son un fin, no solo productividad ni mercado",
+   "tail": "none",
+   "variant": "light",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "anim",
+   "from": 30.1,
+   "duration": 6.6000000000000005,
+   "scene": "balanza",
+   "x": 85,
+   "y": 49,
+   "w": 27
+  },
+  {
+   "type": "bubble",
+   "from": 37.5,
+   "duration": 12.8,
+   "title": "Paciencia",
+   "text": "Aprender necesita tiempo, como una planta con raíces",
+   "tail": "none",
+   "variant": "primary",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "emoji",
+   "from": 38.0,
+   "duration": 12.0,
+   "emoji": "🌱",
+   "size": 190,
+   "x": 85,
+   "y": 49
+  },
+  {
+   "type": "bubble",
+   "from": 51.0,
+   "duration": 7.0,
+   "title": "El rol docente",
+   "text": "El maestro despierta la curiosidad y enseña a discernir",
+   "tail": "none",
+   "variant": "light",
+   "x": 50,
+   "y": 76.5,
+   "w": 86,
+   "size": 38,
+   "rotate": -1
+  },
+  {
+   "type": "anim",
+   "from": 51.5,
+   "duration": 6.2,
+   "scene": "voces",
+   "x": 85,
+   "y": 49,
+   "w": 27
+  },
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 58.34,
+   "duration": 2.6,
+   "x": 6.5,
+   "y": 22,
+   "w": 72,
+   "align": "left"
+  },
+  {
+   "type": "headline",
+   "from": 58.440000000000005,
+   "duration": 2.5,
+   "kicker": "Escucha la conversación completa",
+   "text": "Educación y poder",
+   "size": 60,
+   "y": 40
+  },
+  {
+   "type": "logos",
+   "from": 58.64,
+   "duration": 2.3,
+   "label": "Producen",
+   "items": [
+    {
+     "src": "marcas/frecuencia-u/color.png",
+     "h": 190
+    },
+    {
+     "src": "marcas/agora-lab/azul.png",
+     "h": 70
+    }
+   ],
+   "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
+   "y": 60
+  }
+ ]
+}
