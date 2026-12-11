@@ -12,6 +12,8 @@ type Timed = { from: number; duration: number };
 
 export type Layer = Timed &
   (
+    | ({ type: "podvideo"; src: string; trimStart?: number; volume?: number; aspect?: number } & Pos)
+    | { type: "nametag"; name: string; role?: string; x?: number; y?: number }
     | { type: "contraste"; arriba: string; fondo: string; texto: string; meta?: string[]; split?: number; revela?: number }
     | { type: "fotograma"; src: string; zoom?: number; destellos?: boolean }
     | ({ type: "title"; text: string; size?: number; color?: string; align?: "left" | "center" | "right"; stagger?: number; box?: boolean } & Pos)
@@ -61,7 +63,7 @@ export type ShortSpec = {
   format?: "vertical" | "square" | "portrait" | "horizontal"; // 9:16, 1:1, 4:5, 16:9
   fps?: number;
   duration: number; // segundos totales
-  background?: { type: "gradient" | "solid" | "video" | "image" | "studio" | "paper"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
+  background?: { type: "gradient" | "solid" | "video" | "image" | "studio" | "paper" | "podcast"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
   music?: { src: string; volume?: number; fadeOut?: number };
   sfx?: { src: string; at: number; volume?: number }[];
   captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal" | "clean"; y?: number; color?: string };

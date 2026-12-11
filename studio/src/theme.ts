@@ -169,7 +169,48 @@ const corporativo: Theme = {
   safe: { top: 220, bottom: 420, left: 70, right: 160 },
 };
 
-export const themes: Record<string, Theme> = { agora, vitrina, noticias, corporativo };
+/**
+ * "podcast": podcast educativo institucional con cercanía. Paleta oficial de Ágora Lab / El Laboratorio
+ * Político / Frecuencia U: negro, blanco, rojo y gris. Montserrat + Inter, esquinas suaves.
+ */
+const podcast: Theme = {
+  name: "podcast",
+  colors: {
+    bg: "#0B0B0C",
+    bgAlt: "#1A1A1C",
+    ink: "#FFFFFF",
+    inkSoft: "rgba(255,255,255,0.74)",
+    dark: "#0B0B0C",
+    primary: "#E5202E", // rojo oficial
+    accent: "#E5202E",
+    pop: "#E5202E",
+    cool: "#9AA0A6", // gris
+    cream: "#EDEDED",
+    bubble: "#FFFFFF",
+    bubbleInk: "#0B0B0C",
+  },
+  fonts: {
+    display: "'Montserrat', sans-serif",
+    heading: "'Montserrat', sans-serif",
+    light: "'Inter', sans-serif",
+    body: "'Inter', sans-serif",
+    serif: "'Playfair Display', serif",
+    hand: "'Permanent Marker', cursive",
+    tech: "'Montserrat', sans-serif",
+    mono: "'JetBrains Mono', monospace",
+    rounded: "'Montserrat', sans-serif",
+    label: "'Montserrat', sans-serif",
+  },
+  weights: { display: 900, heading: 800, light: 400, body: 600, rounded: 800 },
+  tracking: { display: "-0.025em", heading: "-0.01em" },
+  displayUppercase: false,
+  radius: { sm: 10, md: 22, lg: 36, pill: 999, box: 8 },
+  shadow: "0 16px 40px rgba(0,0,0,0.5)",
+  textShadow: "0 4px 16px rgba(0,0,0,0.55)",
+  safe: { top: 220, bottom: 420, left: 70, right: 160 },
+};
+
+export const themes: Record<string, Theme> = { agora, vitrina, noticias, corporativo, podcast };
 
 export const theme: Theme = structuredClone(agora);
 

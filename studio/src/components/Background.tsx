@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { noise2D } from "@remotion/noise";
 import { theme } from "../theme";
+import { PodcastBackground } from "./Podcast";
 import type { ShortSpec } from "../types";
 
 export const Background: React.FC<{ bg?: ShortSpec["background"] }> = ({ bg }) => {
@@ -43,6 +44,7 @@ export const Background: React.FC<{ bg?: ShortSpec["background"] }> = ({ bg }) =
       </AbsoluteFill>
     );
   }
+  if (bg?.type === "podcast") return <PodcastBackground />;
   if (bg?.type === "paper") {
     // Aula / corporativo: fondo claro, retícula muy suave y dos formas de color en las esquinas
     const drift = Math.sin(frame / 90) * 20;

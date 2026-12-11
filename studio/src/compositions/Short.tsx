@@ -11,6 +11,7 @@ import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
 import { Contraste, Fotograma } from "../components/Contraste";
+import { NameTag, PodVideo } from "../components/Podcast";
 import { Footer, Logo, Logos } from "../components/Logos";
 import { Ideas } from "../components/Institucional";
 import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
@@ -87,6 +88,10 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Ideas {...l} duration={d} />;
     case "callout":
       return <Callout {...l} duration={d} />;
+    case "podvideo":
+      return <PodVideo {...l} duration={d} />;
+    case "nametag":
+      return <NameTag {...l} duration={d} />;
     case "contraste":
       return <Contraste {...l} duration={d} />;
     case "fotograma":
