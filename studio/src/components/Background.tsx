@@ -44,7 +44,7 @@ export const Background: React.FC<{ bg?: ShortSpec["background"] }> = ({ bg }) =
       </AbsoluteFill>
     );
   }
-  if (bg?.type === "podcast") return <PodcastBackground />;
+  if (bg?.type === "podcast") return <PodcastBackground waves={bg.colors?.[0] !== "sin-ondas"} />;
   if (bg?.type === "paper") {
     // Aula / corporativo: fondo claro, retícula muy suave y dos formas de color en las esquinas
     const drift = Math.sin(frame / 90) * 20;

@@ -4,7 +4,7 @@ import { inOut, posStyle } from "./anim";
 import { theme } from "../theme";
 
 /** Fondo del tema "podcast": negro con un resplandor rojo muy sutil y ondas de audio abajo. */
-export const PodcastBackground: React.FC = () => {
+export const PodcastBackground: React.FC<{ waves?: boolean }> = ({ waves = true }) => {
   const frame = useCurrentFrame();
   const bars = Array.from({ length: 46 }, (_, i) => {
     const h = 14 + Math.abs(Math.sin(frame / 9 + i * 0.7) * Math.cos(frame / 23 + i * 0.31)) * 70;
@@ -14,11 +14,11 @@ export const PodcastBackground: React.FC = () => {
     <AbsoluteFill style={{ background: theme.colors.bg }}>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, ${theme.colors.primary}33 0%, transparent 55%)` }} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(rgba(255,255,255,0.06) 1.5px, transparent 1.5px)", backgroundSize: "36px 36px" }} />
-      <div style={{ position: "absolute", left: 40, right: 40, bottom: 150, height: 100, display: "flex", alignItems: "flex-end", gap: 8, opacity: 0.55 }}>
+      {waves ? <div style={{ position: "absolute", left: 40, right: 40, bottom: 150, height: 100, display: "flex", alignItems: "flex-end", gap: 8, opacity: 0.55 }}>
         {bars.map((h, i) => (
           <div key={i} style={{ flex: 1, height: h, borderRadius: 6, background: i % 5 === 0 ? theme.colors.primary : theme.colors.cool, opacity: i % 5 === 0 ? 1 : 0.45 }} />
         ))}
-      </div>
+      </div> : null}
     </AbsoluteFill>
   );
 };
