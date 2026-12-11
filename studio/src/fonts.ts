@@ -22,6 +22,8 @@ import "@fontsource/inter-tight/800.css";
 import "@fontsource/inter-tight/900.css";
 import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/500.css";
+import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700.css";
 import "@fontsource/poppins/800.css";
 import "@fontsource/poppins/900.css";
 // Paquete institucional (noticias / corporativo)
@@ -61,7 +63,7 @@ const toLoad = [
   "700 64px 'Space Grotesk'",
   "500 64px 'JetBrains Mono'",
   ...[300, 400, 500, 700, 800, 900].map((w) => `${w} 64px 'Inter Tight'`),
-  ...[400, 500, 800, 900].map((w) => `${w} 64px 'Poppins'`),
+  ...[400, 500, 600, 700, 800, 900].map((w) => `${w} 64px 'Poppins'`),
   ...[400, 600, 700, 800].map((w) => `${w} 64px 'Source Serif 4'`),
   "italic 400 64px 'Source Serif 4'",
   ...[400, 500, 600, 700].map((w) => `${w} 64px 'IBM Plex Sans'`),

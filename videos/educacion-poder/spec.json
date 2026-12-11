@@ -1,0 +1,195 @@
+{
+ "title": "Educación y poder — El Laboratorio Político",
+ "theme": "podcast",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 59.46,
+ "background": {
+  "type": "podcast"
+ },
+ "captions": {
+  "src": "educacion-poder/captions.json",
+  "style": "podcast",
+  "y": 54.7,
+  "fontSize": 50,
+  "maxChars": 34,
+  "highlight": [
+   "poder",
+   "ciudadanía",
+   "crítico",
+   "político",
+   "ausente",
+   "subjetividad",
+   "libertad",
+   "emancipar",
+   "excluidas",
+   "revolucionario",
+   "público",
+   "incidir"
+  ]
+ },
+ "progressBar": "primary",
+ "layers": [
+  {
+   "type": "podvideo",
+   "src": "educacion-poder/aroll.mp4",
+   "from": 0,
+   "duration": 56.76,
+   "x": 50,
+   "y": 30.7,
+   "w": 92,
+   "aspect": 1.3333333333333333,
+   "volume": 1
+  },
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 0.2,
+   "duration": 56.559999999999995,
+   "x": 5,
+   "y": 6.2,
+   "w": 26,
+   "align": "left",
+   "opacity": 0.95
+  },
+  {
+   "type": "nametag",
+   "from": 0.3,
+   "duration": 3.4,
+   "name": "María Camila Chala Mena",
+   "role": "Conduce El Laboratorio Político",
+   "x": 4.5,
+   "y": 44.6
+  },
+  {
+   "type": "nametag",
+   "from": 7.0,
+   "duration": 3.4,
+   "name": "Álvaro Pío Jaramillo",
+   "role": "Abogado · decano de Derecho",
+   "x": 4.5,
+   "y": 44.6
+  },
+  {
+   "type": "nametag",
+   "from": 18.2,
+   "duration": 3.4,
+   "name": "María Camila Chala Mena",
+   "role": "Conduce El Laboratorio Político",
+   "x": 4.5,
+   "y": 44.6
+  },
+  {
+   "type": "nametag",
+   "from": 38.1,
+   "duration": 3.4,
+   "name": "Álvaro Pío Jaramillo",
+   "role": "Abogado · decano de Derecho",
+   "x": 4.5,
+   "y": 44.6
+  },
+  {
+   "type": "podcard",
+   "from": 0.5,
+   "duration": 6.2,
+   "variant": "red",
+   "label": "La gran pregunta",
+   "text": "¿Qué relación hay entre *educar* y el *poder*?",
+   "emoji": "🏛️",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "podcard",
+   "from": 7.1,
+   "duration": 10.8,
+   "variant": "light",
+   "label": "Ciudadanía",
+   "text": "Educar desarrolla *pensamiento crítico* para incidir en lo *político*",
+   "emoji": "🗳️",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "podcard",
+   "from": 18.3,
+   "duration": 11.8,
+   "variant": "dark",
+   "label": "El poder",
+   "text": "El *poder* nunca está ausente: siempre lo ostenta alguien",
+   "emoji": "👁️",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "podcard",
+   "from": 30.5,
+   "duration": 7.3,
+   "variant": "red",
+   "label": "Educación y libertad",
+   "text": "Educar es un *acto político*: educar para la *libertad*",
+   "emoji": "✊",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "podcard",
+   "from": 38.2,
+   "duration": 10.9,
+   "variant": "light",
+   "label": "Acceso",
+   "text": "Estar en el sector educativo *ya es revolucionario*",
+   "emoji": "🎓",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "podcard",
+   "from": 49.6,
+   "duration": 6.9,
+   "variant": "dark",
+   "label": "Lo político",
+   "text": "Lo político es *estar atento* al *espacio público*",
+   "emoji": "📣",
+   "y": 65.1,
+   "w": 88
+  },
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 56.76,
+   "duration": 2.7,
+   "x": 6.5,
+   "y": 22,
+   "w": 72,
+   "align": "left"
+  },
+  {
+   "type": "headline",
+   "from": 56.86,
+   "duration": 2.6,
+   "kicker": "Escucha la conversación completa",
+   "text": "Educación y poder",
+   "size": 60,
+   "y": 40
+  },
+  {
+   "type": "logos",
+   "from": 57.059999999999995,
+   "duration": 2.4,
+   "label": "Producen",
+   "items": [
+    {
+     "src": "marcas/frecuencia-u/color.png",
+     "h": 190
+    },
+    {
+     "src": "marcas/agora-lab/azul.png",
+     "h": 70
+    }
+   ],
+   "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
+   "y": 60
+  }
+ ]
+}

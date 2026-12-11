@@ -13,6 +13,7 @@ type Timed = { from: number; duration: number };
 export type Layer = Timed &
   (
     | ({ type: "podvideo"; src: string; trimStart?: number; volume?: number; aspect?: number } & Pos)
+    | { type: "podcard"; label?: string; text: string; emoji?: string; variant?: "light" | "red" | "dark"; y?: number; w?: number }
     | { type: "nametag"; name: string; role?: string; x?: number; y?: number }
     | { type: "contraste"; arriba: string; fondo: string; texto: string; meta?: string[]; split?: number; revela?: number }
     | { type: "fotograma"; src: string; zoom?: number; destellos?: boolean }
@@ -66,7 +67,7 @@ export type ShortSpec = {
   background?: { type: "gradient" | "solid" | "video" | "image" | "studio" | "paper" | "podcast"; colors?: string[]; src?: string; volume?: number; trimStart?: number; dim?: number };
   music?: { src: string; volume?: number; fadeOut?: number };
   sfx?: { src: string; at: number; volume?: number }[];
-  captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal" | "clean"; y?: number; color?: string };
+  captions?: { data?: Caption[]; src?: string; style?: "karaoke" | "box" | "minimal" | "clean" | "podcast"; y?: number; color?: string; highlight?: string[]; fontSize?: number; maxChars?: number };
   progressBar?: boolean | string;
   safeZones?: boolean; // muestra guías (solo para previsualizar)
   layers: Layer[];

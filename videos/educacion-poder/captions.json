@@ -1,0 +1,1178 @@
+[
+ {
+  "text": "¿Qué",
+  "startMs": 0,
+  "endMs": 359,
+  "who": "MC",
+  "timestampMs": 179,
+  "confidence": 1
+ },
+ {
+  "text": " relación",
+  "startMs": 359,
+  "endMs": 1000,
+  "who": "MC",
+  "timestampMs": 679,
+  "confidence": 1
+ },
+ {
+  "text": " tiene",
+  "startMs": 1000,
+  "endMs": 1400,
+  "who": "MC",
+  "timestampMs": 1200,
+  "confidence": 1
+ },
+ {
+  "text": " precisamente",
+  "startMs": 1719,
+  "endMs": 2679,
+  "who": "MC",
+  "timestampMs": 2199,
+  "confidence": 1
+ },
+ {
+  "text": " educar",
+  "startMs": 2679,
+  "endMs": 3159,
+  "who": "MC",
+  "timestampMs": 2919,
+  "confidence": 1
+ },
+ {
+  "text": " a",
+  "startMs": 3159,
+  "endMs": 3259,
+  "who": "MC",
+  "timestampMs": 3209,
+  "confidence": 1
+ },
+ {
+  "text": " las",
+  "startMs": 3259,
+  "endMs": 3400,
+  "who": "MC",
+  "timestampMs": 3329,
+  "confidence": 1
+ },
+ {
+  "text": " personas",
+  "startMs": 3400,
+  "endMs": 3780,
+  "who": "MC",
+  "timestampMs": 3590,
+  "confidence": 1
+ },
+ {
+  "text": " con",
+  "startMs": 4419,
+  "endMs": 4799,
+  "who": "MC",
+  "timestampMs": 4609,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 4799,
+  "endMs": 4979,
+  "who": "MC",
+  "timestampMs": 4889,
+  "confidence": 1
+ },
+ {
+  "text": " tipo",
+  "startMs": 4979,
+  "endMs": 5219,
+  "who": "MC",
+  "timestampMs": 5099,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 5219,
+  "endMs": 5439,
+  "who": "MC",
+  "timestampMs": 5329,
+  "confidence": 1
+ },
+ {
+  "text": " poder",
+  "startMs": 5439,
+  "endMs": 5620,
+  "who": "MC",
+  "timestampMs": 5529,
+  "confidence": 1
+ },
+ {
+  "text": " que",
+  "startMs": 5620,
+  "endMs": 5840,
+  "who": "MC",
+  "timestampMs": 5730,
+  "confidence": 1
+ },
+ {
+  "text": " rige",
+  "startMs": 5840,
+  "endMs": 6019,
+  "who": "MC",
+  "timestampMs": 5929,
+  "confidence": 1
+ },
+ {
+  "text": " las",
+  "startMs": 6019,
+  "endMs": 6219,
+  "who": "MC",
+  "timestampMs": 6119,
+  "confidence": 1
+ },
+ {
+  "text": " sociedades?",
+  "startMs": 6219,
+  "endMs": 6699,
+  "who": "MC",
+  "timestampMs": 6459,
+  "confidence": 1
+ },
+ {
+  "text": " Que",
+  "startMs": 6900,
+  "endMs": 7400,
+  "who": "AP",
+  "timestampMs": 7150,
+  "confidence": 1
+ },
+ {
+  "text": " precisamente",
+  "startMs": 7400,
+  "endMs": 7859,
+  "who": "AP",
+  "timestampMs": 7629,
+  "confidence": 1
+ },
+ {
+  "text": " la",
+  "startMs": 7859,
+  "endMs": 8180,
+  "who": "AP",
+  "timestampMs": 8019,
+  "confidence": 1
+ },
+ {
+  "text": " construcción",
+  "startMs": 8180,
+  "endMs": 8640,
+  "who": "AP",
+  "timestampMs": 8410,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 8640,
+  "endMs": 8800,
+  "who": "AP",
+  "timestampMs": 8720,
+  "confidence": 1
+ },
+ {
+  "text": " una",
+  "startMs": 8800,
+  "endMs": 8919,
+  "who": "AP",
+  "timestampMs": 8859,
+  "confidence": 1
+ },
+ {
+  "text": " ciudadanía",
+  "startMs": 8919,
+  "endMs": 9580,
+  "who": "AP",
+  "timestampMs": 9249,
+  "confidence": 1
+ },
+ {
+  "text": " supone",
+  "startMs": 9580,
+  "endMs": 9979,
+  "who": "AP",
+  "timestampMs": 9779,
+  "confidence": 1
+ },
+ {
+  "text": " a",
+  "startMs": 9979,
+  "endMs": 10140,
+  "who": "AP",
+  "timestampMs": 10059,
+  "confidence": 1
+ },
+ {
+  "text": " una",
+  "startMs": 10140,
+  "endMs": 10220,
+  "who": "AP",
+  "timestampMs": 10180,
+  "confidence": 1
+ },
+ {
+  "text": " persona",
+  "startMs": 10200,
+  "endMs": 10659,
+  "who": "AP",
+  "timestampMs": 10429,
+  "confidence": 1
+ },
+ {
+  "text": " desarrollo",
+  "startMs": 10969,
+  "endMs": 11690,
+  "who": "AP",
+  "timestampMs": 11329,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 11690,
+  "endMs": 11849,
+  "who": "AP",
+  "timestampMs": 11769,
+  "confidence": 1
+ },
+ {
+  "text": " pensamiento",
+  "startMs": 11849,
+  "endMs": 12409,
+  "who": "AP",
+  "timestampMs": 12129,
+  "confidence": 1
+ },
+ {
+  "text": " crítico",
+  "startMs": 12409,
+  "endMs": 12710,
+  "who": "AP",
+  "timestampMs": 12559,
+  "confidence": 1
+ },
+ {
+  "text": " la",
+  "startMs": 13289,
+  "endMs": 13590,
+  "who": "AP",
+  "timestampMs": 13439,
+  "confidence": 1
+ },
+ {
+  "text": " posibilidad",
+  "startMs": 13590,
+  "endMs": 14289,
+  "who": "AP",
+  "timestampMs": 13939,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 14289,
+  "endMs": 14729,
+  "who": "AP",
+  "timestampMs": 14509,
+  "confidence": 1
+ },
+ {
+  "text": " discernir",
+  "startMs": 15030,
+  "endMs": 15780,
+  "who": "AP",
+  "timestampMs": 15405,
+  "confidence": 1
+ },
+ {
+  "text": " y",
+  "startMs": 15849,
+  "endMs": 16229,
+  "who": "AP",
+  "timestampMs": 16039,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 16229,
+  "endMs": 16470,
+  "who": "AP",
+  "timestampMs": 16349,
+  "confidence": 1
+ },
+ {
+  "text": " incidir",
+  "startMs": 16470,
+  "endMs": 17130,
+  "who": "AP",
+  "timestampMs": 16800,
+  "confidence": 1
+ },
+ {
+  "text": " en",
+  "startMs": 17130,
+  "endMs": 17309,
+  "who": "AP",
+  "timestampMs": 17219,
+  "confidence": 1
+ },
+ {
+  "text": " su",
+  "startMs": 17309,
+  "endMs": 17470,
+  "who": "AP",
+  "timestampMs": 17389,
+  "confidence": 1
+ },
+ {
+  "text": " campo",
+  "startMs": 17470,
+  "endMs": 17830,
+  "who": "AP",
+  "timestampMs": 17650,
+  "confidence": 1
+ },
+ {
+  "text": " político",
+  "startMs": 17830,
+  "endMs": 18049,
+  "who": "AP",
+  "timestampMs": 17939,
+  "confidence": 1
+ },
+ {
+  "text": " Hay",
+  "startMs": 18129,
+  "endMs": 18449,
+  "who": "MC",
+  "timestampMs": 18289,
+  "confidence": 1
+ },
+ {
+  "text": " un",
+  "startMs": 18449,
+  "endMs": 18689,
+  "who": "MC",
+  "timestampMs": 18569,
+  "confidence": 1
+ },
+ {
+  "text": " asunto",
+  "startMs": 18689,
+  "endMs": 19050,
+  "who": "MC",
+  "timestampMs": 18869,
+  "confidence": 1
+ },
+ {
+  "text": " con",
+  "startMs": 19050,
+  "endMs": 19330,
+  "who": "MC",
+  "timestampMs": 19190,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 19330,
+  "endMs": 19570,
+  "who": "MC",
+  "timestampMs": 19450,
+  "confidence": 1
+ },
+ {
+  "text": " poder",
+  "startMs": 19570,
+  "endMs": 19889,
+  "who": "MC",
+  "timestampMs": 19729,
+  "confidence": 1
+ },
+ {
+  "text": " y",
+  "startMs": 19889,
+  "endMs": 20729,
+  "who": "MC",
+  "timestampMs": 20309,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 20729,
+  "endMs": 20969,
+  "who": "MC",
+  "timestampMs": 20849,
+  "confidence": 1
+ },
+ {
+  "text": " que",
+  "startMs": 20969,
+  "endMs": 21489,
+  "who": "MC",
+  "timestampMs": 21229,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 21489,
+  "endMs": 21709,
+  "who": "MC",
+  "timestampMs": 21599,
+  "confidence": 1
+ },
+ {
+  "text": " poder",
+  "startMs": 21709,
+  "endMs": 21989,
+  "who": "MC",
+  "timestampMs": 21849,
+  "confidence": 1
+ },
+ {
+  "text": " nunca",
+  "startMs": 21989,
+  "endMs": 22489,
+  "who": "MC",
+  "timestampMs": 22239,
+  "confidence": 1
+ },
+ {
+  "text": " está",
+  "startMs": 22489,
+  "endMs": 22790,
+  "who": "MC",
+  "timestampMs": 22639,
+  "confidence": 1
+ },
+ {
+  "text": " ausente,",
+  "startMs": 22790,
+  "endMs": 23209,
+  "who": "MC",
+  "timestampMs": 22999,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 23389,
+  "endMs": 23469,
+  "who": "MC",
+  "timestampMs": 23429,
+  "confidence": 1
+ },
+ {
+  "text": " poder",
+  "startMs": 23389,
+  "endMs": 23609,
+  "who": "MC",
+  "timestampMs": 23499,
+  "confidence": 1
+ },
+ {
+  "text": " nunca",
+  "startMs": 23609,
+  "endMs": 24010,
+  "who": "MC",
+  "timestampMs": 23809,
+  "confidence": 1
+ },
+ {
+  "text": " está",
+  "startMs": 24010,
+  "endMs": 24189,
+  "who": "MC",
+  "timestampMs": 24099,
+  "confidence": 1
+ },
+ {
+  "text": " vacío,",
+  "startMs": 24189,
+  "endMs": 24530,
+  "who": "MC",
+  "timestampMs": 24359,
+  "confidence": 1
+ },
+ {
+  "text": " siempre",
+  "startMs": 24849,
+  "endMs": 24989,
+  "who": "MC",
+  "timestampMs": 24919,
+  "confidence": 1
+ },
+ {
+  "text": " hay",
+  "startMs": 24989,
+  "endMs": 25330,
+  "who": "MC",
+  "timestampMs": 25159,
+  "confidence": 1
+ },
+ {
+  "text": " algo,",
+  "startMs": 25649,
+  "endMs": 26389,
+  "who": "MC",
+  "timestampMs": 26019,
+  "confidence": 1
+ },
+ {
+  "text": " alguien,",
+  "startMs": 27310,
+  "endMs": 27390,
+  "who": "MC",
+  "timestampMs": 27350,
+  "confidence": 1
+ },
+ {
+  "text": " una",
+  "startMs": 27729,
+  "endMs": 27849,
+  "who": "MC",
+  "timestampMs": 27789,
+  "confidence": 1
+ },
+ {
+  "text": " subjetividad",
+  "startMs": 27849,
+  "endMs": 28510,
+  "who": "MC",
+  "timestampMs": 28179,
+  "confidence": 1
+ },
+ {
+  "text": " que",
+  "startMs": 28510,
+  "endMs": 29229,
+  "who": "MC",
+  "timestampMs": 28869,
+  "confidence": 1
+ },
+ {
+  "text": " ostenta",
+  "startMs": 29229,
+  "endMs": 29750,
+  "who": "MC",
+  "timestampMs": 29489,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 29750,
+  "endMs": 29949,
+  "who": "MC",
+  "timestampMs": 29849,
+  "confidence": 1
+ },
+ {
+  "text": " poder",
+  "startMs": 29949,
+  "endMs": 30129,
+  "who": "MC",
+  "timestampMs": 30039,
+  "confidence": 1
+ },
+ {
+  "text": " La",
+  "startMs": 30280,
+  "endMs": 30580,
+  "who": "MC",
+  "timestampMs": 30430,
+  "confidence": 1
+ },
+ {
+  "text": " educación",
+  "startMs": 30580,
+  "endMs": 30940,
+  "who": "MC",
+  "timestampMs": 30760,
+  "confidence": 1
+ },
+ {
+  "text": " también",
+  "startMs": 30940,
+  "endMs": 31340,
+  "who": "MC",
+  "timestampMs": 31140,
+  "confidence": 1
+ },
+ {
+  "text": " como",
+  "startMs": 31340,
+  "endMs": 31560,
+  "who": "MC",
+  "timestampMs": 31450,
+  "confidence": 1
+ },
+ {
+  "text": " un",
+  "startMs": 31560,
+  "endMs": 31680,
+  "who": "MC",
+  "timestampMs": 31620,
+  "confidence": 1
+ },
+ {
+  "text": " acto",
+  "startMs": 31680,
+  "endMs": 31920,
+  "who": "MC",
+  "timestampMs": 31800,
+  "confidence": 1
+ },
+ {
+  "text": " político",
+  "startMs": 31920,
+  "endMs": 32200,
+  "who": "MC",
+  "timestampMs": 32060,
+  "confidence": 1
+ },
+ {
+  "text": " ¿Qué",
+  "startMs": 32550,
+  "endMs": 32890,
+  "who": "MC",
+  "timestampMs": 32720,
+  "confidence": 1
+ },
+ {
+  "text": " tipo",
+  "startMs": 32890,
+  "endMs": 33130,
+  "who": "MC",
+  "timestampMs": 33010,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 33130,
+  "endMs": 33210,
+  "who": "MC",
+  "timestampMs": 33170,
+  "confidence": 1
+ },
+ {
+  "text": " educación",
+  "startMs": 33150,
+  "endMs": 33570,
+  "who": "MC",
+  "timestampMs": 33360,
+  "confidence": 1
+ },
+ {
+  "text": " recibimos?",
+  "startMs": 33570,
+  "endMs": 34210,
+  "who": "MC",
+  "timestampMs": 33890,
+  "confidence": 1
+ },
+ {
+  "text": " ¿Para",
+  "startMs": 34610,
+  "endMs": 34690,
+  "who": "MC",
+  "timestampMs": 34650,
+  "confidence": 1
+ },
+ {
+  "text": " qué",
+  "startMs": 34670,
+  "endMs": 34890,
+  "who": "MC",
+  "timestampMs": 34780,
+  "confidence": 1
+ },
+ {
+  "text": " educamos?",
+  "startMs": 34890,
+  "endMs": 35250,
+  "who": "MC",
+  "timestampMs": 35070,
+  "confidence": 1
+ },
+ {
+  "text": " De",
+  "startMs": 35419,
+  "endMs": 35499,
+  "who": "MC",
+  "timestampMs": 35459,
+  "confidence": 1
+ },
+ {
+  "text": " educar",
+  "startMs": 35419,
+  "endMs": 35760,
+  "who": "MC",
+  "timestampMs": 35589,
+  "confidence": 1
+ },
+ {
+  "text": " para",
+  "startMs": 35760,
+  "endMs": 36020,
+  "who": "MC",
+  "timestampMs": 35890,
+  "confidence": 1
+ },
+ {
+  "text": " emancipar,",
+  "startMs": 36020,
+  "endMs": 36739,
+  "who": "MC",
+  "timestampMs": 36379,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 36899,
+  "endMs": 36979,
+  "who": "MC",
+  "timestampMs": 36939,
+  "confidence": 1
+ },
+ {
+  "text": " educar",
+  "startMs": 36939,
+  "endMs": 37219,
+  "who": "MC",
+  "timestampMs": 37079,
+  "confidence": 1
+ },
+ {
+  "text": " para",
+  "startMs": 37219,
+  "endMs": 37379,
+  "who": "MC",
+  "timestampMs": 37299,
+  "confidence": 1
+ },
+ {
+  "text": " la",
+  "startMs": 37379,
+  "endMs": 37520,
+  "who": "MC",
+  "timestampMs": 37449,
+  "confidence": 1
+ },
+ {
+  "text": " libertad",
+  "startMs": 37520,
+  "endMs": 37939,
+  "who": "MC",
+  "timestampMs": 37729,
+  "confidence": 1
+ },
+ {
+  "text": " Lo",
+  "startMs": 37969,
+  "endMs": 38289,
+  "who": "AP",
+  "timestampMs": 38129,
+  "confidence": 1
+ },
+ {
+  "text": " transgresor",
+  "startMs": 38289,
+  "endMs": 38869,
+  "who": "AP",
+  "timestampMs": 38579,
+  "confidence": 1
+ },
+ {
+  "text": " que",
+  "startMs": 38869,
+  "endMs": 39049,
+  "who": "AP",
+  "timestampMs": 38959,
+  "confidence": 1
+ },
+ {
+  "text": " resulta",
+  "startMs": 39049,
+  "endMs": 39569,
+  "who": "AP",
+  "timestampMs": 39309,
+  "confidence": 1
+ },
+ {
+  "text": " ingresar",
+  "startMs": 39909,
+  "endMs": 40549,
+  "who": "AP",
+  "timestampMs": 40229,
+  "confidence": 1
+ },
+ {
+  "text": " al",
+  "startMs": 40549,
+  "endMs": 40649,
+  "who": "AP",
+  "timestampMs": 40599,
+  "confidence": 1
+ },
+ {
+  "text": " sistema",
+  "startMs": 40649,
+  "endMs": 41049,
+  "who": "AP",
+  "timestampMs": 40849,
+  "confidence": 1
+ },
+ {
+  "text": " educativo",
+  "startMs": 41049,
+  "endMs": 41509,
+  "who": "AP",
+  "timestampMs": 41279,
+  "confidence": 1
+ },
+ {
+  "text": " en",
+  "startMs": 41509,
+  "endMs": 41729,
+  "who": "AP",
+  "timestampMs": 41619,
+  "confidence": 1
+ },
+ {
+  "text": " Colombia",
+  "startMs": 41729,
+  "endMs": 41949,
+  "who": "AP",
+  "timestampMs": 41839,
+  "confidence": 1
+ },
+ {
+  "text": " Cuando",
+  "startMs": 42249,
+  "endMs": 42729,
+  "who": "AP",
+  "timestampMs": 42489,
+  "confidence": 1
+ },
+ {
+  "text": " tantas",
+  "startMs": 42729,
+  "endMs": 43289,
+  "who": "AP",
+  "timestampMs": 43009,
+  "confidence": 1
+ },
+ {
+  "text": " personas",
+  "startMs": 43289,
+  "endMs": 43909,
+  "who": "AP",
+  "timestampMs": 43599,
+  "confidence": 1
+ },
+ {
+  "text": " se",
+  "startMs": 43909,
+  "endMs": 44289,
+  "who": "AP",
+  "timestampMs": 44099,
+  "confidence": 1
+ },
+ {
+  "text": " ven",
+  "startMs": 44289,
+  "endMs": 44409,
+  "who": "AP",
+  "timestampMs": 44349,
+  "confidence": 1
+ },
+ {
+  "text": " excluidas",
+  "startMs": 44409,
+  "endMs": 44989,
+  "who": "AP",
+  "timestampMs": 44699,
+  "confidence": 1
+ },
+ {
+  "text": " del",
+  "startMs": 44989,
+  "endMs": 45149,
+  "who": "AP",
+  "timestampMs": 45069,
+  "confidence": 1
+ },
+ {
+  "text": " sector",
+  "startMs": 45149,
+  "endMs": 45529,
+  "who": "AP",
+  "timestampMs": 45339,
+  "confidence": 1
+ },
+ {
+  "text": " educativo",
+  "startMs": 45529,
+  "endMs": 46069,
+  "who": "AP",
+  "timestampMs": 45799,
+  "confidence": 1
+ },
+ {
+  "text": " estar",
+  "startMs": 46409,
+  "endMs": 46769,
+  "who": "AP",
+  "timestampMs": 46589,
+  "confidence": 1
+ },
+ {
+  "text": " en",
+  "startMs": 46769,
+  "endMs": 46949,
+  "who": "AP",
+  "timestampMs": 46859,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 46949,
+  "endMs": 47029,
+  "who": "AP",
+  "timestampMs": 46989,
+  "confidence": 1
+ },
+ {
+  "text": " sector",
+  "startMs": 46949,
+  "endMs": 47309,
+  "who": "AP",
+  "timestampMs": 47129,
+  "confidence": 1
+ },
+ {
+  "text": " educativo",
+  "startMs": 47309,
+  "endMs": 47909,
+  "who": "AP",
+  "timestampMs": 47609,
+  "confidence": 1
+ },
+ {
+  "text": " ya",
+  "startMs": 47909,
+  "endMs": 48229,
+  "who": "AP",
+  "timestampMs": 48069,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 48229,
+  "endMs": 48469,
+  "who": "AP",
+  "timestampMs": 48349,
+  "confidence": 1
+ },
+ {
+  "text": " revolucionario",
+  "startMs": 48469,
+  "endMs": 49209,
+  "who": "AP",
+  "timestampMs": 48839,
+  "confidence": 1
+ },
+ {
+  "text": " Por",
+  "startMs": 49459,
+  "endMs": 49539,
+  "who": "AP",
+  "timestampMs": 49499,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 49539,
+  "endMs": 49839,
+  "who": "AP",
+  "timestampMs": 49689,
+  "confidence": 1
+ },
+ {
+  "text": " contrario,",
+  "startMs": 49839,
+  "endMs": 50059,
+  "who": "AP",
+  "timestampMs": 49949,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 50279,
+  "endMs": 50359,
+  "who": "AP",
+  "timestampMs": 50319,
+  "confidence": 1
+ },
+ {
+  "text": " acto",
+  "startMs": 50279,
+  "endMs": 50599,
+  "who": "AP",
+  "timestampMs": 50439,
+  "confidence": 1
+ },
+ {
+  "text": " de",
+  "startMs": 50599,
+  "endMs": 50679,
+  "who": "AP",
+  "timestampMs": 50639,
+  "confidence": 1
+ },
+ {
+  "text": " lo",
+  "startMs": 50679,
+  "endMs": 50799,
+  "who": "AP",
+  "timestampMs": 50739,
+  "confidence": 1
+ },
+ {
+  "text": " político",
+  "startMs": 50799,
+  "endMs": 50959,
+  "who": "AP",
+  "timestampMs": 50879,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 51089,
+  "endMs": 51549,
+  "who": "AP",
+  "timestampMs": 51319,
+  "confidence": 1
+ },
+ {
+  "text": " estar",
+  "startMs": 51549,
+  "endMs": 51889,
+  "who": "AP",
+  "timestampMs": 51719,
+  "confidence": 1
+ },
+ {
+  "text": " preocupado",
+  "startMs": 51889,
+  "endMs": 52469,
+  "who": "AP",
+  "timestampMs": 52179,
+  "confidence": 1
+ },
+ {
+  "text": " todo",
+  "startMs": 52469,
+  "endMs": 52649,
+  "who": "AP",
+  "timestampMs": 52559,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 52649,
+  "endMs": 52869,
+  "who": "AP",
+  "timestampMs": 52759,
+  "confidence": 1
+ },
+ {
+  "text": " tiempo",
+  "startMs": 52869,
+  "endMs": 53089,
+  "who": "AP",
+  "timestampMs": 52979,
+  "confidence": 1
+ },
+ {
+  "text": " por",
+  "startMs": 53419,
+  "endMs": 53699,
+  "who": "AP",
+  "timestampMs": 53559,
+  "confidence": 1
+ },
+ {
+  "text": " el",
+  "startMs": 53699,
+  "endMs": 53879,
+  "who": "AP",
+  "timestampMs": 53789,
+  "confidence": 1
+ },
+ {
+  "text": " espacio",
+  "startMs": 53879,
+  "endMs": 54199,
+  "who": "AP",
+  "timestampMs": 54039,
+  "confidence": 1
+ },
+ {
+  "text": " público,",
+  "startMs": 54199,
+  "endMs": 54619,
+  "who": "AP",
+  "timestampMs": 54409,
+  "confidence": 1
+ },
+ {
+  "text": " por",
+  "startMs": 54919,
+  "endMs": 54999,
+  "who": "AP",
+  "timestampMs": 54959,
+  "confidence": 1
+ },
+ {
+  "text": " las",
+  "startMs": 54919,
+  "endMs": 55119,
+  "who": "AP",
+  "timestampMs": 55019,
+  "confidence": 1
+ },
+ {
+  "text": " personas",
+  "startMs": 55119,
+  "endMs": 55499,
+  "who": "AP",
+  "timestampMs": 55309,
+  "confidence": 1
+ },
+ {
+  "text": " que",
+  "startMs": 55499,
+  "endMs": 55799,
+  "who": "AP",
+  "timestampMs": 55649,
+  "confidence": 1
+ },
+ {
+  "text": " necesitan",
+  "startMs": 55799,
+  "endMs": 56239,
+  "who": "AP",
+  "timestampMs": 56019,
+  "confidence": 1
+ },
+ {
+  "text": " apoyo",
+  "startMs": 56239,
+  "endMs": 56599,
+  "who": "AP",
+  "timestampMs": 56419,
+  "confidence": 1
+ }
+]

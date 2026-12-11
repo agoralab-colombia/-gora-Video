@@ -11,7 +11,7 @@ import { Captions } from "../components/Captions";
 import { Hero, Select, Stack } from "../components/Editorial";
 import { AnimClip } from "../components/AnimClip";
 import { Contraste, Fotograma } from "../components/Contraste";
-import { NameTag, PodVideo } from "../components/Podcast";
+import { NameTag, PodCard, PodVideo } from "../components/Podcast";
 import { Footer, Logo, Logos } from "../components/Logos";
 import { Ideas } from "../components/Institucional";
 import { Article, Callout, Chart, Compare, Headline, Lesson, NewsBar, Quiz, Quote, Steps, Ticker, Timeline } from "../components/Institucional";
@@ -90,6 +90,8 @@ const renderLayer = (l: Layer, durationInFrames: number) => {
       return <Callout {...l} duration={d} />;
     case "podvideo":
       return <PodVideo {...l} duration={d} />;
+    case "podcard":
+      return <PodCard {...l} duration={d} />;
     case "nametag":
       return <NameTag {...l} duration={d} />;
     case "contraste":
@@ -115,7 +117,7 @@ export const Short: React.FC<ShortSpec> = (spec) => {
           </Sequence>
         );
       })}
-      {spec.captions?.data?.length ? <Captions data={spec.captions.data} style={spec.captions.style} y={spec.captions.y} color={spec.captions.color} /> : null}
+      {spec.captions?.data?.length ? <Captions data={spec.captions.data} style={spec.captions.style} y={spec.captions.y} color={spec.captions.color} highlight={spec.captions.highlight} fontSize={spec.captions.fontSize} maxChars={spec.captions.maxChars} /> : null}
       {spec.progressBar ? <ProgressBar color={typeof spec.progressBar === "string" ? spec.progressBar : undefined} /> : null}
       {spec.music ? (
         <Audio
