@@ -1,5 +1,5 @@
 {
- "title": "Portada — Educación y poder",
+ "title": "Portada — Educación, Poder y Sociedad",
  "theme": "podcast",
  "format": "vertical",
  "fps": 30,
@@ -12,37 +12,24 @@
  },
  "layers": [
   {
-   "type": "podvideo",
-   "src": "educacion-poder/aroll.mp4",
-   "from": 0,
-   "duration": 5,
-   "x": 50,
-   "y": 29.5,
-   "w": 92,
-   "aspect": 1.3333333333333333,
-   "volume": 0,
-   "trimStart": 0.6
-  },
-  {
    "type": "logo",
    "src": "marcas/el-laboratorio-politico/blanco.png",
    "from": 0,
    "duration": 5,
-   "x": 5,
-   "y": 6.2,
-   "w": 26,
-   "align": "left",
-   "opacity": 0.95
+   "x": 6,
+   "y": 22,
+   "w": 84,
+   "align": "left"
   },
   {
    "type": "headline",
    "from": 0,
    "duration": 5,
    "kicker": "Nuevo episodio · Podcast",
-   "text": "Educación|y poder",
+   "text": "Educación,|Poder|y Sociedad",
    "byline": "María Camila Chala · Álvaro Pío Jaramillo",
-   "size": 108,
-   "y": 60.5,
+   "size": 112,
+   "y": 52,
    "x": 50
   },
   {
@@ -61,7 +48,7 @@
     }
    ],
    "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
-   "y": 83
+   "y": 81
   }
  ]
 }
