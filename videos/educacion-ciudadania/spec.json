@@ -1,0 +1,328 @@
+{
+ "title": "Educación y ciudadanía — El Laboratorio Político",
+ "theme": "noticias",
+ "format": "vertical",
+ "fps": 30,
+ "duration": 60,
+ "background": {
+  "type": "studio"
+ },
+ "layers": [
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 0.4,
+   "duration": 52.6,
+   "x": 6.5,
+   "y": 6,
+   "w": 24,
+   "align": "left",
+   "opacity": 0.92
+  },
+  {
+   "type": "ticker",
+   "from": 0.4,
+   "duration": 59.6,
+   "label": "Ágora",
+   "items": [
+    "Podcast El Laboratorio Político",
+    "Educación y ciudadanía",
+    "Ideas de la conversación entre María Camila y Álvaro",
+    "Producen Ágora: Laboratorio Político y Frecuencia U"
+   ],
+   "y": 79.5,
+   "right": "940 AM"
+  },
+  {
+   "type": "headline",
+   "from": 0,
+   "duration": 5,
+   "kicker": "Educación y ciudadanía",
+   "text": "¿Para qué|sirve|educar?",
+   "size": 108,
+   "y": 22
+  },
+  {
+   "type": "anim",
+   "from": 0.6,
+   "duration": 4.4,
+   "scene": "voces",
+   "x": 50,
+   "y": 48,
+   "w": 52
+  },
+  {
+   "type": "newsbar",
+   "from": 1.2,
+   "duration": 3.8,
+   "tag": "El Laboratorio Político",
+   "title": "Dos voces, una pregunta",
+   "sub": "María Camila y Álvaro, médico invitado",
+   "y": 68
+  },
+  {
+   "type": "flash",
+   "from": 4.9,
+   "duration": 0.25
+  },
+  {
+   "type": "headline",
+   "from": 5,
+   "duration": 9.5,
+   "kicker": "Idea 1 · Álvaro",
+   "text": "Más allá|del empleo",
+   "size": 96,
+   "y": 19
+  },
+  {
+   "type": "anim",
+   "from": 5.4,
+   "duration": 9.1,
+   "scene": "comunidad",
+   "x": 50,
+   "y": 41,
+   "w": 46
+  },
+  {
+   "type": "bubble",
+   "from": 6.2,
+   "duration": 8.3,
+   "title": "Álvaro · médico invitado",
+   "text": "Educar es cultivar nuestras dimensiones internas y el pensamiento crítico, no solo preparar para el trabajo",
+   "tail": "bottom",
+   "variant": "light",
+   "x": 50,
+   "y": 59,
+   "w": 84,
+   "size": 40
+  },
+  {
+   "type": "ideas",
+   "from": 9.5,
+   "duration": 5,
+   "label": "Clave",
+   "items": [
+    "Cultivo humano",
+    "No solo títulos"
+   ],
+   "y": 73.5
+  },
+  {
+   "type": "flash",
+   "from": 14.4,
+   "duration": 0.25
+  },
+  {
+   "type": "headline",
+   "from": 14.5,
+   "duration": 10.5,
+   "kicker": "Idea 2 · Ciudadanía",
+   "text": "Lo político|es de todos los días",
+   "size": 78,
+   "y": 19
+  },
+  {
+   "type": "anim",
+   "from": 14.9,
+   "duration": 10.1,
+   "scene": "urna",
+   "x": 50,
+   "y": 41,
+   "w": 46
+  },
+  {
+   "type": "bubble",
+   "from": 15.8,
+   "duration": 9.2,
+   "title": "María Camila y Álvaro",
+   "text": "La ciudadanía se ejerce todos los días, no solo al votar cada cuatro años",
+   "tail": "bottom",
+   "variant": "primary",
+   "x": 50,
+   "y": 59,
+   "w": 84,
+   "size": 40
+  },
+  {
+   "type": "ideas",
+   "from": 19.5,
+   "duration": 5.5,
+   "label": "Constitución",
+   "items": [
+    "Artículo 41",
+    "Educación y democracia"
+   ],
+   "y": 73.5
+  },
+  {
+   "type": "flash",
+   "from": 24.9,
+   "duration": 0.25
+  },
+  {
+   "type": "headline",
+   "from": 25,
+   "duration": 10,
+   "kicker": "Idea 3 · Escuelas y universidades",
+   "text": "Cuidado, cultura|y debate",
+   "size": 84,
+   "y": 19
+  },
+  {
+   "type": "anim",
+   "from": 25.4,
+   "duration": 9.6,
+   "scene": "derechos",
+   "x": 50,
+   "y": 41,
+   "w": 46
+  },
+  {
+   "type": "bubble",
+   "from": 26,
+   "duration": 4.6,
+   "title": "María Camila",
+   "text": "Las escuelas y universidades pueden ser centros de cuidado",
+   "tail": "bottom",
+   "variant": "accent",
+   "emoji": "🤝",
+   "x": 50,
+   "y": 59,
+   "w": 84,
+   "size": 40
+  },
+  {
+   "type": "bubble",
+   "from": 30.8,
+   "duration": 4.2,
+   "title": "Álvaro",
+   "text": "Y centros culturales abiertos al debate, la diversidad y las conversaciones difíciles",
+   "tail": "bottom",
+   "variant": "light",
+   "x": 50,
+   "y": 59,
+   "w": 84,
+   "size": 38
+  },
+  {
+   "type": "flash",
+   "from": 34.9,
+   "duration": 0.25
+  },
+  {
+   "type": "headline",
+   "from": 35,
+   "duration": 11.5,
+   "kicker": "Idea 4 · Álvaro",
+   "text": "Aprender|toma tiempo",
+   "size": 104,
+   "y": 19
+  },
+  {
+   "type": "emoji",
+   "from": 35.4,
+   "duration": 11,
+   "emoji": "🌱",
+   "size": 300,
+   "x": 50,
+   "y": 41
+  },
+  {
+   "type": "bubble",
+   "from": 36.2,
+   "duration": 10.3,
+   "title": "Álvaro · médico invitado",
+   "text": "Frente a la mercantilización y la prisa por resultados rápidos, el aprendizaje es como una planta: necesita tiempo y raíces",
+   "tail": "bottom",
+   "variant": "pop",
+   "x": 50,
+   "y": 59,
+   "w": 86,
+   "size": 36
+  },
+  {
+   "type": "ideas",
+   "from": 41,
+   "duration": 5.5,
+   "label": "Recuerda",
+   "items": [
+    "Paciencia",
+    "Discernimiento"
+   ],
+   "y": 73.5
+  },
+  {
+   "type": "flash",
+   "from": 46.4,
+   "duration": 0.25
+  },
+  {
+   "type": "headline",
+   "from": 46.5,
+   "duration": 8,
+   "kicker": "Idea 5 · El rol docente",
+   "text": "¿Y los maestros ante|la tecnología?",
+   "size": 72,
+   "y": 19
+  },
+  {
+   "type": "anim",
+   "from": 46.9,
+   "duration": 7.6,
+   "scene": "balanza",
+   "x": 50,
+   "y": 41,
+   "w": 46
+  },
+  {
+   "type": "bubble",
+   "from": 47.6,
+   "duration": 6.9,
+   "title": "La conversación",
+   "text": "Su valor está en despertar la curiosidad y enseñar a discernir, no solo en transmitir datos",
+   "tail": "bottom",
+   "variant": "dark",
+   "x": 50,
+   "y": 59,
+   "w": 84,
+   "size": 38
+  },
+  {
+   "type": "logo",
+   "src": "marcas/el-laboratorio-politico/blanco.png",
+   "from": 54.5,
+   "duration": 5.5,
+   "x": 6.5,
+   "y": 21,
+   "w": 72,
+   "align": "left"
+  },
+  {
+   "type": "headline",
+   "from": 54.8,
+   "duration": 5.2,
+   "kicker": "Escucha la conversación completa",
+   "text": "Educar también|es hacer ciudadanía",
+   "size": 50,
+   "y": 37
+  },
+  {
+   "type": "logos",
+   "from": 55.4,
+   "duration": 4.6,
+   "label": "Producen",
+   "items": [
+    {
+     "src": "marcas/frecuencia-u/color.png",
+     "h": 190
+    },
+    {
+     "src": "marcas/agora-lab/azul.png",
+     "h": 70
+    }
+   ],
+   "note": "Frecuencia U 940 AM · Radio Universidad de Medellín",
+   "y": 58
+  }
+ ]
+}
